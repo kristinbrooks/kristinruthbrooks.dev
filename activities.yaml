@@ -1,0 +1,88 @@
+--- # self-taught activities
+data_serialization_examples:
+  title: Data Serialization Examples
+  desc: Learned YAML and JSON structure
+  started_at: 2020-04-26
+  finished_at:
+  tags: [yaml, json, data_serialization, Chad_pairing]
+  links:
+    - url: https://en.wikipedia.org/wiki/YAML
+    - url: https://www.json.org/json-en.html
+    - desc: ruby JSON Module
+      url: https://ruby-doc.org/stdlib-2.7.1/libdoc/json/rdoc/JSON.html
+    - desc: ruby Psych Module, lets us work with yaml
+      url: https://ruby-doc.org/stdlib-2.6.3/libdoc/psych/rdoc/Psych.html
+    - desc: how to read a json file into a ruby hash
+      url: https://rubyinrails.com/2014/04/20/ruby-read-json-file-to-hash/
+code_in_place:
+  title: Stanford's Code in Place
+  desc: |
+    A shortened version of Stanford's intro class CS 106A offered for free online during the coronavirus
+    Shelter in Place. It was open to anyone in the world over 18. They accepted 10,000 of the 80,000 people that
+    applied and had over 800 volunteer section leaders to run small weekly Zoom sections for all the students.
+  started_at: 2020-04-13
+  finished_at: 2020-05-22
+  tags: [python, intro, karel]
+  links:
+    - desc: Stanford daily article describing the class.
+      url: https://www.stanforddaily.com/2020/03/31/stanford-to-offer-free-online-cs-class-during-pandemic/
+    - desc: precedence and associativity of operators in Python
+      url: https://www.programiz.com/python-programming/precedence-associativity
+    - desc: |
+        How to check if a user's string input is a number. Used isdigit() in nimm_full.py to validate that
+        the user entered a non-negative integer.
+      url: https://pynative.com/python-check-user-input-is-number-or-string/
+web_developer_bootcamp:
+  title: The Web Developer Bootcamp
+  desc: |
+    Udemy course description:
+    The only course you need to learn web development - HTML, CSS, JS, Node, and More!
+  started_at: 2020-01-07
+  finished_at:
+  tags: [udemy, web_development, html, bootstrap, css]
+  links:
+    - https://www.udemy.com/course/the-web-developer-bootcamp/
+command_line_ninja:
+  title: Learn to be a macOS Command Line Ninja
+  desc: |
+    Udemy course description:
+    The complete beginner's guide: First gain confidence with macOS Terminal, then master the command line like a pro
+  started_at: 2020-04-25
+  finished_at:
+  tags: [udemy, intro, command_line, terminal]
+  links:
+    - https://www.udemy.com/course/learn-to-be-a-macos-command-line-ninja/
+master_math_python:
+  title: Master Math by Coding in Python
+  desc: |
+    Udemy course description:
+    Use Python to learn algebra, calculus, graphing, trigonometry and more math topics!
+  started_at: 2020-04-25
+  finished_at:
+  tags: [udemy, python, math]
+  links:
+    - url: https://www.udemy.com/course/math-with-python/
+git_help:
+  title: Git Resources
+  desc: |
+    Things I've looked up about git to help me do what I want/need to do.
+  started_at:
+  finished_at:
+  tags: []
+  notes: []
+  links:
+      - desc: Make new gitlab repo from a local repo
+        url: https://gitlab.com/help/gitlab-basics/create-project#push-to-create-a-new-project
+      - dec: Gitlab Cheat Sheet
+        url: https://about.gitlab.com/images/press/git-cheat-sheet.pdf
+
+blank_sample_entry:
+  title: Fill me in for each activity
+  desc:
+  started_at:
+  finished_at:
+  tags: []
+  notes: []
+  links:
+    - desc:
+      url:
