@@ -64,11 +64,10 @@ master_math_python:
     - url: https://www.udemy.com/course/math-with-python/
 git_help:
   title: Git Resources
-  desc: |
-    Things I've looked up about git to help me do what I want/need to do.
+  desc: Things I've looked up about git to help me do what I want/need to do.
   started_at:
   finished_at:
-  tags: []
+  tags: [git, help]
   notes: []
   links:
       - desc: Make new gitlab repo from a local repo
