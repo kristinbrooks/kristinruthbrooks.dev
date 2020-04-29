@@ -103,8 +103,8 @@ typing:
 gitlab_stale_cleanup:
   title: One time cleanup of stale MRs and branches
   desc: |
-    Screen shared and worked with Chad to write a series scripts to find and delete stale branches and merge requests
-    on the www.gitlab.com repo.
+    Screen shared and worked with Chad Woolley to write a series scripts to cleanup stale branches
+    and merge requests on the www.gitlab.com repo.
   started_at: 2020-04-01
   finished_at:
   tags: [gitlab, chad_pairing, ruby, api, stale, git]
