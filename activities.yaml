@@ -104,7 +104,7 @@ gitlab_stale_cleanup:
   title: One time cleanup of stale MRs and branches
   desc: |
     Screen shared and worked with Chad Woolley to write a series scripts to cleanup stale branches
-    and merge requests on the www.gitlab.com repo.
+    and merge requests on the www-gitlab-com repo.
   started_at: 2020-04-01
   finished_at:
   tags: [gitlab, chad_pairing, ruby, api, stale, git]
@@ -114,6 +114,16 @@ gitlab_stale_cleanup:
       url: https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/5525
     - url: https://docs.gitlab.com/ee/api/branches.html
     - url: https://docs.gitlab.com/ee/api/merge_requests.html
+open_source_contributions:
+  title: Open-source Contributions
+  desc: Projects worked to practice and contribute to the open-source community while I'm learning.
+  started_at: 2020-04-29
+  finished_at:
+  tags: [merge_request, open_source, contribution, gitlab]
+  notes: []
+  links:
+    - desc: First GitLab MR! (done following 'Everyone Can Contribute' Virtual Meeting hosted by GitLab)
+      url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/30758
 
 # TODO: add Pima and ASU classes
 
