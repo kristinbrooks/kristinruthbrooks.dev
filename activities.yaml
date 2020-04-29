@@ -122,8 +122,11 @@ open_source_contributions:
   tags: [merge_request, open_source, contribution, gitlab]
   notes: []
   links:
-    - desc: First GitLab MR! (done following 'Everyone Can Contribute' Virtual Meeting hosted by GitLab)
+    - desc: made first GitLab MR (done following 'Everyone Can Contribute' Virtual Meeting hosted by GitLab)
+      ...unfortunately someone beat me to it so mine didn't get merged and was closed instead
       url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/30758
+    - desc: second GitLab MR...but first actually merged!!!
+      url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/30768
 
 # TODO: add Pima and ASU classes
 
