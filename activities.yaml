@@ -4,7 +4,8 @@ data_serialization_examples:
   desc: Learned YAML and JSON structure
   started_at: 2020-04-26
   finished_at:
-  tags: [yaml, json, data_serialization, Chad_pairing]
+  tags: [yaml, json, data_serialization, chad_pairing, ruby]
+  notes: []
   links:
     - url: https://en.wikipedia.org/wiki/YAML
     - url: https://www.json.org/json-en.html
@@ -22,7 +23,8 @@ code_in_place:
     applied and had over 800 volunteer section leaders to run small weekly Zoom sections for all the students.
   started_at: 2020-04-13
   finished_at: 2020-05-22
-  tags: [python, intro, karel]
+  tags: [python, intro, karel, stanford]
+  notes: []
   links:
     - desc: Stanford daily article describing the class.
       url: https://www.stanforddaily.com/2020/03/31/stanford-to-offer-free-online-cs-class-during-pandemic/
@@ -40,6 +42,7 @@ web_developer_bootcamp:
   started_at: 2020-01-07
   finished_at:
   tags: [udemy, web_development, html, bootstrap, css]
+  notes: []
   links:
     - https://www.udemy.com/course/the-web-developer-bootcamp/
 command_line_ninja:
@@ -50,6 +53,7 @@ command_line_ninja:
   started_at: 2020-04-25
   finished_at:
   tags: [udemy, intro, command_line, terminal]
+  notes: []
   links:
     - https://www.udemy.com/course/learn-to-be-a-macos-command-line-ninja/
 master_math_python:
@@ -60,20 +64,58 @@ master_math_python:
   started_at: 2020-04-25
   finished_at:
   tags: [udemy, python, math]
+  notes: []
   links:
     - url: https://www.udemy.com/course/math-with-python/
 git_help:
   title: Git Resources
   desc: Things I've looked up about git to help me do what I want/need to do.
-  started_at:
+  started_at: 2020-04-25
   finished_at:
-  tags: [git, help]
+  tags: [git, help, research]
   notes: []
   links:
       - desc: Make new gitlab repo from a local repo
         url: https://gitlab.com/help/gitlab-basics/create-project#push-to-create-a-new-project
       - dec: Gitlab Cheat Sheet
         url: https://about.gitlab.com/images/press/git-cheat-sheet.pdf
+setting_up_website:
+  title: Website How-To Resources
+  desc: Things I've used while figuring out how to make and host my first ever website.
+  started_at: 2020-04-28
+  finished_at:
+  tags: [ci/cd, help, research, hosting, gitlab]
+  notes: []
+  links:
+    - desc: Gitlab CI/CD Docs
+      url: https://docs.gitlab.com/ee/ci/introduction/
+    - url: https://www.hostgator.in/blog/how-to-host-a-website-a-complete-guide-for-beginners/
+    - url: https://www.webhostingsecretrevealed.net/web-hosting-beginner-guide/
+typing:
+  title: Typing Practice
+  desc: Learning to touch type
+  started_at: 2020-04-14
+  finished_at:
+  tags: [typing, practice]
+  notes: []
+  links:
+    - url: https://www.typingclub.com/
+gitlab_stale_cleanup:
+  title: One time cleanup of stale MRs and branches
+  desc: |
+    Screen shared and worked with Chad to write a series scripts to find and delete stale branches and merge requests
+    on the www.gitlab.com repo.
+  started_at: 2020-04-01
+  finished_at:
+  tags: [gitlab, chad_pairing, ruby, api, stale, git]
+  notes: []
+  links:
+    - desc: Issue for the project
+      url: https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/5525
+    - url: https://docs.gitlab.com/ee/api/branches.html
+    - url: https://docs.gitlab.com/ee/api/merge_requests.html
+
+# TODO: add Pima and ASU classes
 
 blank_sample_entry:
   title: Fill me in for each activity
