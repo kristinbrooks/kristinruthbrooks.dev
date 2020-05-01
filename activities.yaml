@@ -23,7 +23,7 @@ code_in_place:
     applied and had over 800 volunteer section leaders to run small weekly Zoom sections for all the students.
   started_at: 2020-04-13
   finished_at: 2020-05-22
-  tags: [python, intro, karel, stanford]
+  tags: [python, intro, karel, stanford, testing, doctest]
   notes: []
   links:
     - desc: Stanford daily article describing the class.
@@ -79,6 +79,10 @@ git_help:
         url: https://gitlab.com/help/gitlab-basics/create-project#push-to-create-a-new-project
       - dec: Gitlab Cheat Sheet
         url: https://about.gitlab.com/images/press/git-cheat-sheet.pdf
+      - desc: Working with dates in Git
+        url: https://alexpeattie.com/blog/working-with-dates-in-git
+      - desc: using commit --amend & rebase
+        url: https://www.atlassian.com/git/tutorials/rewriting-history
 setting_up_website:
   title: Website How-To Resources
   desc: Things I've used while figuring out how to make and host my first ever website.
@@ -127,6 +131,32 @@ open_source_contributions:
       url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/30758
     - desc: second GitLab MR...but first actually merged!!!
       url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/30768
+command_line_help:
+  title: Command Line Resources
+  desc: Things I've looked up about commands to help me do what I want/need to do.
+  started_at: 2020-04-29
+  finished_at:
+  tags: [command_line, terminal, help, resources]
+  notes: []
+  links:
+    - desc:
+      url:
+testing:
+  title: Testing
+  desc: Testing Info/Resources
+  started_at: 2020-04-29
+  finished_at:
+  tags: [testing, resources, help]
+  notes: []
+  links:
+    - desc:
+      url: https://thoughtbot.com/blog/four-phase-test
+    - desc:
+      url: https://docs.gitlab.com/ee/development/testing_guide/best_practices.html#general-guidelines
+    - desc: Python doctest
+      url: https://docs.python.org/3/library/doctest.html
+    - desc: Python doctest
+      url: https://www.geeksforgeeks.org/testing-in-python-using-doctest-module/
 
 # TODO: add Pima and ASU classes
 
