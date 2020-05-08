@@ -23,7 +23,7 @@ code_in_place:
     applied and had over 800 volunteer section leaders to run small weekly Zoom sections for all the students.
   started_at: 2020-04-13
   finished_at: 2020-05-22
-  tags: [python, intro, karel, stanford, testing, doctest]
+  tags: [python, intro, karel, stanford, testing, doctest, SimpleImage, Pillow]
   notes: []
   links:
     - desc: Stanford daily article describing the class.
@@ -34,6 +34,10 @@ code_in_place:
         How to check if a user's string input is a number. Used isdigit() in nimm_full.py to validate that
         the user entered a non-negative integer.
       url: https://pynative.com/python-check-user-input-is-number-or-string/
+    - desc: notes on basic SimpleImage commands
+      url: https://web.stanford.edu/class/archive/cs/cs106ap/cs106ap.1198/handouts/h10_Image_Reference_Guide.pdf
+    - desc: Pillow package - fork of Python Imaging Library(PIL)
+      url: https://python-pillow.org/
 web_developer_bootcamp:
   title: The Web Developer Bootcamp
   desc: |
