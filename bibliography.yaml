@@ -1,0 +1,13 @@
+--- # bibliography
+blank_sample_entry:
+  # book, article, videos, etc.
+  media_type:
+  title:
+  author:
+  # if book, link to Library of Congress
+  url:
+  date_read:
+  # all, some, referenced/skimmed
+  amount_read:
+  notes:
+    
