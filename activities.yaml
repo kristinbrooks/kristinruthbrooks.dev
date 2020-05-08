@@ -99,6 +99,12 @@ setting_up_website:
       url: https://docs.gitlab.com/ee/ci/introduction/
     - url: https://www.hostgator.in/blog/how-to-host-a-website-a-complete-guide-for-beginners/
     - url: https://www.webhostingsecretrevealed.net/web-hosting-beginner-guide/
+    - desc: Hugo Static Site Generator
+      url: https://gohugo.io/
+    - desc: Hugo host on GitLab instructions
+      url: https://gohugo.io/hosting-and-deployment/hosting-on-gitlab/
+    - desc: how to get theme from quickstart instructions to render in actual build
+      url: https://stackoverflow.com/questions/50535308/hugo-theme-not-rendering-when-built
 typing:
   title: Typing Practice
   desc: Learning to touch type
@@ -143,8 +149,8 @@ command_line_help:
   tags: [command_line, terminal, help, resources]
   notes: []
   links:
-    - desc:
-      url:
+    - desc: Move and copy files
+      url: https://support.apple.com/guide/terminal/move-and-copy-files-apddfb31307-3e90-432f-8aa7-7cbc05db27f7/mac
 testing:
   title: Testing
   desc: Testing Info/Resources
@@ -161,6 +167,16 @@ testing:
       url: https://docs.python.org/3/library/doctest.html
     - desc: Python doctest
       url: https://www.geeksforgeeks.org/testing-in-python-using-doctest-module/
+python:
+  title: Python Resources
+  desc: Things I've looked up about Python to help me do what I want/need to do.
+  started_at: 2020-05-08
+  finished_at:
+  tags: [python, resources, help]
+  notes: []
+  links:
+    - desc: Python Examples (found looking for Pillow image contrast)
+      url: https://pythonexamples.org/
 
 # TODO: add Pima and ASU classes
 
