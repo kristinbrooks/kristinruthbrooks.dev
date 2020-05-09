@@ -97,8 +97,6 @@ setting_up_website:
   links:
     - desc: Gitlab CI/CD Docs
       url: https://docs.gitlab.com/ee/ci/introduction/
-    - url: https://www.hostgator.in/blog/how-to-host-a-website-a-complete-guide-for-beginners/
-    - url: https://www.webhostingsecretrevealed.net/web-hosting-beginner-guide/
     - desc: Hugo Static Site Generator
       url: https://gohugo.io/
     - desc: Hugo host on GitLab instructions
