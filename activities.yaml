@@ -55,7 +55,7 @@ command_line_ninja:
     Udemy course description:
     The complete beginner's guide: First gain confidence with macOS Terminal, then master the command line like a pro
   started_at: 2020-04-25
-  finished_at:
+  finished_at: 2020-05-11
   tags: [udemy, intro, command_line, terminal]
   notes: []
   links:
@@ -149,6 +149,8 @@ command_line_help:
   links:
     - desc: Move and copy files
       url: https://support.apple.com/guide/terminal/move-and-copy-files-apddfb31307-3e90-432f-8aa7-7cbc05db27f7/mac
+    - desc: using `less` command
+      url: https://linuxize.com/post/less-command-in-linux/
 testing:
   title: Testing
   desc: Testing Info/Resources
@@ -175,6 +177,17 @@ python:
   links:
     - desc: Python Examples (found looking for Pillow image contrast)
       url: https://pythonexamples.org/
+self-taught-programmer:
+  title: The Self-Taught Programmer
+  desc: |
+    Udemy Course Description:
+    The Definitive Guide to Programming Professionally
+  started_at: 2020-05-11
+  finished_at:
+  tags: [python]
+  notes: []
+  links:
+    - url: https://www.udemy.com/course/self-taught-programmer/
 
 # TODO: add Pima and ASU classes
 
