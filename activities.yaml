@@ -173,7 +173,7 @@ python:
   started_at: 2020-05-08
   finished_at:
   tags: [python, resources, help]
-  notes: []
+  notes: [python-doctest.md]
   links:
     - desc: Python Examples (found looking for Pillow image contrast)
       url: https://pythonexamples.org/
@@ -188,6 +188,8 @@ self-taught-programmer:
   notes: []
   links:
     - url: https://www.udemy.com/course/self-taught-programmer/
+
+
 
 # TODO: add Pima and ASU classes
 
