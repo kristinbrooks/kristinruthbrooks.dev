@@ -139,6 +139,8 @@ open_source_contributions:
       url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/30758
     - desc: second GitLab MR...but first actually merged!!!
       url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/30768
+    - desc: first hackathon merge request
+      url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/31852
 command_line_help:
   title: Command Line Resources
   desc: Things I've looked up about commands to help me do what I want/need to do.
@@ -177,21 +179,60 @@ python:
   links:
     - desc: Python Examples (found looking for Pillow image contrast)
       url: https://pythonexamples.org/
-self-taught-programmer:
+self_taught_programmer:
   title: The Self-Taught Programmer
   desc: |
     Udemy Course Description:
     The Definitive Guide to Programming Professionally
   started_at: 2020-05-11
   finished_at:
-  tags: [python]
+  tags: [python, basics, jobs]
   notes: []
   links:
     - url: https://www.udemy.com/course/self-taught-programmer/
-
-
+learn_python_the_hard_way:
+  title: Fill me in for each activity
+  desc:
+  started_at:
+  finished_at:
+  tags: [python]
+  notes: []
+  links:
+    - desc:
+      url:
 
 # TODO: add Pima and ASU classes
+cis129:
+  title: Fill me in for each activity
+  desc:
+  started_at:
+  finished_at:
+  tags: [pima]
+  notes: []
+  links:
+    - desc:
+      url:
+cse110:
+  title: Fill me in for each activity
+  desc:
+  started_at:
+  finished_at:
+  tags: [asu]
+  notes: []
+  links:
+    - desc:
+      url:
+cse205:
+  title: Fill me in for each activity
+  desc:
+  started_at:
+  finished_at:
+  tags: [asu]
+  notes: []
+  links:
+    - desc:
+      url:
+
 
 blank_sample_entry:
   title: Fill me in for each activity
