@@ -141,6 +141,8 @@ open_source_contributions:
       url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/30768
     - desc: first hackathon merge request
       url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/31852
+    - desc: second hackathon merge request
+      url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/32246
 command_line_help:
   title: Command Line Resources
   desc: Things I've looked up about commands to help me do what I want/need to do.
