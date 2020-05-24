@@ -43,6 +43,8 @@ web_developer_bootcamp:
     The only course you need to learn web development - HTML, CSS, JS, Node, and More!
   started_at: 2020-01-07
   finished_at:
+  notes:
+    - lots of the class files were code-alongs and can be used as notes/reference
   tags: [udemy, web_development, html, bootstrap, css]
   links:
     - https://www.udemy.com/course/the-web-developer-bootcamp/
@@ -165,9 +167,12 @@ python:
   started_at: 2020-05-08
   finished_at:
   tags: [python, resources, help]
+  notes:
+    - tkinter tutorials with notes in the 'eight-bit-avatar-gui' repo
   links:
     - desc: Python Examples (found looking for Pillow image contrast)
       url: https://pythonexamples.org/
+
 self_taught_programmer:
   title: The Self-Taught Programmer
   desc: |
