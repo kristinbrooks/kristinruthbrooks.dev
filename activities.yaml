@@ -135,9 +135,9 @@ open_source_contributions:
       url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/30758
     - desc: second GitLab MR...but first actually merged!!!
       url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/30768
-    - desc: first hackathon merge request
+    - desc: first GitLab Q2 2020 hackathon merge request
       url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/31852
-    - desc: second hackathon merge request
+    - desc: second GitLab Q2 2020 hackathon merge request
       url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/32246
 command_line_help:
   title: Command Line Resources
@@ -176,7 +176,6 @@ python:
   links:
     - desc: Python Examples (found looking for Pillow image contrast)
       url: https://pythonexamples.org/
-
 self_taught_programmer:
   title: The Self-Taught Programmer
   desc: |
@@ -189,6 +188,8 @@ self_taught_programmer:
     - url: https://www.udemy.com/course/self-taught-programmer/
     - desc: Big-O Notation reference
       url: https://runestone.academy/runestone/books/published/pythonds/AlgorithmAnalysis/BigONotation.html
+
+# TODO: lookup dates and fill in following entries
 learn_python_the_hard_way:
   title: Fill me in for each activity
   desc:
@@ -198,8 +199,6 @@ learn_python_the_hard_way:
   links:
     - desc:
       url:
-
-# TODO: add Pima and ASU classes
 cis129:
   title: Fill me in for each activity
   desc:
@@ -228,13 +227,15 @@ cse205:
     - desc:
       url:
 
-
+# TODO: copy and fill in for new entries
 blank_sample_entry:
   title: Fill me in for each activity
   desc:
   started_at:
   finished_at:
   tags: []
+  notes:
+    -
   links:
     - desc:
       url:
