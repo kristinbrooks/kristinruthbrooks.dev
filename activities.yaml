@@ -83,6 +83,10 @@ git_help:
         url: https://alexpeattie.com/blog/working-with-dates-in-git
       - desc: using commit --amend & rebase
         url: https://www.atlassian.com/git/tutorials/rewriting-history
+      - desc: Writing good commit messages
+        url: https://github.com/erlang/otp/wiki/Writing-good-commit-messages
+      - desc: multiline commit messages
+        url: https://stackoverflow.com/questions/29933349/how-can-i-make-git-commit-messages-divide-into-multiple-lines/42078093
 setting_up_website:
   title: Website How-To Resources
   desc: Things I've used while figuring out how to make and host my first ever website.
