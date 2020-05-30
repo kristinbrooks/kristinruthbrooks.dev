@@ -21,7 +21,7 @@ code_in_place:
     Shelter in Place. It was open to anyone in the world over 18. They accepted 10,000 of the 80,000 people that
     applied and had over 800 volunteer section leaders to run small weekly Zoom sections for all the students.
   started_at: 2020-04-13
-  finished_at: 2020-05-22
+  finished_at: 2020-05-29
   tags: [python, intro, karel, stanford, testing, doctest, SimpleImage, Pillow]
   links:
     - desc: Stanford daily article describing the class.
@@ -36,6 +36,8 @@ code_in_place:
       url: https://web.stanford.edu/class/archive/cs/cs106ap/cs106ap.1198/handouts/h10_Image_Reference_Guide.pdf
     - desc: Pillow package - fork of Python Imaging Library(PIL)
       url: https://python-pillow.org/
+    -desc: Final Project - eight bit avatar maker
+      url: https://youtu.be/jMF4NbWA0xc
 web_developer_bootcamp:
   title: The Web Developer Bootcamp
   desc: |
@@ -188,6 +190,17 @@ self_taught_programmer:
     - url: https://www.udemy.com/course/self-taught-programmer/
     - desc: Big-O Notation reference
       url: https://runestone.academy/runestone/books/published/pythonds/AlgorithmAnalysis/BigONotation.html
+conferences:
+  title: Attended Events/Conferences
+  desc:
+  started_at:
+  finished_at:
+  tags: [collision, jamstack, events, conferences]
+  links:
+    - desc: Jamstack Conference Virtual; May 27-28
+      url: https://jamstackconf.com/virtual/
+    - desc: COLLISION From Home; June 23-25, 2020
+      url: https://collisionconf.com/
 
 # TODO: lookup dates and fill in following entries
 learn_python_the_hard_way:
