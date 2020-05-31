@@ -36,7 +36,7 @@ code_in_place:
       url: https://web.stanford.edu/class/archive/cs/cs106ap/cs106ap.1198/handouts/h10_Image_Reference_Guide.pdf
     - desc: Pillow package - fork of Python Imaging Library(PIL)
       url: https://python-pillow.org/
-    -desc: Final Project - eight bit avatar maker
+    - desc: Final Project - eight bit avatar maker
       url: https://youtu.be/jMF4NbWA0xc
 web_developer_bootcamp:
   title: The Web Developer Bootcamp
@@ -201,6 +201,17 @@ conferences:
       url: https://jamstackconf.com/virtual/
     - desc: COLLISION From Home; June 23-25, 2020
       url: https://collisionconf.com/
+learn-you-a-haskell-for-greater-good:
+  title: Fill me in for each activity
+  desc:
+  started_at: 2020-5-30
+  finished_at:
+  tags: [book, haskell]
+  notes:
+    -
+  links:
+    - desc:
+      url:
 
 # TODO: lookup dates and fill in following entries
 learn_python_the_hard_way:
