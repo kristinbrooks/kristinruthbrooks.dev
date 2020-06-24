@@ -212,6 +212,17 @@ learn-you-a-haskell-for-greater-good:
   links:
     - desc:
       url:
+haskell-programming-from-first-principals:
+  title: Fill me in for each activity
+  desc:
+  started_at: 2020-6-4
+  finished_at:
+  tags: [book, haskell]
+  notes:
+    -
+  links:
+    - desc:
+      url:
 
 # TODO: lookup dates and fill in following entries
 learn_python_the_hard_way:
