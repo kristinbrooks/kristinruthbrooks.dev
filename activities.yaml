@@ -185,7 +185,7 @@ self_taught_programmer:
     The Definitive Guide to Programming Professionally
   started_at: 2020-05-11
   finished_at: 2020-05-19
-  tags: [python, basics, jobs]
+  tags: [python, basics, jobs, udemy]
   links:
     - url: https://www.udemy.com/course/self-taught-programmer/
     - desc: Big-O Notation reference
@@ -204,7 +204,7 @@ conferences:
 learn-you-a-haskell-for-greater-good:
   title: Fill me in for each activity
   desc:
-  started_at: 2020-5-30
+  started_at: 2020-05-30
   finished_at:
   tags: [book, haskell]
   notes:
@@ -215,7 +215,7 @@ learn-you-a-haskell-for-greater-good:
 haskell-programming-from-first-principals:
   title: Fill me in for each activity
   desc:
-  started_at: 2020-6-4
+  started_at: 2020-06-04
   finished_at:
   tags: [book, haskell]
   notes:
@@ -223,6 +223,18 @@ haskell-programming-from-first-principals:
   links:
     - desc:
       url:
+user-experience-design-essentials:
+  title: User Experience Design Essentials - Adobe XD UI UX Design
+  desc: |
+    Udemy Course Description:
+    Use XD to get a job in UI Design, User Interface, User Experience design, UX design & Web Design
+  started_at: 2020-06-25
+  finished_at:
+  tags: [adobe_xd, ui, ux, udemy, design]
+  notes:
+    -
+  links:
+    - url: https://www.udemy.com/course/ui-ux-web-design-using-adobe-xd/
 
 # TODO: lookup dates and fill in following entries
 learn_python_the_hard_way:
