@@ -273,6 +273,17 @@ cse205:
   links:
     - desc:
       url:
+complete-javascript-course:
+  title: The Complete Javascript Course 2020 - Build Real Projects
+  desc: |
+    Udemy Course Description:
+    Master JavaScript with the most complete course! Projects, challenges, quizzes, JavaScript ES6+, OOP, AJAX, Webpack
+  started_at: 2020-09-08
+  finished_at:
+  tags: [udemy, javascript]
+  links:
+    - desc: 
+    - url: https://www.udemy.com/course/the-complete-javascript-course/
 
 # TODO: copy and fill in for new entries
 blank_sample_entry:
