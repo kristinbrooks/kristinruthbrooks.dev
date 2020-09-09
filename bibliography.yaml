@@ -12,6 +12,19 @@ blank_sample_entry:
   notes:
 
 
+build_brand_as_programmer:
+  media_type: blog
+  title: How to build your brand as a programmer
+  author/speaker: Cory Althoff
+  url: https://selftaught.blog/how-to-build-your-brand-as-a-programmer/
+  date: 2020-09=08
+  amount: all
+  notes:
+    - start a blog
+    - build side projects
+    - use social media to build your brand
+    - write a book
+    - build your brand with speeches
 machine_learning_failures:
   media_type: video
   title: Machine Learning Failures - for Art!

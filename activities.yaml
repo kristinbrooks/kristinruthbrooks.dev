@@ -192,7 +192,7 @@ self_taught_programmer:
       url: https://runestone.academy/runestone/books/published/pythonds/AlgorithmAnalysis/BigONotation.html
 conferences:
   title: Attended Events/Conferences
-  desc:
+  desc: # TODO
   started_at:
   finished_at:
   tags: [collision, jamstack, events, conferences]
@@ -210,7 +210,7 @@ learn-you-a-haskell-for-greater-good:
   notes:
     -
   links:
-    - desc:
+    - desc: # TODO
       url:
 haskell-programming-from-first-principals:
   title: Fill me in for each activity
@@ -221,7 +221,7 @@ haskell-programming-from-first-principals:
   notes:
     -
   links:
-    - desc:
+    - desc: # TODO
       url:
 user-experience-design-essentials:
   title: User Experience Design Essentials - Adobe XD UI UX Design
@@ -235,9 +235,7 @@ user-experience-design-essentials:
     -
   links:
     - url: https://www.udemy.com/course/ui-ux-web-design-using-adobe-xd/
-
-# TODO: lookup dates and fill in following entries
-learn_python_the_hard_way:
+learn_python_the_hard_way: # TODO
   title: Fill me in for each activity
   desc:
   started_at:
@@ -246,7 +244,7 @@ learn_python_the_hard_way:
   links:
     - desc:
       url:
-cis129:
+cis129: # TODO
   title: Fill me in for each activity
   desc:
   started_at:
@@ -255,7 +253,7 @@ cis129:
   links:
     - desc:
       url:
-cse110:
+cse110: # TODO
   title: Fill me in for each activity
   desc:
   started_at:
@@ -264,7 +262,7 @@ cse110:
   links:
     - desc:
       url:
-cse205:
+cse205: # TODO
   title: Fill me in for each activity
   desc:
   started_at:
@@ -282,8 +280,8 @@ complete-javascript-course:
   finished_at:
   tags: [udemy, javascript]
   links:
-    - desc: 
-    - url: https://www.udemy.com/course/the-complete-javascript-course/
+    - desc:
+      url: https://www.udemy.com/course/the-complete-javascript-course/
 
 # TODO: copy and fill in for new entries
 blank_sample_entry:
