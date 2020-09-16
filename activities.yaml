@@ -1,4 +1,18 @@
 --- # self-taught activities
+
+blank_sample_entry:
+  title: Fill me in for each activity
+  desc:
+  started_at:
+  finished_at:
+  tags: []
+  notes:
+    -
+  links:
+    - desc:
+      url:
+
+
 data_serialization_examples:
   title: Data Serialization Examples
   desc: Learned YAML and JSON structure
@@ -44,7 +58,7 @@ web_developer_bootcamp:
     Udemy course description:
     The only course you need to learn web development - HTML, CSS, JS, Node, and More!
   started_at: 2020-01-07
-  finished_at:
+  finished_at: 2020-09-15
   notes:
     - lots of the class files were code-alongs and can be used as notes/reference
   tags: [udemy, web_development, html, bootstrap, css]
@@ -282,16 +296,3 @@ complete-javascript-course:
   links:
     - desc:
       url: https://www.udemy.com/course/the-complete-javascript-course/
-
-# TODO: copy and fill in for new entries
-blank_sample_entry:
-  title: Fill me in for each activity
-  desc:
-  started_at:
-  finished_at:
-  tags: []
-  notes:
-    -
-  links:
-    - desc:
-      url:

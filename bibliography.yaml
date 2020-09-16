@@ -1,4 +1,5 @@
 --- # bibliography
+
 blank_sample_entry:
   # book, article, videos, etc.
   media_type:
@@ -12,6 +13,27 @@ blank_sample_entry:
   notes:
 
 
+url_encode_mongodb_atlas_password:
+  media_type: video
+  title: How to Url Encode Your MongoDB Atlas Connection Password
+  author/speaker: Ian Schoonover
+  url: https://www.youtube.com/watch?v=sM7B0l0f69E
+  date: 2020-09-09
+  amount: all
+  notes: |
+    - if have special characters in password, replace them with the corresponding encodings (Hex
+      value)with a `%` added to the beginning
+        - example --> `p@ssw0rd'9'!` becomes `p%40ssw0rd%279%27%21`
+    - ASCII Codes Table --> https://ascii.cl/
+    - Encoder --> https://www.urlencoder.org/
+understand_javascripts_prototype:
+  media_type: article
+  title: All You Need to Know to Understand Javascript's Prototype
+  author/speaker: Shirshendu Bhowmick
+  url: https://www.freecodecamp.org/news/all-you-need-to-know-to-understand-javascripts-prototype-a2bff2d28f03/
+  date: 2020-09-15
+  amount: # TODO
+  notes:  # TODO
 build_brand_as_programmer:
   media_type: blog
   title: How to build your brand as a programmer
@@ -66,7 +88,7 @@ why_you_should_never_use_mongodb:
   url: http://www.sarahmei.com/blog/2013/11/11/why-you-should-never-use-mongodb/
   date: 2020-08-10
   amount: all
-  notes: **********TODO: WRITE SUMMARY**********
+  notes: # TODO: ********WRITE SUMMARY**********
 monitoring_global_traffic_in_space:
   media_type: video
   title: AstriaGraph - Monitoring Global Traffic in Space
