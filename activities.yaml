@@ -13,6 +13,17 @@ blank_sample_entry:
       url:
 
 
+learning_functional_javascript_with_ramda:
+  title: Learning Funtional Javascript with Ramda
+  desc: |
+    Udemy Course Description:
+    Ramda is a awesome library which helps you to write simple and reusable code in functional
+    way.
+  started_at: 2020-09-15
+  finished_at:
+  tags: [udemy, javascript, functional_programming, ramda]
+  links:
+    - url: https://www.udemy.com/course/learning-functional-javascript-with-ramda/
 data_serialization_examples:
   title: Data Serialization Examples
   desc: Learned YAML and JSON structure
@@ -63,7 +74,7 @@ web_developer_bootcamp:
     - lots of the class files were code-alongs and can be used as notes/reference
   tags: [udemy, web_development, html, bootstrap, css]
   links:
-    - https://www.udemy.com/course/the-web-developer-bootcamp/
+    - url: https://www.udemy.com/course/the-web-developer-bootcamp/
 command_line_ninja:
   title: Learn to be a macOS Command Line Ninja
   desc: |
@@ -73,7 +84,7 @@ command_line_ninja:
   finished_at: 2020-05-11
   tags: [udemy, intro, command_line, terminal]
   links:
-    - https://www.udemy.com/course/learn-to-be-a-macos-command-line-ninja/
+    - url: https://www.udemy.com/course/learn-to-be-a-macos-command-line-ninja/
 master_math_python:
   title: Master Math by Coding in Python
   desc: |
