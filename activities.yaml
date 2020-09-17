@@ -28,7 +28,7 @@ data_serialization_examples:
   title: Data Serialization Examples
   desc: Learned YAML and JSON structure
   started_at: 2020-04-26
-  finished_at:
+  finished_at: 2020-04-26
   tags: [yaml, json, data_serialization, chad_pairing, ruby]
   links:
     - url: https://en.wikipedia.org/wiki/YAML

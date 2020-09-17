@@ -13,6 +13,15 @@ blank_sample_entry:
   notes:
 
 
+javascript_callback_functions:
+  media_type: article
+  title: JavaScript Callback Functions-What are Callbacks in JS and How to Use Them
+  author/speaker: Cem Eygi
+  url: https://www.freecodecamp.org/news/javascript-callback-functions-what-are-callbacks-in-js-and-how-to-use-them/
+  date: 2020-09-16
+  amount: all
+  notes: see https://gitlab.com/kristinbrooks/notes/-/blob/master/javascript
+  /asynchronous_programming.md
 url_encode_mongodb_atlas_password:
   media_type: video
   title: How to Url Encode Your MongoDB Atlas Connection Password
