@@ -13,6 +13,15 @@ blank_sample_entry:
   notes:
 
 
+promise:
+  media_type: article
+  title: Promise
+  author/speaker: ???
+  url: https://javascript.info/promise-basics
+  date: 2020-09-19
+  amount: # TODO
+  notes: see https://gitlab.com/kristinbrooks/notes/-/blob/master/javascript
+    /asynchronous_programming.md
 javascript_callback_functions:
   media_type: article
   title: JavaScript Callback Functions-What are Callbacks in JS and How to Use Them
