@@ -12,7 +12,15 @@ blank_sample_entry:
   amount:
   notes:
 
-
+the_pragmatic_programmer:
+  media_type: book (kindle)
+  title: The Pragmatic Programmer - Your journey to Mastery, 20th Anniversary Edition
+  author/speaker:
+  url: https://lccn.loc.gov/2019944178
+  date: 2020-8-24
+  amount: on progress
+  notes: |
+    -
 promise:
   media_type: article
   title: Promise
@@ -24,7 +32,7 @@ promise:
     /asynchronous_programming.md
 javascript_callback_functions:
   media_type: article
-  title: JavaScript Callback Functions-What are Callbacks in JS and How to Use Them
+  title: JavaScript Callback Functions - What are Callbacks in JS and How to Use Them
   author/speaker: Cem Eygi
   url: https://www.freecodecamp.org/news/javascript-callback-functions-what-are-callbacks-in-js-and-how-to-use-them/
   date: 2020-09-16
@@ -59,7 +67,7 @@ build_brand_as_programmer:
   url: https://selftaught.blog/how-to-build-your-brand-as-a-programmer/
   date: 2020-09=08
   amount: all
-  notes:
+  notes: |
     - start a blog
     - build side projects
     - use social media to build your brand
@@ -72,7 +80,7 @@ machine_learning_failures:
   url: https://www.thestrangeloop.com/2018/machine-learning-failures---for-art.html
   date: 2020-08-27
   amount: all
-  notes:
+  notes: |
     - from Strange Loop 2018
     - speaker's blog -- AIweirdness.com
     - about interesting ways in which AIs fail at their intended tasks
@@ -114,7 +122,7 @@ monitoring_global_traffic_in_space:
   url: https://www.thestrangeloop.com/2019/astriagraph-monitoring-global-traffic-in-space.html
   date: 2020-08-05
   amount: all
-  notes:
+  notes: |
     - from Strange Loop 2019
     - don't have any space traffic rules, but do have space highways
     - currently track about 26,000 objects
@@ -149,7 +157,7 @@ beyond_alt-text:
   url: https://www.thestrangeloop.com/2019/beyond-alt-text-trends-in-online-accessibility.html
   date: 2020-07-23
   amount: all
-  notes:
+  notes: |
     - from Strange Loop 2019
     - SECTION 1 - TERMINOLOGY
       - disability-> a physical, mental, cognitive, or developmental condition that limits a
@@ -222,7 +230,7 @@ how_to_not_read_a_room:
   url: https://www.thestrangeloop.com/2019/how-not-to-read-the-room-creating-wearables-with-ml.html
   date: 2020-07-23
   amount: all
-  notes:
+  notes: |
     - from Strange Loop 2019
     - necklace of blinking tiles made to respond to those around the wearer
     - changes colors and patterns based on preset patterns and the number of people it detects
@@ -240,7 +248,7 @@ se-radio_episode_278:
   url: https://www.se-radio.net/2016/12/se-radio-episode-278-peter-hilton-on-naming/
   date: 2020-07-21
   amount: some
-  notes:
+  notes: |
     - naming is hard even though it's not difficult in a technical way
     - Hilton says it's hard because it's communication
     - programming is about communicating with compuers but also other programmers who will read
@@ -257,7 +265,7 @@ how_to_teach_programming_(and_other_things):
   url: https://www.thestrangeloop.com/2019/how-to-teach-programming-and-other-things.html
   date: 2020-07-21
   amount: all
-  notes:
+  notes: |
     - from Strange Loop 2019
     - about children learning to code
     - interesting comparison between teaching methods in english (phonics vs. whole language), math

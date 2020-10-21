@@ -166,6 +166,8 @@ open_source_contributions:
       url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/31852
     - desc: second GitLab Q2 2020 hackathon merge request
       url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/32246
+    - desc: helped to replace a bootstrap tooltip with a gitlab tooltip
+      url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/45638
 command_line_help:
   title: Command Line Resources
   desc: Things I've looked up about commands to help me do what I want/need to do.
