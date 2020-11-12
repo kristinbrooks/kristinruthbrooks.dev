@@ -13,6 +13,35 @@ blank_sample_entry:
       url:
 
 
+build_responsive_real_world_websites:
+  title: Build Responsive Real World Websites with HTML5 and CSS3
+  desc: |
+    Udemy Course Description:
+    The easiest way to learn modern web design, HTML5 and CSS3 step-by-step from scratch. Design AND code a huge project.
+  started_at: 2020-10-05
+  finished_at: 2020-11-11
+  tags: [udemy, html, html5, css, css3, design]
+  links:
+    - url: https://www.udemy.com/course/design-and-develop-a-killer-website-with-html5-and-css3/
+javascript30:
+  title: Fill me in for each activity
+  desc:
+  started_at: 2020-10-29
+  finished_at:
+  tags: [javascript]
+  links:
+    - desc:
+      url: https://javascript30.com/
+complete-javascript-course:
+  title: The Complete Javascript Course 2020 - Build Real Projects
+  desc: |
+    Udemy Course Description:
+    Master JavaScript with the most complete course! Projects, challenges, quizzes, JavaScript ES6+, OOP, AJAX, Webpack
+  started_at: 2020-09-08
+  finished_at:
+  tags: [udemy, javascript]
+  links:
+    - url: https://www.udemy.com/course/the-complete-javascript-course/
 learning_functional_javascript_with_ramda:
   title: Learning Funtional Javascript with Ramda
   desc: |
@@ -298,14 +327,3 @@ cse205: # TODO
   links:
     - desc:
       url:
-complete-javascript-course:
-  title: The Complete Javascript Course 2020 - Build Real Projects
-  desc: |
-    Udemy Course Description:
-    Master JavaScript with the most complete course! Projects, challenges, quizzes, JavaScript ES6+, OOP, AJAX, Webpack
-  started_at: 2020-09-08
-  finished_at:
-  tags: [udemy, javascript]
-  links:
-    - desc:
-      url: https://www.udemy.com/course/the-complete-javascript-course/
