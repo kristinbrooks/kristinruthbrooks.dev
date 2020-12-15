@@ -12,7 +12,16 @@ blank_sample_entry:
     - desc:
       url:
 
-
+advanced_css_and_sass:
+  title: Advanced CSS and Sass - Flexbox, Grid, Animations and More!
+  desc: |
+    Udemy Course Description:
+    The most advanced and modern CSS course on the internet: master flexbox, CSS Grid, responsive design, and so much more.
+  started_at: 2020-12-12
+  finished_at:
+  tags: [udemy, css, sass, flexbox, grid]
+  links:
+      - url: https://www.udemy.com/course/advanced-css-and-sass/
 build_responsive_real_world_websites:
   title: Build Responsive Real World Websites with HTML5 and CSS3
   desc: |
@@ -27,7 +36,7 @@ javascript30:
   title: Fill me in for each activity
   desc:
   started_at: 2020-10-29
-  finished_at:
+  finished_at: 2020-12-12
   tags: [javascript]
   links:
     - desc:
@@ -158,14 +167,6 @@ setting_up_website:
       url: https://gohugo.io/hosting-and-deployment/hosting-on-gitlab/
     - desc: how to get theme from quickstart instructions to render in actual build
       url: https://stackoverflow.com/questions/50535308/hugo-theme-not-rendering-when-built
-typing:
-  title: Typing Practice
-  desc: Learning to touch type
-  started_at: 2020-04-14
-  finished_at:
-  tags: [typing, practice]
-  links:
-    - url: https://www.typingclub.com/
 gitlab_stale_cleanup:
   title: One time cleanup of stale MRs and branches
   desc: |
