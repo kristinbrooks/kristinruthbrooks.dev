@@ -5,31 +5,48 @@ blank_sample_entry:
   desc:
   started_at:
   finished_at:
-  tags: []
+  tags: [ ]
   notes:
     -
   links:
     - desc:
       url:
 
+
+introduction_to_vue3:
+  title: Introduction to Vue 3
+  desc: |
+    Frontend Masters Description:
+    Get started quickly with the Vue.js JavaScript framework. You’ll learn how to build reusable
+    components and make them flexible with props, lifecycles, and slots. Use directives to build
+    functionality with markup and learn to make your own custom directives. And learn what’s new in
+    Vue 3 and how to abstract functionality with the new Composition API!
+  started_at: 2020-12-14
+  finished_at:
+  tags: [ vue3, vue, frontend_masters, javascript ]
+  links:
+    - desc:
+      url:
 advanced_css_and_sass:
   title: Advanced CSS and Sass - Flexbox, Grid, Animations and More!
   desc: |
     Udemy Course Description:
-    The most advanced and modern CSS course on the internet: master flexbox, CSS Grid, responsive design, and so much more.
+    The most advanced and modern CSS course on the internet: master flexbox, CSS Grid, responsive
+    design, and so much more.
   started_at: 2020-12-12
   finished_at:
-  tags: [udemy, css, sass, flexbox, grid]
+  tags: [ udemy, css, sass, flexbox, grid ]
   links:
-      - url: https://www.udemy.com/course/advanced-css-and-sass/
+    - url: https://www.udemy.com/course/advanced-css-and-sass/
 build_responsive_real_world_websites:
   title: Build Responsive Real World Websites with HTML5 and CSS3
   desc: |
     Udemy Course Description:
-    The easiest way to learn modern web design, HTML5 and CSS3 step-by-step from scratch. Design AND code a huge project.
+    The easiest way to learn modern web design, HTML5 and CSS3 step-by-step from scratch. Design AND
+    code a huge project.
   started_at: 2020-10-05
   finished_at: 2020-11-11
-  tags: [udemy, html, html5, css, css3, design]
+  tags: [ udemy, html, html5, css, css3, design ]
   links:
     - url: https://www.udemy.com/course/design-and-develop-a-killer-website-with-html5-and-css3/
 javascript30:
@@ -37,7 +54,7 @@ javascript30:
   desc:
   started_at: 2020-10-29
   finished_at: 2020-12-12
-  tags: [javascript]
+  tags: [ javascript ]
   links:
     - desc:
       url: https://javascript30.com/
@@ -45,10 +62,11 @@ complete-javascript-course:
   title: The Complete Javascript Course 2020 - Build Real Projects
   desc: |
     Udemy Course Description:
-    Master JavaScript with the most complete course! Projects, challenges, quizzes, JavaScript ES6+, OOP, AJAX, Webpack
+    Master JavaScript with the most complete course! Projects, challenges, quizzes, JavaScript ES6+,
+    OOP, AJAX, Webpack
   started_at: 2020-09-08
   finished_at:
-  tags: [udemy, javascript]
+  tags: [ udemy, javascript ]
   links:
     - url: https://www.udemy.com/course/the-complete-javascript-course/
 learning_functional_javascript_with_ramda:
@@ -59,7 +77,7 @@ learning_functional_javascript_with_ramda:
     way.
   started_at: 2020-09-15
   finished_at:
-  tags: [udemy, javascript, functional_programming, ramda]
+  tags: [ udemy, javascript, functional_programming, ramda ]
   links:
     - url: https://www.udemy.com/course/learning-functional-javascript-with-ramda/
 data_serialization_examples:
@@ -67,7 +85,7 @@ data_serialization_examples:
   desc: Learned YAML and JSON structure
   started_at: 2020-04-26
   finished_at: 2020-04-26
-  tags: [yaml, json, data_serialization, chad_pairing, ruby]
+  tags: [ yaml, json, data_serialization, chad_pairing, ruby ]
   links:
     - url: https://en.wikipedia.org/wiki/YAML
     - url: https://www.json.org/json-en.html
@@ -85,7 +103,7 @@ code_in_place:
     applied and had over 800 volunteer section leaders to run small weekly Zoom sections for all the students.
   started_at: 2020-04-13
   finished_at: 2020-05-29
-  tags: [python, intro, karel, stanford, testing, doctest, SimpleImage, Pillow]
+  tags: [ python, intro, karel, stanford, testing, doctest, SimpleImage, Pillow ]
   links:
     - desc: Stanford daily article describing the class.
       url: https://www.stanforddaily.com/2020/03/31/stanford-to-offer-free-online-cs-class-during-pandemic/
@@ -110,17 +128,18 @@ web_developer_bootcamp:
   finished_at: 2020-09-15
   notes:
     - lots of the class files were code-alongs and can be used as notes/reference
-  tags: [udemy, web_development, html, bootstrap, css]
+  tags: [ udemy, web_development, html, bootstrap, css ]
   links:
     - url: https://www.udemy.com/course/the-web-developer-bootcamp/
 command_line_ninja:
   title: Learn to be a macOS Command Line Ninja
   desc: |
     Udemy course description:
-    The complete beginner's guide: First gain confidence with macOS Terminal, then master the command line like a pro
+    The complete beginner's guide: First gain confidence with macOS Terminal, then master the
+    command line like a pro
   started_at: 2020-04-25
   finished_at: 2020-05-11
-  tags: [udemy, intro, command_line, terminal]
+  tags: [ udemy, intro, command_line, terminal ]
   links:
     - url: https://www.udemy.com/course/learn-to-be-a-macos-command-line-ninja/
 master_math_python:
@@ -130,7 +149,7 @@ master_math_python:
     Use Python to learn algebra, calculus, graphing, trigonometry and more math topics!
   started_at: 2020-04-25
   finished_at:
-  tags: [udemy, python, math]
+  tags: [ udemy, python, math ]
   links:
     - url: https://www.udemy.com/course/math-with-python/
 git_help:
@@ -138,26 +157,26 @@ git_help:
   desc: Things I've looked up about git to help me do what I want/need to do.
   started_at: 2020-04-25
   finished_at:
-  tags: [git, help, research]
+  tags: [ git, help, research ]
   links:
-      - desc: Make new gitlab repo from a local repo
-        url: https://gitlab.com/help/gitlab-basics/create-project#push-to-create-a-new-project
-      - dec: Gitlab Cheat Sheet
-        url: https://about.gitlab.com/images/press/git-cheat-sheet.pdf
-      - desc: Working with dates in Git
-        url: https://alexpeattie.com/blog/working-with-dates-in-git
-      - desc: using commit --amend & rebase
-        url: https://www.atlassian.com/git/tutorials/rewriting-history
-      - desc: Writing good commit messages
-        url: https://github.com/erlang/otp/wiki/Writing-good-commit-messages
-      - desc: multiline commit messages
-        url: https://stackoverflow.com/questions/29933349/how-can-i-make-git-commit-messages-divide-into-multiple-lines/42078093
+    - desc: Make new gitlab repo from a local repo
+      url: https://gitlab.com/help/gitlab-basics/create-project#push-to-create-a-new-project
+    - dec: Gitlab Cheat Sheet
+      url: https://about.gitlab.com/images/press/git-cheat-sheet.pdf
+    - desc: Working with dates in Git
+      url: https://alexpeattie.com/blog/working-with-dates-in-git
+    - desc: using commit --amend & rebase
+      url: https://www.atlassian.com/git/tutorials/rewriting-history
+    - desc: Writing good commit messages
+      url: https://github.com/erlang/otp/wiki/Writing-good-commit-messages
+    - desc: multiline commit messages
+      url: https://stackoverflow.com/questions/29933349/how-can-i-make-git-commit-messages-divide-into-multiple-lines/42078093
 setting_up_website:
   title: Website How-To Resources
   desc: Things I've used while figuring out how to make and host my first ever website.
   started_at: 2020-04-28
   finished_at:
-  tags: [ci/cd, help, research, hosting, gitlab]
+  tags: [ ci/cd, help, research, hosting, gitlab ]
   links:
     - desc: Gitlab CI/CD Docs
       url: https://docs.gitlab.com/ee/ci/introduction/
@@ -174,7 +193,7 @@ gitlab_stale_cleanup:
     and merge requests on the www-gitlab-com repo.
   started_at: 2020-04-01
   finished_at:
-  tags: [gitlab, chad_pairing, ruby, api, stale, git]
+  tags: [ gitlab, chad_pairing, ruby, api, stale, git ]
   links:
     - desc: Issue for the project
       url: https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/5525
@@ -185,7 +204,7 @@ open_source_contributions:
   desc: Projects worked to practice and contribute to the open-source community while I'm learning.
   started_at: 2020-04-29
   finished_at:
-  tags: [merge_request, open_source, contribution, gitlab]
+  tags: [ merge_request, open_source, contribution, gitlab ]
   links:
     - desc: made first GitLab MR (done following 'Everyone Can Contribute' Virtual Meeting hosted by GitLab)
       ...unfortunately someone beat me to it so mine didn't get merged and was closed instead
@@ -203,7 +222,7 @@ command_line_help:
   desc: Things I've looked up about commands to help me do what I want/need to do.
   started_at: 2020-04-29
   finished_at:
-  tags: [command_line, terminal, help, resources]
+  tags: [ command_line, terminal, help, resources ]
   links:
     - desc: Move and copy files
       url: https://support.apple.com/guide/terminal/move-and-copy-files-apddfb31307-3e90-432f-8aa7-7cbc05db27f7/mac
@@ -214,7 +233,7 @@ testing:
   desc: Testing Info/Resources
   started_at: 2020-04-29
   finished_at:
-  tags: [testing, resources, help]
+  tags: [ testing, resources, help ]
   links:
     - desc:
       url: https://thoughtbot.com/blog/four-phase-test
@@ -229,7 +248,7 @@ python:
   desc: Things I've looked up about Python to help me do what I want/need to do.
   started_at: 2020-05-08
   finished_at:
-  tags: [python, resources, help]
+  tags: [ python, resources, help ]
   notes:
     - tkinter tutorials with notes in the 'eight-bit-avatar-gui' repo
   links:
@@ -242,7 +261,7 @@ self_taught_programmer:
     The Definitive Guide to Programming Professionally
   started_at: 2020-05-11
   finished_at: 2020-05-19
-  tags: [python, basics, jobs, udemy]
+  tags: [ python, basics, jobs, udemy ]
   links:
     - url: https://www.udemy.com/course/self-taught-programmer/
     - desc: Big-O Notation reference
@@ -252,7 +271,7 @@ conferences:
   desc: # TODO
   started_at:
   finished_at:
-  tags: [collision, jamstack, events, conferences]
+  tags: [ collision, jamstack, events, conferences ]
   links:
     - desc: Jamstack Conference Virtual; May 27-28
       url: https://jamstackconf.com/virtual/
@@ -263,7 +282,7 @@ learn-you-a-haskell-for-greater-good:
   desc:
   started_at: 2020-05-30
   finished_at:
-  tags: [book, haskell]
+  tags: [ book, haskell ]
   notes:
     -
   links:
@@ -274,7 +293,7 @@ haskell-programming-from-first-principals:
   desc:
   started_at: 2020-06-04
   finished_at:
-  tags: [book, haskell]
+  tags: [ book, haskell ]
   notes:
     -
   links:
@@ -287,7 +306,7 @@ user-experience-design-essentials:
     Use XD to get a job in UI Design, User Interface, User Experience design, UX design & Web Design
   started_at: 2020-06-25
   finished_at:
-  tags: [adobe_xd, ui, ux, udemy, design]
+  tags: [ adobe_xd, ui, ux, udemy, design ]
   notes:
     -
   links:
@@ -297,7 +316,7 @@ learn_python_the_hard_way: # TODO
   desc:
   started_at:
   finished_at:
-  tags: [python]
+  tags: [ python ]
   links:
     - desc:
       url:
@@ -306,7 +325,7 @@ cis129: # TODO
   desc:
   started_at:
   finished_at:
-  tags: [pima]
+  tags: [ pima ]
   links:
     - desc:
       url:
@@ -315,7 +334,7 @@ cse110: # TODO
   desc:
   started_at:
   finished_at:
-  tags: [asu]
+  tags: [ asu ]
   links:
     - desc:
       url:
@@ -324,7 +343,7 @@ cse205: # TODO
   desc:
   started_at:
   finished_at:
-  tags: [asu]
+  tags: [ asu ]
   links:
     - desc:
       url:
