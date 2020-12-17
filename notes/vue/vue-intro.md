@@ -282,7 +282,64 @@
     ...a bunch of other code...
   </div> 
   ```
-  * this binds a style that changes as we move the mouse
+  * this binds x and y coordinates to this style on mousemove, so the graphic moves as we move the mouse
     
     <img src="images/example6.png" width="250">  
     <img src="images/example6-2.png" width="250">
+  
+### V-FOR
+
+* used above in the 'Vanilla JS vs Vue Example' section (`v-for="item in items"`)
+* it loops through a set of values
+* can also do a static number:
+  ```javascript
+  Vue.createApp({}).mount("#app");
+  ```
+  ```html
+  <div id="app">
+    <ul>
+      <li v-for="num in 5" :key="num">
+        {{ num }}
+      </li>
+    </ul>
+  </div>
+  ```
+  ![static list of numbers](images/example7.png)
+* object example:
+  ```javascript
+  const App = {
+    data() {
+      return {
+        jokes: {
+          question: 'What did one baby prototype say to the other?',
+          answer: `I'll race you to class!`,
+          response: 'groan'
+        }
+      }
+    }
+  }
+  ```
+  ```html
+  <div id="app">
+    <p v-for="(value, key, index) in jokes" :key="value">
+      {{ index }}. {{ key }}: {{ value }}
+    </p>
+  </div>
+  ```
+  ![object example](images/example8.png)
+  * always have access to 'value, key, and index' even if you call them that
+  
+#### KEY
+
+* `:key` is what Vue uses to efficiently track VDOM changes/diffs
+* needs to be unique
+* example from above: `<li v-for="num in 5" :key="num">` - using num to track which one it is --- 1 then 2 then 3...
+
+### V-ONCE and V-PRE
+
+* 
+
+
+
+
+
