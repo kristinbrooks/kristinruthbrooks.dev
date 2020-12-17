@@ -283,5 +283,6 @@
   </div> 
   ```
   * this binds a style that changes as we move the mouse
-    <img src="images/example6.png" width="200">  
-    <img src="images/example6-2.png" width="200">
+    
+    <img src="images/example6.png" width="250">  
+    <img src="images/example6-2.png" width="250">
