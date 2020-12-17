@@ -327,7 +327,9 @@
   </div>
   ```
   ![object example](images/example8.png)
-  * always have access to 'value, key, and index' even if you call them that
+  * always have access to `(value, key, index)` even if you don't name them that --- and they will always be 
+    referenced in that order in the `v-for`
+    ![object example](images/example8-2.png)
   
 #### KEY
 
@@ -337,8 +339,40 @@
 
 ### V-ONCE and V-PRE
 
+* `v-once` will not update once it's been rendered
+* `v-pre` will print out the inner text exactly how it is written, including code (good for documentation)
 * 
-
+  ```html
+  <div id="app">
+    <h3>What is your favorite kind of taco?</h3>
+    <p><input v-model="tacos" /></p>
+    <p v-once="tacos">{{ tacos }}</p>
+    <span v-pre>This is good if I need to show the mustache view of {{ tacos }}</span>
+    <pre>{{ $data }}</pre>
+  </div>
+  ```
+  ```javascript
+    const App = {
+    data() {
+      return {
+        jokes: {
+          tacos: 'I like Al Pastor tacos'
+        }
+      }
+    }
+  }
+  
+  Vue.createApp(App).mount('#app')
+  ```
+  * initial result:
+    ![initial result](images/example9.png)
+    * the `v-pre` kept the formatting of `{{ tacos }}` when and prints it as a string rather than evaluating it
+  * result after changing the input:
+    ![result post changed input](images/example9-2.png)
+    * the `v-once` line remained unchanged after its initial rendering
+    * the `<pre>` tag is a standard html tag that is outputting pretty printed code to the page
+      * the `$` in Vue is often referring to the Vue instance itself --- in this case it will print whatever is in 
+        `data` in the JS code to the page
 
 
 
