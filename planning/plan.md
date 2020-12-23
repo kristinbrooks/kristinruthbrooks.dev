@@ -4,13 +4,19 @@
 
 ### Classes
 
+* Introduction to Vue 3 (Frontend Masters)
+* The Complete JavaScript Course ([Udemy](https://www.udemy.com/course/the-complete-javascript-course/))
+* Advanced CSS and Sass ([Udemy](https://www.udemy.com/course/advanced-css-and-sass/))
+* (The Web Developer Bootcamp ([Udemy](https://www.udemy.com/course/the-web-developer-bootcamp/)) updated weeks 
+  after I completed it so I'm checking out some of the changes.)
+
 ### Projects
 
 ### Reading
 
 - The Pragmatic Programmer
 
-## Upcoming
+## Next/Upcoming
 
 ### Classes
 
