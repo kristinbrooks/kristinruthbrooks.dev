@@ -1,5 +1,7 @@
 # Ideas for Future Studies, Projects, Fun Things, etc.
 
+## Events
+
 ## Classes
 
 * [Purchased Udemy Classes](https://www.udemy.com/home/my-courses/learning/)
