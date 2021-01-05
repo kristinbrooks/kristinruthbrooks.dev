@@ -12,13 +12,54 @@ blank_sample_entry:
   amount:
   notes:
 
+
+new_blank_entry:
+  media_type:
+  title:
+  author/speaker:
+  url:
+  date:
+  amount:
+  notes:
+complexity_theory3:
+  media_type: article
+  title: Computational Complexity Theory
+  author/speaker: Hakan Erbaş
+  url: https://medium.com/@erbashakann/computational-complexity-theory-ab8bdb7f69d
+  date: 2021-01-05
+  amount:
+  notes:
+break_travelling_salesperson_record:
+  media_type: article
+  title: Computer Scientists Break Travelling Salesperson Record
+  author/speaker: Erica Klarreich
+  url: https://www.quantamagazine.org/computer-scientists-break-traveling-salesperson-record-20201008/
+  date: 2021-01-04
+  amount: all
+  notes:
+complexity_theory2:
+  media_type: article
+  title: Complexity Theory
+  author/speaker: Karleigh Moore, Christopher Williams
+  url: https://brilliant.org/wiki/complexity-theory/#:~:text=Complexity%20theory%20is%20a%20central%20topic%20in%20theoretical%20computer%20science.&text=Complexity%20theory%20helps%20computer%20scientists,problems%20in%20its%20complexity%20class.
+  date: 2021-01-04
+  amount:
+  notes:
+complexity_theory1:
+  media_type: article
+  title: Computational Complexity Theory
+  author/speaker: Walter Dean
+  url: https://plato.stanford.edu/entries/computational-complexity/
+  date: 2021-01-04
+  amount: skimmed
+  notes: too advanced for me to fully comprehend at this time
 the_pragmatic_programmer:
   media_type: book (kindle)
   title: The Pragmatic Programmer - Your journey to Mastery, 20th Anniversary Edition
   author/speaker:
   url: https://lccn.loc.gov/2019944178
   date: 2020-8-24
-  amount: on progress
+  amount: in progress
   notes: |
     -
 promise:
