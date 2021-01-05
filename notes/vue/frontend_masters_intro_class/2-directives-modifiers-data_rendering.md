@@ -1,4 +1,4 @@
-# Directives, Modifiers and Data Rendering
+# Directives, Modifiers, and Data Rendering
 
 NOTE: the directives exercise from the class is [here](https://codepen.io/ktown/pen/QWKvqjB).
 
