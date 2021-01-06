@@ -7,8 +7,9 @@
 * Introduction to Vue 3 (Frontend Masters)
 * The Complete JavaScript Course ([Udemy](https://www.udemy.com/course/the-complete-javascript-course/))
 * Advanced CSS and Sass ([Udemy](https://www.udemy.com/course/advanced-css-and-sass/))
-* (The Web Developer Bootcamp ([Udemy](https://www.udemy.com/course/the-web-developer-bootcamp/)) updated weeks 
-  after I completed it so I'm checking out the changes.)
+* (The Web Developer Bootcamp 2020 ([Udemy](https://www.udemy.com/course/the-web-developer-bootcamp/)) updated weeks 
+  after I completed it so I'm checking out the changes. Original version was made in 2015, so among other things, all the ES6 info is new.)
+* Into to Theoretical Computer Science ([Udacity](https://www.udacity.com/course/intro-to-theoretical-computer-science--cs313))  
 
 ### Projects
 
@@ -20,7 +21,6 @@
 
 * The Pragmatic Programmer
 * The Imposter's Handbook: A CS Primer for Self-taught Programmers
-* The Nearly Free University & The Emerging Economy
 
 ## Next/Upcoming
 
@@ -31,6 +31,7 @@
 ### Reading
 
 * Grokking Algorithms
+* The Nearly Free University & The Emerging Economy
 
 ## Completed 
 
