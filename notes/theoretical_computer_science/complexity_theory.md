@@ -13,6 +13,7 @@
   – or *non-deterministic polynomial time* – consisting of those problems which can be correctly decided by some 
   computation of a non-deterministic Turing machine in a number of steps which is a polynomial function of the size 
   of its input. A famous conjecture – often regarded as the most fundamental in all of theoretical computer science – states that P is also properly contained in NP – i.e. P⊊NP." [source](https://plato.stanford.edu/entries/computational-complexity/)
+  
 ## Real World Implications
 
 * can be important to algorithm design and analysis

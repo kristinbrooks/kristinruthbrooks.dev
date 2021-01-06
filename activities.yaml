@@ -13,6 +13,26 @@ blank_sample_entry:
       url:
 
 
+new_blank_entry:
+  title: Fill me in for each activity
+  desc:
+  started_at:
+  finished_at:
+  tags: [ ]
+  links:
+    - desc:
+      url:
+intro-theoretical-computer-science:
+  title: Intro to Theoretical Computer Science
+  desc: |
+    Udacity Course Description:
+    This class teaches you about basic concepts in theoretical computer science -- such as
+    NP-completeness -- and what they imply for solving tough algorithmic problems.
+  started_at: 2021-01-05
+  finished_at:
+  tags: [ computer_science, udacity, complexity_theory, computability ]
+  links:
+    - url:
 introduction_to_vue3:
   title: Introduction to Vue 3
   desc: |
