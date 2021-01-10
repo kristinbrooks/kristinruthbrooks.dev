@@ -22,6 +22,15 @@ new_blank_entry:
   links:
     - desc:
       url:
+flanderizer:
+  title: Flanderizer
+  desc: Takes words entered by the user and gives them antonyms if they enter a negative word.
+  started_at: 2021-01-07
+  finished_at:
+  tags: [ chad_pairing, webapp, vue, nuxt ]
+  links:
+    - desc:
+      url:
 intro-theoretical-computer-science:
   title: Intro to Theoretical Computer Science
   desc: |
