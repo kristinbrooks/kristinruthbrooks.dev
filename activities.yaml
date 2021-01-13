@@ -14,7 +14,7 @@ blank_sample_entry:
 
 
 new_blank_entry:
-  title: Fill me in for each activity
+  title:
   desc:
   started_at:
   finished_at:
@@ -26,11 +26,14 @@ flanderizer:
   title: Flanderizer
   desc: Takes words entered by the user and gives them antonyms if they enter a negative word.
   started_at: 2021-01-07
-  finished_at:
+  finished_at: 2021-01-12
   tags: [ chad_pairing, webapp, vue, nuxt ]
   links:
-    - desc:
-      url:
+    - desc: Made a simple Simpsons/Ned Flanders themed app that takes a word and returns a list of
+    antonyms if the sentiment analysis returns negative. Made as a 'secret santa' style gift for a
+    coworker of Chad's. Not responsive,so it should be viewed in a wed browser with at least a
+    medium sized window.
+    - url: https://upbeat-beaver-f4f7ac.netlify.app/
 intro-theoretical-computer-science:
   title: Intro to Theoretical Computer Science
   desc: |
