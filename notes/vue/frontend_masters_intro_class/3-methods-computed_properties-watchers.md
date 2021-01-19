@@ -1,5 +1,7 @@
 # Methods, Computed Properties, and Watchers
 
+NOTE: the exercise from this section is [here](https://codepen.io/ktown/pen/RwGvdqa)
+
 ## Methods
 
 * bound to the Vue instance --- useful for functions you would like to access in directives, other methods, etc
@@ -339,7 +341,34 @@ computed: {
 * quickly updates as computed changes --- good for search implementations, etc
 
 ![first letter entered in search](images/entered-b.png) ![second letter entered in search](images/entered-bl.png)
+* uses computed to compute a counter
+```html
+<div id="app">
+  <p>counter: {{ counter }}</p>
+  <p>counter computed: {{ countupComp }}</p>
+  <button @click="countup">Increase</button>
+</div>
+```
+```javascript
+const App = {
+  data() {
+    return {
+      counter: 0
+    }
+  }, 
+  methods: {
+    countup() {
+      this.counter++;
+    }
+  },
+  computed: {
+    // another view on the same data
+    countupComp() {
+      return this.counter + 1;
+    }
+  }
+}
 
-
-
-
+Vue.createApp(App).mount('#app')
+```
+* evaluates only when `this.counter` changes

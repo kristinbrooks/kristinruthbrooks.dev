@@ -1,6 +1,6 @@
 # Directives, Modifiers, and Data Rendering
 
-NOTE: the directives exercise from the class is [here](https://codepen.io/ktown/pen/QWKvqjB).
+NOTE: the exercise from this section is [here](https://codepen.io/ktown/pen/QWKvqjB).
 
 * *directives* are the `v-` attributes in the html
 
