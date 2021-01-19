@@ -27,7 +27,7 @@ flanderizer:
   desc: Takes words entered by the user and gives them antonyms if they enter a negative word.
   started_at: 2021-01-07
   finished_at: 2021-01-12
-  tags: [ chad_pairing, webapp, vue, nuxt ]
+  tags: [ chad_pairing, webapp, gitlab, vue, nuxt ]
   links:
     - desc: Made a simple Simpsons/Ned Flanders themed app that takes a word and returns a list of
     antonyms if the sentiment analysis returns negative. Made as a 'secret santa' style gift for a
