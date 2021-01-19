@@ -11,7 +11,7 @@
       (shortcut for `v-on`)
     * we are using the `v-bind` shortcut `:` to bind the style and make the changing background color as we move the 
       mouse (test it out [here](https://codepen.io/ktown/pen/QWKQWaa))
-* example --- this will be an ongoing example that we will keep refining:
+* **example --- this will be an ongoing example that we will keep refining**:
     ```javascript
     const App = {
       data() {
@@ -140,5 +140,206 @@
     }
     ```
     ![Output](images/methods2.png)
+
+## Methods in Forms
+
+```html
+<div id="app">
+  <form @submit.prevent="submitForm">
+    <div>
+      <label for="name">Name:</label><br>
+      <input id="name" type="text" v-model="name" required/>
+    </div>
+    <div>
+      <label for="email">Email:</label><br>
+      <input id="email" type="email" v-model="email" required/>
+    </div>
+    <div>
+      <label for="caps">HOW DO I TURN OFF CAPS LOCK:</label><br>
+      <textarea id="caps" v-model="caps" required></textarea>
+    </div>
+    <button :class="[name ? activeClass : '']" type="submit">Submit</button>
+    <div>
+      <h3>Response from server:</h3>
+      <pre>{{ response }}</pre>
+    </div>
+  </form>
+</div>
+```
+* the `.prevent` stops the page from reloading when the form is submitted
+* should create labels for inputs --- it allows screen readers to read it out
+```javascript
+const App = {
+  data() {
+    return {
+      name: '',
+      email: '',
+      caps: '',
+      response: '',
+      activeClass: 'active'
+    }
+  },
+  methods: {
+    submitForm() {
+      axios.post('//jsonplaceholder.typicode.com/posts', {
+        name: this.name,
+        email: this.email,
+        caps: this.caps
+      }).then(response => {
+        this.response = JSON.stringify(response, null, 2)
+      }).catch(error => {
+        this.response = 'Error: ' + error.response.status
+      })
+    }
+  }
+}
+
+Vue.createApp(App).mount('#app')
+```
+![Form](images/form.png)
+
+## Sorting Table Data with `v-for`
+
+```html
+<div id="app">
+  <h3>Sort titles by: 
+    <button @click="sortLowest">Lowest Rated</button>
+    <button @click="sortHighest">Highest Rated</button>
+  </h3>
+  <table>
+    <thead>
+      <tr>
+        <th v-for="key in columns">
+          {{ key }}
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr v-for="entry in ratingsInfo">
+        <td v-for="key in columns">
+          {{entry[key]}}
+        </td>
+      </tr>
+    <tbody>
+  </table>
+</div>
+```
+```javascript
+const App = {
+  data() {
+    return {
+      columns: ["title", "rating"],
+      ratingsInfo: [
+        { title: `White Chicks`, rating: 82 },
+        { title: `Grey's Anatomy`, rating: 98 },
+        { title: `Prison Break`, rating: 98 },
+        { title: `How I Met Your Mother`, rating: 94 },
+        { title: `Supernatural`, rating: 95 },
+        { title: `Breaking Bad`, rating: 97 },
+        { title: `The Vampire Diaries`, rating: 91 },
+        { title: `The Walking Dead`, rating: 98 },
+        { title: `Pretty Little Liars`, rating: 96 },
+        { title: `Once Upon a Time`, rating: 98 },
+        { title: `Sherlock`, rating: 95 },
+        { title: `Death Note`, rating: 77 },
+        { title: `Naruto`, rating: 88 },
+        { title: `Arrow`, rating: 96 },
+        { title: `Black Mirror`, rating: 80 },
+        { title: `The Originals`, rating: 74 },
+        { title: `The 100`, rating: 97 },
+        { title: `Masha and the Bear`, rating: 81 },
+        { title: `Hunter X Hunter`, rating: 57 },
+        { title: `Marvel's Luke Cage`, rating: 95 },
+        { title: `Marvel's Iron Fist`, rating: 98 }
+      ]
+    }
+  },
+  methods: {
+    sortLowest() {
+      this.ratingsInfo.sort((a, b) => a.rating > b.rating ? 1 : -1);
+    },
+    sortHighest() {
+      this.ratingsInfo.sort((a, b) => a.rating < b.rating ? 1 : -1);
+    }
+  }
+}
+
+Vue.createApp(App).mount('#app')
+```
+* data is hardcoded here, but actually comes from a real netflix api
+* can't use arrow functions in top level of methods because lose the `this.` binding to the data and we need that relationship
+
+![Sort lowest](images/sort-lowest.png) ![Sort highest](images/sort-highest.png)
+
+## Computed Properties
+
+* calculations that will be cached ([definition](https://www.merriam-webster.com/dictionary/cache)) and will only update when needed
+* highly performant, but needs to be used with understanding
+* Simplest example (not a real use case):
+```html
+<div id="app">
+  <h3>Your Name: <input v-model.lazy="userData" /></h3>
+  <h2 v-if="userData">Initial entry: {{ userData }}</h2>
+  <h2 v-if="userData">Computed Value: {{ greeting }}</h2>
+</div>
+```
+```javascript
+const App = {
+  data() {
+    return {
+      userData: ''
+    }
+  },
+  computed: {
+    greeting() {
+      return `You're a monster, ${this.userData}!`
+    }
+  }
+}
+
+Vue.createApp(App).mount('#app')
+```
+* computed property is giving us a new view of that data --- not mutating `userData`, but able to use `userData` and return a different value to it that's slightly different from what the initial was --- `greeting` will only be evaluated if `this.userData` changes
+* `greeting` looks like a method, but it is used how we use data --- it is inserted into the html template
+
+![simplest computed example](images/simple-computed.png)
+
+| Computed | Methods |
+|----------|---------|
+|* runs only when a dependency has changed |* runs whenever an update occurs |
+|* cached |* not cached |
+|* should be used as a property, in place of data |* typically invoked from v-on/@/etc, but flexible |
+|* by default getter only, but you can define a setter |* getter/setter|
+* search added to movie sorting example from above:
+```html
+...
+<tbody>
+<tr v-for="entry in filteredFilms">
+  <td v-for="key in columns">
+    {{entry[key]}}
+  </td>
+</tr>
+<tbody>
+...
+```
+```javascript
+...
+filterText: ''    // in data
+...
+computed: {
+  filteredFilms() {
+    let filter = new RegExp(this.filterText, 'i')
+    return this.ratingsInfo.filter(el => el.title.match(filter))
+  }
+}
+...
+```
+* use regex to match --- not case sensitive
+* filters based on how `this.filterText` compares to the titles in `this.ratingsInfo`
+* quickly updates as computed changes --- good for search implementations, etc
+
+![first letter entered in search](images/entered-b.png) ![second letter entered in search](images/entered-bl.png)
+
+
 
 
