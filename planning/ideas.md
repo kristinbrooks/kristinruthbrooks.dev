@@ -18,6 +18,7 @@
 * [The Odin Project](https://www.theodinproject.com/paths)
 * Artificial Intelligence ([MIT OpenCourseware](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/index.htm?utm_source=OCWDept&utm_medium=CarouselSm&utm_campaign=FeaturedCourse))
 * [List of all MIT OpenCourseware Classes](https://ocw.mit.edu/courses/find-by-topic/#cat=engineering&subcat=computerscience&spec=softwaredesignandengineering)
+* [Become a Full Stack Web Developer](https://github.com/bmorelli25/Become-A-Full-Stack-Web-Developer/blob/master/README.md)
 
 ## Books
 
