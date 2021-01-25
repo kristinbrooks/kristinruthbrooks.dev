@@ -372,3 +372,171 @@ const App = {
 Vue.createApp(App).mount('#app')
 ```
 * evaluates only when `this.counter` changes
+
+## Differences in Vue2 & 3
+
+* surface API is the same
+* Vue 2 filters were deprecated because everything can be done with methods and computed properties
+* in Vue2 everything was in one place --- in Vue3 everything exists in different packages, which lets us exclude parts we don't need to make a smaller build
+
+## Watchers & Vue's Reactivity System
+
+### Reactivity in Vue3
+
+* *reactive programming is programming with asynchronous data streams*
+    * a *stream* is a sequence of ongoing events ordered in time that offer some hooks with which to observe it
+* when we use reactive premises for building applications, this means it's very easy to update state in reaction to events  
+* Recommended Reading: [The Introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754)
+* Sarah's [Video Example](https://slides.com/sdrasner/intro-to-vue3-2?token=jgTfDndR#/35) (if needed...password: !vue!)
+* [Vue3 Reactivity Package](https://github.com/vuejs/vue-next/tree/master/packages/reactivity)
+
+#### How Does Vue3 Do This?
+
+* ~~detect when there's a change in one of the values~~ proxies will do this fpr us
+* track the function that changes it --- do this using `track`
+* trigger the function so it can update the final value --- do this using `trigger`
+
+##### Proxies
+
+* NOTE: new in ES6 --- previously `Object.defineProperty`
+* a proxy is an object that encases another object and allows you to intercept it --- `new Proxy(target, handler)`
+* basic example:
+    ```javascript
+    const dinner = {
+      meal: 'tacos'
+    }
+  
+    const handler = {
+      get(target, prop) {
+        return target[prop]    
+      } 
+    }   
+  
+    const proxy = new Proxy(dinner, handler)
+    console.log(proxy.meal)     
+  
+    // tacos
+    ```
+    * can do other things before return:
+        ```javascript
+        const handler = {
+          get(target, prop) {
+            console.log('intercepted!')
+            return target[prop]    
+          } 
+        }   
+      
+        const proxy = new Proxy(dinner, handler)
+        console.log(proxy.meal)     
+        
+        // intercepted!
+        // tacos
+        ```
+    * the `target[prop]` is not automatically returned, we have to make sure to do it
+    * if we don't return it:
+        ```javascript
+        const handler = {
+          get(target, prop) {
+            console.log('we swapped out your dinner!')
+            return 'burger'
+          } 
+        }   
+      
+        const proxy = new Proxy(dinner, handler)
+        console.log(proxy.meal)     
+        
+        // we swapped out your dinner!
+        // burger
+        ```
+        * this ability in JS is called a TRAP!
+* using `Reflect`:
+    ```javascript
+    const dinner = {
+      meal: 'tacos'
+    }
+  
+    const handler = {
+      get(target, prop, receiver) {
+        return Reflect.get(...arguments)    
+      } 
+    }   
+  
+    const proxy = new Proxy(dinner, handler)
+    console.log(proxy.meal)     
+  
+    // tacos
+    ```
+    * end up with the same thing...so why would we do it?
+        * *** **`Reflect` binds `this` properly** ***
+* using `track`:
+    ```javascript
+    const dinner = {
+      meal: 'tacos'
+    }
+
+    const handler = {
+      get(target, prop, receiver) {
+        track(target, prop)
+        return Reflect.get(...arguments)    
+      } 
+    }   
+  
+    const proxy = new Proxy(dinner, handler)
+    console.log(proxy.meal)     
+  
+    // tacos
+    ```  
+    * return the same thing, but also track the things that are changing --- want to make sure have a function that keeps track of that information --- we will know what is changing about it
+    * *** **`track` (in Vue) saves any changes** ***
+* using `set` and `trigger`:
+    ```javascript
+    const dinner = {
+      meal: 'tacos'
+    }
+
+    const handler = {
+      get(target, prop, receiver) {
+        track(target, prop)
+        return Reflect.get(...arguments)    
+      },
+      set(target, key, value, receiver) {
+        trigger(target, key)
+        return Reflect.set(...arguments)
+      } 
+    }   
+
+    const proxy = new Proxy(dinner, handler)
+    console.log(proxy.meal) 
+  
+    // tacos    
+    ```  
+    * *** **`trigger` (in Vue) runs the changes** ***
+* you don't want to do anything when the tracked value stays the same:
+    ```javascript
+    const dinner = {
+      meal: 'tacos'
+    }
+
+    const handler = {
+      get(target, prop, receiver) {
+        track(target, prop)
+        return Reflect.get(...arguments)    
+      },
+      set(target, key, value, receiver) {
+        let oldValue = target[key]
+        let result = Reflect.set(...arguments)
+        if (oldValue != result) {
+          trigger(target, key)
+        }
+        return result
+      } 
+    }   
+    ```  
+  
+### Base Concepts
+
+* `Set()`
+* `Map()`
+* `WeakMap()`
+
+
