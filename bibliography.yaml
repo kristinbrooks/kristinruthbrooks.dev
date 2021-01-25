@@ -21,6 +21,14 @@ new_blank_entry:
   date:
   amount:
   notes:
+all_the_little_things:
+  media_type: video
+  title: All the Little Things
+  author/speaker: Sandi Metz
+  url: https://www.youtube.com/watch?v=8bZh5LMaSmE
+  date: 2021-01-21
+  amount: all
+  notes: # TODO
 complexity_theory3:
   media_type: article
   title: Computational Complexity Theory
