@@ -533,10 +533,35 @@ Vue.createApp(App).mount('#app')
     }   
     ```  
   
-### Base Concepts
+##### More Base JS Concepts
 
 * `Set()`
+    * a set is a series of *only* values (similar to an array), where any particular value can only be inserted once
+    * example:  
+    ```javascript
+    const myLunchItems = new Set([🌮, 🍔, 🌮])
+    console.log(myLunchItems)
+    
+    // set(2) {"🌮", "🍔"}
+    ```
 * `Map()`
+    * a map is a series of *keys* and *values*, similar to an object, but with some differences:
+        * key/value pairs remember their explicit ordering
+        * performs better in scenarios involving frequent additions and removals
+        * like `Set()`, you can only add key/value pairs once
+        * it has some nice methods like: `size`, `has`, `set`, `clear`, `delete(key)`
+        * example:
+          ```javascript
+          const newMap = new Map()
+          newMap.set('lunch1', '🌮')
+          // Map(1) {"lunch1" => "🌮"}
+          newMap.set('lunch2', '🍔')
+          // Map(2) {"lunch1" => "🌮", "lunch2" => "🍔"}
+          newMap.set('lunch3', '🌮')
+          // Map(2) {"lunch1" => "🌮", "lunch2" => "🍔"}
+          ```
 * `WeakMap()`
-
+    * similar to `Map()`, but the references are held weakly --- meaning, if you delete something *the reference can be garbage collected* (in a `Map()` it can't)
+    * this also means it loses the explicit ordering (Sarah's slide says 'implicit', but I think it should have said 'explicit' because that's what `Map()` has that it's losing)
+    * in Vue3 we want these to be garbage collected
 
