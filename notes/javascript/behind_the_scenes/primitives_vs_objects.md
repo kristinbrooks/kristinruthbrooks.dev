@@ -3,6 +3,7 @@
 # Primitives vs. Objects (Primitive vs. Reference Types)
 
 ![Types](images/types1.png)
+
 (technically primitives are stored in the execution contexts within the call stack, but for simplicities’ sake...)
 
 ## Primitives Example
@@ -31,3 +32,21 @@
       heap => both `me` and `friend` are both still pointing to the same address in the call stack, which is still 
       pointing to the same location in the heap, so the value has changed for both of them
     ![Reference Types](images/ref3.png)
+
+## Examples
+
+* Primitive and Reference Types:
+  
+    ![Primitive and Reference Types Code](./images/types2.png)
+    ![Primitive and Reference Types Output](./images/types2output.png)
+* Copying Objects with `Object.assign()`:
+  
+    ![Copying Object](./images/copy-code.png)
+    ![Copying Object](./images/copy-output.png)
+    * this is a shallow copy --- it only copies things in the first layer
+    
+        ![Shallow Copy Code](./images/shallow-copy-code.png)
+        ![Shallow Copy Output](./images/shallow-copy-output.png)
+        * the last name still changed because it is in the first layer --- but both objects got the array pushed to them because it is a deeply nested object (both the original and the copy both point to the array in the same place in the heap)
+    * a deep clone is much more complex and is usually done with an external library like [lodash](https://lodash.com/docs/4.17.15#cloneDeep)
+    
