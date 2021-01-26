@@ -1,7 +1,7 @@
 **NOTE**: All images from Jonas
 Schmedtmann's [The Complete Javascript Course 2020](https://www.udemy.com/course/the-complete-javascript-course/)
 
-**NOTE**: There are more notes about this subject [here](../keyword_this.md)
+**NOTE**: There are more notes about this subject from another course [here](./keyword_this.md)
 
 # The `this` Keyword
 
