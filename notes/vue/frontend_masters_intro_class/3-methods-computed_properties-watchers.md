@@ -1,6 +1,6 @@
 # Methods, Computed Properties, and Watchers
 
-NOTE: the exercise from this section is [here](https://codepen.io/ktown/pen/RwGvdqa)
+NOTE: the exercises from this section are [here](https://codepen.io/ktown/pen/RwGvdqa) (methods & computed properties) and [here](https://codepen.io/ktown/pen/VwKowYz) (watchers)
 
 ## Methods
 
@@ -379,7 +379,7 @@ Vue.createApp(App).mount('#app')
 * Vue 2 filters were deprecated because everything can be done with methods and computed properties
 * in Vue2 everything was in one place --- in Vue3 everything exists in different packages, which lets us exclude parts we don't need to make a smaller build
 
-## Watchers & Vue's Reactivity System
+## Vue's Reactivity System & Watchers
 
 ### Reactivity in Vue3
 
@@ -389,6 +389,7 @@ Vue.createApp(App).mount('#app')
 * Recommended Reading: [The Introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754)
 * Sarah's [Video Example](https://slides.com/sdrasner/intro-to-vue3-2?token=jgTfDndR#/35) (if needed...password: !vue!)
 * [Vue3 Reactivity Package](https://github.com/vuejs/vue-next/tree/master/packages/reactivity)
+* [More info](https://www.vuemastery.com/courses/vue-3-reactivity/vue3-reactivity)
 
 #### How Does Vue3 Do This?
 
@@ -539,7 +540,7 @@ Vue.createApp(App).mount('#app')
     * a set is a series of *only* values (similar to an array), where any particular value can only be inserted once
     * example:  
     ```javascript
-    const myLunchItems = new Set([🌮, 🍔, 🌮])
+    const myLunchItems = new Set(['🌮', '🍔', '🌮'])
     console.log(myLunchItems)
     
     // set(2) {"🌮", "🍔"}
@@ -559,9 +560,76 @@ Vue.createApp(App).mount('#app')
           // Map(2) {"lunch1" => "🌮", "lunch2" => "🍔"}
           newMap.set('lunch3', '🌮')
           // Map(2) {"lunch1" => "🌮", "lunch2" => "🍔"}
-          ```
+          ```            
+    * Sarah's [Video Example](https://slides.com/sdrasner/intro-to-vue3-2?token=jgTfDndR#/56) (if needed...password: !vue!)          
 * `WeakMap()`
     * similar to `Map()`, but the references are held weakly --- meaning, if you delete something *the reference can be garbage collected* (in a `Map()` it can't)
     * this also means it loses the explicit ordering (Sarah's slide says 'implicit', but I think it should have said 'explicit' because that's what `Map()` has that it's losing)
     * in Vue3 we want these to be garbage collected
 
+### Watchers
+
+* good for asynchronous updates and updates/transitions with data changes
+* can 'watch' any data property declared on the Vue instance --- they will have the same name
+    ```javascript
+    const App = {
+      data() {
+        return {
+          counter: 0
+        }
+      },
+      watch: {
+        counter() {
+          console.log('The counter has changed!')
+        }
+      }
+    }
+        
+    Vue.createApp(App).mount('#app')
+    ```
+* we have access to the old value and the new value      
+    ```javascript
+    watch: {
+      watchedProperty(newValue, oldValue) {
+        // your code
+      }
+    }
+    ```        
+* can gain access to nested values with 'deep':
+    ```javascript
+    watch: {
+      watchedProperty(newValue, oldValue) {
+        deep:true,
+        nestedWatchedproperty(newValue, oldValue) {  
+          // your code
+        }
+      }
+    }
+    ```
+* example:
+    ```javascript
+    const App = {
+        data() {
+            return {
+                counter: 0
+            }
+        },
+        watch: {
+            counter(newValue, oldValue) {
+                console.log(`The counter has changed! It was ${oldValue}, it's now ${newValue}`)
+            }
+        }
+    }
+
+    Vue.createApp(App).mount('#app')
+    
+    // The counter has changed! It was 0, it's now 1       pen.js:10 
+    // The counter has changed! It was 1, it's now 2       pen.js:10 
+    // The counter has changed! It was 2, it's now 1       pen.js:10 
+    // The counter has changed! It was 1, it's now 0       pen.js:10 
+    // The counter has changed! It was 0, it's now 1       pen.js:10 
+    // The counter has changed! It was 1, it's now 2       pen.js:10 
+    // The counter has changed! It was 2, it's now 3       pen.js:10 
+    // The counter has changed! It was 3, it's now 4       pen.js:10 
+    // The counter has changed! It was 4, it's now 5       pen.js:10
+    ```
