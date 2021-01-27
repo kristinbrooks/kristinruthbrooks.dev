@@ -96,6 +96,27 @@ const restaurant = {
 ## &&
 
 * works the opposite of the `||` operator
-* 
+* it short circuits at the first value is falsy and returns that operand without evaluating any following it
+```javascript
+console.log(0 && 'Jonas')   // 0
+console.log(7 && 'Jonas')   // Jonas
+console.log('Hello' && 23 && null && 'Jonas')   // null
+```
 
+### Using in Place of If Statement
 
+* using if statement:
+    ```javascript
+    if (restaurant.orderPizza) {
+      restaurant.orderPizza('mushrooms', 'spinach')   // mushrooms
+                                                      // ▶ ["spinach']
+    }
+    ```
+    * i.e. if the function exists then we call it
+* using short circuiting:
+    ```javascript
+    restuarant.orderPizza && restuarant.orderPizza('mushrooms', 'spinach')
+    ```
+    * if the function doesn't exist it short circuits --- if it does exist then it evaluates the next operand which calls the function
+  
+**NOTE**: just because you can, doesn't mean you should replace an `if` or ternary with `&&` or `||` --- they can often make code more confusing, so use with thoughtfulness
