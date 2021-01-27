@@ -231,7 +231,7 @@ console.log(a, b)   // 23 7
     console.log(o, c)    // 11 23
     ```
 
-### Passing Parameters as Objects
+### Parameters as Objects
 
 * the function will destructure the object so the params can be used
 * it's nice because you don't need to know the order of the parameters
