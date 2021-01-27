@@ -19,8 +19,8 @@
     
 ## Types of Frameworks
 
-* video games
-* mobile apps
+* for video games
+* for mobile apps
 * tons for making web apps
 * frameworks for different languages:
     * Sinatra, Rails for Ruby
@@ -51,6 +51,8 @@
 
 ## Routes
 
+**NOTE**: more notes on routing [here](../apis_routes.md)
+
 ### Get Requests
 
 * the basic format:
@@ -68,7 +70,7 @@
       console.log('Server has started on port 3000!!!');
     });
 
-    ```
+    ``` 
   
 ### Splat `*` Route Matcher
 

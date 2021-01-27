@@ -159,6 +159,6 @@
 
 * in a `for` loop we are dealing with a number, which we are using to access elements of an array
 * in a `forEach` that's abstracted away, we are just dealing with a placeholder name that is used
- inside of a function
+ inside a function
     * more common to use with anonymous functions than named functions
 * there are cases where `forEach` doesn't exist
