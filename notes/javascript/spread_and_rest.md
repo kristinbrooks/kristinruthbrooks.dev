@@ -1,6 +1,6 @@
-# Spread and Rest (ES6)
+# Spread and Rest (...) (ES6)
 
-## The Spread Operator (...)
+## The Spread Operator
 
 * expands an array into all its elements --- basically, unpacking all the array elements at once
     * actually, it works on other things as well, but to start we are going to focus just on arrays
