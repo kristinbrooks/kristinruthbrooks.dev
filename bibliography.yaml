@@ -21,6 +21,14 @@ new_blank_entry:
   date:
   amount:
   notes:
+getting_things_done:
+  media_type: book
+  title: Getting Things Done - The Art of Stress-Free Productivity
+  author/speaker: David Allen
+  url: https://www.amazon.com/Getting-Things-Done-Stress-Free-Productivity-dp-0143126563/dp/0143126563/ref=dp_ob_title_bk
+  date: 2021-02-01
+  amount:
+  notes:
 all_the_little_things:
   media_type: video
   title: All the Little Things
@@ -86,8 +94,7 @@ javascript_callback_functions:
   url: https://www.freecodecamp.org/news/javascript-callback-functions-what-are-callbacks-in-js-and-how-to-use-them/
   date: 2020-09-16
   amount: all
-  notes: see https://gitlab.com/kristinbrooks/notes/-/blob/master/javascript
-  /asynchronous_programming.md
+  notes: see https://gitlab.com/kristinbrooks/notes/-/blob/master/javascript/asynchronous_programming.md
 url_encode_mongodb_atlas_password:
   media_type: video
   title: How to Url Encode Your MongoDB Atlas Connection Password
