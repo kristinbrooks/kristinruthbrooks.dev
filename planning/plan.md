@@ -1,8 +1,8 @@
-# Study Plan
+# Self-Taught Study Plan
 
-## Current
+## **CURRENT**
 
-### Classes
+### *Classes*
 
 * Introduction to Vue 3 (Frontend Masters)
 * The Complete JavaScript Course ([Udemy](https://www.udemy.com/course/the-complete-javascript-course/))
@@ -11,31 +11,41 @@
   after I completed it so I'm checking out the changes. Original version was made in 2015, so among other things, all the ES6 info is new.)
 * Into to Theoretical Computer Science ([Udacity](https://www.udacity.com/course/intro-to-theoretical-computer-science--cs313))  
 
-### Projects
+### *Projects*
 
 #### kristinruthbrooks.dev
 
+* do Nuxt blog tutorial
+* get markdown files up on site
+
 #### cosMaker.place / cosMaker.space
 
-### Reading
+* plan site layout
+* decide which technology will be used
+* decide if backend will be in JS or another language?
+
+### *Reading*
 
 * The Pragmatic Programmer
 * The Imposter's Handbook: A CS Primer for Self-taught Programmers
+* Getting Things Done: The Art of Stress-Free Productivity
 
-## Next/Upcoming
+## **NEXT/UPCOMING**
 
-### Classes
+### *Classes*
 
-### Projects
+### *Projects*
 
-### Reading
+* Redo Chad's Woolleyman Website
+
+### *Reading*
 
 * Grokking Algorithms
-* The Nearly Free University & The Emerging Economy
+* The Nearly Free University & The Emerging Economy (maybe just the intro)
 
-## Completed 
+## **Completed** 
 
-NOTE: this list contains things completed starting from 2020-12-21 when this document was created --- things completed previous to this date can be found in the activities log
+NOTE: this list contains things that were completed starting from 2020-12-21 when this document was created --- things completed previous to this date can be found in the activities log
 
 #### kristinruthbrooks.dev
 
