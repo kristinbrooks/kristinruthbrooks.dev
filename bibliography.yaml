@@ -21,6 +21,13 @@ new_blank_entry:
   date:
   amount:
   notes:
+dynamically_switching_html_elements:
+  media_type: article
+  title: Dynamically Switching From One HMTL Element to Another in Vue
+  author/speaker: Travis Almand
+  url: https://css-tricks.com/dynamically-switching-from-one-html-element-to-another-in-vue/
+  date: 2021-02-02
+  amount: all
 getting_things_done:
   media_type: book
   title: Getting Things Done - The Art of Stress-Free Productivity

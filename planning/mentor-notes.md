@@ -1,5 +1,10 @@
 # Curriculum Meeting Notes
 
+## Things to Bring up at Next Meeting
+
+* move Flanderizer
+* start working on redoing thewoolleyweb.com?
+
 ## High level goals
 
 * get everything about website the way I want
