@@ -36,8 +36,6 @@
 
 ### *Projects*
 
-* Redo Chad's Woolleyman Website
-
 ### *Reading*
 
 * Grokking Algorithms
