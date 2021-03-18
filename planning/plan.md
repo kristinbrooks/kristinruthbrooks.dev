@@ -27,14 +27,15 @@
 ### *Reading*
 
 * The Pragmatic Programmer
-* The Imposter's Handbook: A CS Primer for Self-taught Programmers
-* Getting Things Done: The Art of Stress-Free Productivity
+* Real World Functional Programming
 
 ## **NEXT/UPCOMING**
 
 ### *Classes*
 
 ### *Projects*
+
+* (hopefully) Code-in-Place section leader
 
 ### *Reading*
 
