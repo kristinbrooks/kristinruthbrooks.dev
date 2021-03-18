@@ -21,6 +21,14 @@ new_blank_entry:
   date:
   amount:
   notes:
+real_world_functiona_programming:
+  media_type: book
+  title: Real World Functional Programming With Examples in F# and C#
+  author/speaker: Tomas Petricek with Jon Skeet
+  url: https://www.manning.com/books/real-world-functional-programming
+  date: 2021-03-17
+  amount:
+  notes: reading/working on it with Chad as our book club book
 dynamically_switching_html_elements:
   media_type: article
   title: Dynamically Switching From One HMTL Element to Another in Vue
@@ -34,7 +42,7 @@ getting_things_done:
   author/speaker: David Allen
   url: https://www.amazon.com/Getting-Things-Done-Stress-Free-Productivity-dp-0143126563/dp/0143126563/ref=dp_ob_title_bk
   date: 2021-02-01
-  amount:
+  amount: some
   notes:
 all_the_little_things:
   media_type: video
