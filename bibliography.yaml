@@ -21,6 +21,32 @@ new_blank_entry:
   date:
   amount:
   notes:
+anxiety_apps:
+  media_type: article
+  title: These apps make a game out of relieving anxiety. They may be onto something.
+  author/speaker: Sigal Samuel
+  url: https://www.vox.com/the-highlight/2019/9/17/20863016/anxiety-app-phone-gamification
+  date: 2021-03-20
+  amount: all
+  notes: interesting mix of tech and soft science, about apps designed to help anxiety with games based on theraputic tools
+  (like CBT), seems currently applicable during the current pandemic
+dark_ui_patterns_targeting_children:
+  media_type: article
+  title: THe Dark UX pattterns targeting children - And how in-app advertising proliferated during the pandemic
+  author/speaker: Chris Kernaghan
+  url: https://uxdesign.cc/the-dark-ux-patterns-targeting-children-6c6cb1f0624d
+  date: 2021-03-19
+  amount: all
+  notes: talks about sneaky ad designs targeting kids (particulary in games)
+best_css_framework_2021:
+  media_type: blog
+  title: Yes, here's the best CSS framework in 2021
+  author/speaker: @maisonfutari
+  url: https://itnext.io/yes-heres-the-best-css-framework-in-2021-2c9eb2ced678
+  date: 2021-03-19
+  amount: all
+  notes: describes the 3 types of css frameworks, what the best of each are, and in what circumstances
+  you want want to use each one
 real_world_functiona_programming:
   media_type: book
   title: Real World Functional Programming With Examples in F# and C#
