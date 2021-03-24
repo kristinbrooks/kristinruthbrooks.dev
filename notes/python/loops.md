@@ -3,7 +3,8 @@
 ## for-loops
 
 * used for iterating: going through an iterable one by one
-* 'for-each' loop example:
+
+### 'for-each' loop example
 ```
 name = 'Ted'
 for character in name:
@@ -33,7 +34,9 @@ d
     all_shows.append(show)
   ```
   now all_shows is now `['GOT','NARCOS', 'VICE', 'ARRESTED DEVELOPMENT', 'FRIENDS', 'ALWAYS SUNNY']`
-* standard 'for' loop example:
+
+###'for' loop example
+
   ```
   for i in range(1,11):
   print(i)
@@ -51,6 +54,7 @@ d
   9
   10
   ```
+* if starting at index 0, you only have to give it the ending index
 * second param is not inclusive 
 
 ## while-loops
