@@ -244,3 +244,9 @@
 
 ## Lifetimes
 
+## Annotations
+
+## Elision
+
+## The Static Lifetime
+
