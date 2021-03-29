@@ -14,5 +14,19 @@
     * version 1: Take the next customer from a list. If the customer lives in the UK, show their details. If there are more customers in the list, go to the beginning.
     * version 2: Show customer details of every customer living in the UK.
 * version 1 describes *how* to achieve our goal, while version 2 describes *what* we want to achieve
-* This *how* vs *what* is the difference between imperative and declarative -- the *what* is more readable and reflects the aim of the program.
-* Functional Programming is one way to realize the more general idea of declarative programming
+* this *how* vs *what* is the difference between imperative and declarative -- the *what* is more readable and reflects the aim of the program.
+* functional programming is one way to realize the more general idea of declarative programming
+* declarative style makes it possible to ignore implementation details
+    * write libraries that hide the implementation details
+* declarative libraries can be used in a compositional manner
+    
+## F# Interactive
+
+* the REPL for F#
+* allows you to verify and test code immediately while writing it
+
+### Executing Code
+
+* from command line: type or paste in the code, then type `;;` and press Enter
+* from Visual Studio: select the code and press Alt+Enter to send it to the interactive window
+* from Jetbrains Rider: click the little light bulb in the gutter by the line number and select either 'Send Line to F# Interactive' or 'Send Selection to F# Interactive' depending on where you want to execute a single line or a code block
