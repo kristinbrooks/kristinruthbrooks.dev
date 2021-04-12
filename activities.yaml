@@ -26,8 +26,8 @@ intro_to_rust:
   title: Introduction to the Rust Programming Language
   desc:
   started_at: 2021-03-29
-  finished_at:
-  tags: [ rust, frontend_masters ]
+  finished_at: 2021-03-29
+  tags: [ rust, frontend_masters, live_workshop ]
   links:
     - url: # TODO
 flanderizer:
