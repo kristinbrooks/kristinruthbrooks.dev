@@ -1,8 +1,24 @@
 # 'Introduction to the Rust Programming Language' Workshop from Frontend Masters
 
+## What Can I Build with Rust?
+
+* web servers
+* CLIs
+* native desktop apps
+* in-browser apps via WebAssembly
+* performance-intensive libraries
+* operating systems
+
 ## Why to use?
 
+* Speed, Performance, Going Real Fast
 * like an upgrade to C and C++
+  * has better error messages
+  * nice ergonomics and a language server
+  * (mostly) automatic memory management
+  * a package manager and code formatter
+  * more compiler help with concurrency
+  * lots of compiler help for big code bases
 * "most loved programming language" 2016-2020 on stackoverflow
 
 ## Why not to use?
@@ -18,67 +34,184 @@
 
 ## Misc.
 
+* compiles to either machine code or web assembly
 * can't compile for different systems, with out compiling on that system (i.e. no compiling for windows from mac and vice versa)
 * no classes, prototypes, or inheritance
 * can create your own iterables and define how to iterate
+* in general, Rust prefers to give errors at compile time rather than runtime
+* doesn't have an equivalent of JS's `null` or `undefined`
 
-# PART 1
+# PART 1 : PRIMITIVES
 
 ## Strings
 
-* string interpolation supported by `println`, `format!`, `panic!`(nothing after a panic will run, not like catching an error) specifically -- doesn't work everywhere
+### Hello, World!
+
+* ```rust
+  fn main() {
+    println!("Hello, World!");  // "Hello, World!"
+  }
+  ```
+  * put this in a fie `app.rs` and compile it by `rustc app.rs` and it will generate a binary executable called `app`, which
+  you can run to see the output
+    
+### Defining Variables with `let`
+
+* all variables in rust are declared with `let` --- do not need to initialize it when it is declared, but must be initialized
+  before it's used
+```rust
+fn main() {
+    let greeting = "Hello";
+    let subject = "World";
+
+    println!("{}, {}!", greeting, subject); // "Hello, World!"
+}
+```  
+* `println!` uses **string interpolation** -- replaces first `{}` with `greeting` and second `{}` with `subject`
+  * string interpolation can't be used everywhere
+
+### `format!`
+
+* can also use string interpolation
+* returns the string after making any `{}` substitutions
+```rust
+fn main() {
+    let subject = "World";
+    let greeting = format!("Hello, {}!", subject);
+}
+```
+
+### Crashing with `panic!`
+
+* can also use string interpolation
+* used to intentionally crash a program (no try/catch in Rust so it will really crash) => nothing after the `panic!` will run
+```rust
+fn main() {
+    let crash_reason = "Server wanted a nap.";
+
+    panic!("I crashed! {}", crash_reason);
+
+    println!("This will never get run.");
+}
+
+```
 
 ## Floats 
 
-* dividing by 0, gives infinity (no panic)
+* `println!` also works with numbers
+  ```rust
+  fn main() {
+    let x = 1.1;
+    let y = 2.2;
+  
+    println!("x times y is {}", x * y);
+  }
+  ```
+  * output is `x times y is 2.4200000000000004` because these are [IEEE-754 binary floating-point numbers](https://en.wikipedia.org/wiki/IEEE_754#Binary)
+* dividing by 0, gives infinity (not panic)
 
 ### Mutability
 
 * `let` works, by default, like JS's `const` -- immutable
 * can use `let mut` to make it mutable (less common)
         
-********** find placement locations from slides ************** 
-    
-        ## Functions
-        
-        *********** macros? vs function calls (vs traits?) ****************
-          * more flexible, but can't be passed around like functions (rust has first class functions 
-        
-        ## Type Annotations
-        
-        * statically typed
-        * will never infer the wrong type, will make you specify if it's unsure
-        * when writing functions must specify types of inputs and return
+### Numeric Types
 
+* type errors given at compile time
+* statically type-checked language --- every value has a single type associated with it at compile time and that type 
+  can never change at runtime
+* use *type annotations* to specify exactly which types the values have
+  * ```rust
+    fn main() {
+        let x: f64 = 1.1;
+        let y: f64 = 2.2;
+
+        println!("x times y is {}", x * y);
+    }
+    ```
+    * says that `x` and `y` both have type `f64` (i.e 64-bit floating-point number)
+* Rust has *type inference* --- if it is unable to infer the type it will ask you to annotate the type at compile time --- 
+  will never silently infer the wrong type
+  
+### Functions
+
+* when writing functions must specify types of inputs and return --- not inferred
+  * ```rust
+    fn main() {
+        println!("1.1 times 2.2 is {}", multiply_both(1.1, 2.2));
+    }
+    
+    fn multiply_both(x: f64, y: f64) -> f64 {
+        return x * y;
+    }
+    ```
+    * `main` has no arguments and no return
+    * `multiply_both` takes two `f64` arguments and returns an `f64` value
+* if it ends in `!` it is a **macro**, not a function
+  * macros can use string interpolation, functions can't
+  * can't be passed around like functions --- Rust has first class functions
+  * click [here](https://doc.rust-lang.org/book/ch19-06-macros.html) to read about macros
+  
 ### Sizes
 
-* f64
-* f32
+* `f32` - 4 bits
+* `f64` - 8 bits => more memory used => allows for more precision, but may also slow down the program
 
 ## Integers
 
+* can use `_` where a comma would be in a number --- i.e. `1000` can be written as `1_000`
 * dividing by 0 causes a panic
 
 ### Sizes
 
 * signed:
-  * `i8`
-  * `i16`
-  * `i32`
-  * `i64`
-  * `i128`
+  * `i8` - 8 bits (1B), -127 to 128 
+  * `i16` - 16 bits (2B), -32,768 to 32,767
+  * `i32` - 32 bits (4B), ...
+  * `i64` - 64 bits (8B), ...
+  * `i128` - 128 bits (16B), ...
 * unsigned: 
-  * `u8`
-  * `u16`
-  * `u32`
-  * `u64`
-  * `u128`  
+  * `u8`- 0 to 255
+  * `u16` - 0 to 65,535
+  * `u32` - 0 to 4,294,967,295
+  * `u64` - 0 to 18,446,744,073,709,551,615 
+  * `u128` - 0 to 170,141,183,460,469,231,731,687,303,715,884,105,728
   * `char` - a `u32` that's been Unicode validated
 * packages are available for arbitrary ints, but shouldn't really need anything bigger than `i128` or `u128`
 
 ### Converting Numbers with `as`
 
-* can't mix signed and unsigned
+* `as` can only be used on numeric types
+* if try to use different types interchangeably you get a type mismatch error at compile time
+  ```rust
+  fn main() {
+      let x: f64 = 1.1;
+      let y: f32 = 2.2;
+  
+      println!("x times y is {}", x * y); // ERROR: mismatched types!
+  }
+  ```
+  ```rust
+  fn main() {
+      let x: f64 = 1.1;
+      let y: f32 = 2.2;
+  
+      println!("x times y is {}", x * y as f64); // x times y is 2.4200000524520875
+  }
+  ```
+  * `f32` -> `f64` takes more memory
+  * `f64` -> `f32` can result in information loss
+    * => `f64` -> `f32` -> `f64` can result in a different value than you started out with
+* can't mix signed and unsigned integers
+  ```rust
+  fn multiply(x: i64, y: u8) -> i64 {
+    return x * (y as i64);
+  }
+  
+  fn divide(x: i32, y: u16) -> f64 {
+    return x as f64 / y as f64;
+  }
+  ```
 
 ## Booleans
 
@@ -90,13 +223,55 @@
 
 ### Conditionals
 
+* syntax uses `if`/`else`/`else if` with `{}`
+  ```rust
+  if cats > 1 {
+    println!("Multiple cats!");
+  } else if cats > 1_000 {
+    println!("Too many cats!");
+  } else {
+    println!("Need more cats!")
+  }
+  ```
 * `if` can be used like a ternary, no separate syntax
+  ```rust
+  let suffix = if same_name_as_parent_and_grandparent { 
+    "III" 
+  } else if same_name_as_parent {
+    "Jr"
+  } else if same_name_as_child {
+    "Sr"
+  } else {
+    "!"
+  };
+
+  println!("My name is {}{}", name, suffix);
+  ```
+  * must contain an `else` as a catch all in case all previous conditions are false --- won't compile without it
+* can write on one line if short  
+  ```rust
+  let result = if a > b { a } else { b };
+  ```
 
 ## Statements and Expressions
 
-* if last line in function is an expression, automatically returned (must follow statements --- if multiple expressions need `return`)
+* an *expression* evaluates to a value
+  `cats > 1000`
+* a *statement* does NOT evaluate to a value
+  `println!("Sooo many cats!");`
+  * statements terminate  with `;`
+![Returning an Expression](./images/return-expression.png)
+* if last line in function is an expression, automatically returned (must follow statements --- if multiple expressions then the `return` is needed)
+* comparison:
 
-# PART 2
+![Expression](./images/cats-expression.png)*expression* 
+
+![Statement](./images/cats-statement.png)*statement*
+
+diffs:
+![Differences](./images/cats-statement-diffs.png)
+
+# PART 2: COLLECTIONS
 
 * everything in this part is copy by value
 
@@ -122,7 +297,7 @@
 * bits
 * bytes
 
-# Part 3
+# Part 3: PATTERN MATCHING
 
 ## Emnums
 
@@ -167,7 +342,7 @@
 
 *
 
-# Part 4
+# Part 4: VECTORS
 
 ## Vectors
 
@@ -189,7 +364,7 @@
 
 ### The Heap
 
-# Part 5
+# Part 5: OWNERSHIP
 
 ## Manual Memory Management
 
@@ -228,7 +403,7 @@
 * pass clone instead so original ownership is maintained -- avoids the use-after-move compiler error
 * clones use more memory/sacrifices performance 
 
-# Part 6
+# Part 6: BORROWING
 
 ## Borrowing
 
@@ -240,7 +415,7 @@
 
 * doesn't own the elements, just references them
 
-# Part 7
+# Part 7: LIFETIMES
 
 ## Lifetimes
 
