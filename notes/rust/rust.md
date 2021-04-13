@@ -277,13 +277,69 @@ diffs:
 
 ## Tuples
 
-* can have mixed types
+* a collection of 2 or more values (except for unit, see next section)
+  `let point: (i64, i64, i64) = (0, 0, 0);`
+  * can have mixed types and more or less values
+* assign values from the tuple with name and index
+  ```rust
+  let x = point.0;
+  let y = point.1;
+  let z = point.2;
+  ```
+  or with destructuring
+  ```rust
+  let(x, y, z) = point;
+  ```
+  * can partially destructure by using underscores as placeholder for parts don't care about
+    `let (x, y, _) = point;`, `let (x, _, _) = point;`, `let (_, y, _) = point;`
+* can use `let mut` to make a mutable tuple  
+  ```rust
+  let mut point: (i64, i64, i64) = (0, 0, 0);
+
+  point.0 = 17;
+  point.1 = 42;
+  point.2 = 90;
+  ```
+* tuples can't change size at runtime
 
 ### Unit
 
+* the zero tuple --- has nothing inside of it
+  `let unit: () = ();`
+* used as a return for functions with no return value because every function is required to have a return value (no `void` in Rust) --- if nothing useful to return then by convention it should return `()` --- e.g. `main` and `println!` both return `()`
+  
+
 ## Structs
 
-* can have mixed types
+* syntax sugar for tuples --- identical at runtime (i.e. no performance tradeoffs) --- difference is that at compile time struct elements are referenced by name rather than by position
+* same as point in tuple example, but now the elements are named
+  ```rust
+  struct Point {
+    x: i64,
+    y: i64,
+    z: i64,
+  }
+  ```
+  * examples of how we could construct a new Point:
+    ```rust
+    fn new_point(x: i64, y: i64, z: i64) -> Point {
+      Point { x: x, y: y, z: z }  // or with syntax sugar: Point { x, y, z }
+    }
+    ```
+    or `let point = Point { x: 1, y: 2, z: 3 };`
+* notice we now use `{}` instead of `()` like we did with tuples
+* can also have mixed types
+* can have mutable structs
+  `let mut point = Point { x: 1, y: 2, z: 3 };` and can do things like `point.x = 5;`
+* getting values out (using second new point example from above)
+  ```rust
+  let x = point.x;                    // with struct name and element name
+  let Point { x, y, z } = point;      // with destructuring
+  let Point { x, y: _, z } = point;   // destructuring when don't care about y
+  let Point { x, z, .. } = point;     // pretend all other fields are underscores
+  let Point { x, .. } = point;
+  ```
+* can't change number of elements or names of elements at runtime 
 * possible to put functions in a struct, but not straight forward
 
 ## Arrays
@@ -299,7 +355,7 @@ diffs:
 
 # Part 3: PATTERN MATCHING
 
-## Emnums
+## Enums
 
 * type goes after `enum`, then assign variants
 * ```rust
