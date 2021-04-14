@@ -291,7 +291,15 @@ diffs:
   let(x, y, z) = point;
   ```
   * can partially destructure by using underscores as placeholder for parts don't care about
-    `let (x, y, _) = point;`, `let (x, _, _) = point;`, `let (_, y, _) = point;`
+    ```rust
+    let (x, y, _) = point;
+    ```
+    ```rust
+    let (x, _, _) = point;
+    ```
+    ```rust
+    let (_, y, _) = point;
+    ```
 * can use `let mut` to make a mutable tuple  
   ```rust
   let mut point: (i64, i64, i64) = (0, 0, 0);
@@ -334,24 +342,78 @@ diffs:
 * getting values out (using second new point example from above)
   ```rust
   let x = point.x;                    // with struct name and element name
+  ```
+  ```rust
   let Point { x, y, z } = point;      // with destructuring
+  ```
+  ```rust
   let Point { x, y: _, z } = point;   // destructuring when don't care about y
+  ```
+  ```rust
   let Point { x, z, .. } = point;     // pretend all other fields are underscores
+  ```
+  ```rust
   let Point { x, .. } = point;
   ```
+  * notice in second to last example, because they are named, the order doesn't matter
 * can't change number of elements or names of elements at runtime 
 * possible to put functions in a struct, but not straight forward
 
 ## Arrays
 
-* no mixed types
-* fixed length
-* can iterate (tuples and structs not iterable -- over values or fields)
+`let mut years: [i32; 3] = [1995, 2000, 2005];`
+* NO mixed types --- all elements in example must be of type `i32`
+* fixed-length --- example has fixed length of 3 elements
+* get values out
+  ```rust
+  let first_year = years[0];  // by index/name --- can use other things as long as not out of bounds because 
+                              //                     it will panic if out of bounds
+  ```
+  ```rust
+  let [_, second_year, third_year] = years;     // with destructuring
+  ```
+* assigning
+  ```rust
+  years[2] = 2010;  // compile time check, never panic
+  ```
+  ```rust
+  years[x] = 2010;  // runtime check (because it doesn't necessarily know what x will be) and can potentially panic
+  ```
+* can iterate (tuples and structs NOT iterable -- over values or fields)
+  ```rust
+  for year in years.iter() {
+    println!("Next year: {}", year + 1);
+  }
+  ```
+  * allowed to iterate because always know what the type will be (tuples can have mixed types)
 
 ## Memory
 
-* bits
-* bytes
+![memory 1](images/memory1.png)
+
+![memory 2](images/memory2.png)
+
+![memory 3](images/memory3.png)
+
+![memory 4](images/memory4.png)
+
+![memory 5](images/memory5.png)
+
+![memory 6](images/memory6.png)
+
+![memory 7](images/memory7.png)
+
+![memory 8](images/memory8.png)
+
+![memory 9](images/memory9.png)
+
+![memory 10](images/memory10.png)
+
+![memory 11](images/memory11.png)
+
+![memory 12](images/memory12.png)
+
+![memory 13](images/memory13.png)
 
 # Part 3: PATTERN MATCHING
 
