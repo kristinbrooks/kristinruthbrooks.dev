@@ -1,4 +1,4 @@
-# Javascript Objects
+# Javascript Objects Literals
 
 * uses `{}`
 * stores data in key-value pairs
@@ -177,6 +177,23 @@
   
     john.calcAge();
     ```
+### ES6 Enhancement
+
+* no longer need to write `function` or use `;` in the method declarations
+* example:
+    ```javascript
+    let john = {
+      firstName: 'John',
+      lastName: 'Smith',
+      birthYear: 1992,
+      family: ['Jane', 'Mark', 'Bob', 'Emily'],
+      job: 'teacher',
+      isMarried: false,
+      calcAge() {
+          this.age = 2020 - this.birthYear;  
+      }
+    };
+    ```
 
 ## The Keyword `this`
 
@@ -192,3 +209,80 @@
     }
     ```
 * **NOTE**: for a lot more detail on `this` see the file `notes/javascript/keyword_this.md`
+
+## Enhanced Object Literals (ES6)
+
+### An Object Contained in Another Object
+
+* in this example we want `restaurant` to contain `operatingHours`
+```javascript
+const operatingHours = {
+thu: {
+open: 12,
+close: 22,
+},
+fri: {
+open:11,
+close: 23,
+},
+sat: {
+open: 0, 
+close:24
+},
+}
+
+const restaurant = {
+name: 'Classico Italiano',
+location: 'Via Angelo Tavanti 23, Firenze, Italy',
+categories: ['Italian', 'Pizzeria', 'Vegetarian', 'Organic'],
+starterMenu: ['Focaccia', 'Bruschetta', 'Garlic Bread', 'Caprese Salad'],
+mainMenu: ['Pizza', 'Pasta', 'Risotto'],
+order: function(starterIndex, mainIndex) {
+return [this.starterMenu[starterIndex], this.mainMenu[mainIndex]]
+},
+// pre ES6:
+// openingHours: openingHours  
+  
+// with ES6:
+openingHours,  
+orderDelivery({
+starterIndex = 1,
+mainIndex = 0,
+time = '20:00',
+address,
+}) {
+console.log(`Order recieved! ${this.starterMenu[starterIndex]}  and ${this.mainMenu[mainIndex]} will be delivers to ${address} at ${time}`)
+},
+orderPasta(ing1, ing2, ing3) {
+console.log(`Here is your delicious pasta with ${ing1}, ${ing2}, and ${ing3}.`)
+},
+orderPizza(mainIngredient, ...additionalIngredients) {
+// just going to log them here, but really you'd do something with the ingredients
+console.log(mainIngredient)
+console.log(additionalIngredients)
+},
+}
+```
+
+### Compute Property Names
+
+* want to pull the days from the array into the object
+```javascript
+const weekdays = ['mon', 'tues', 'wed', 'thu', 'fri', 'sat', 'sun']
+
+const operatingHours = {
+[weekdays[3]]: {
+open: 12,
+close: 22,
+},
+[weekdays[4]]: {
+open:11,
+close: 23,
+},
+[`day-${2 + 4}`]: {   // different just to show that you can use other ways to compute property names 
+                      // as well, not just arrays
+open: 0,
+close:24
+},
+}
+```
