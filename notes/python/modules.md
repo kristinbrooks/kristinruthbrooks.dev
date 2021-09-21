@@ -6,4 +6,4 @@
   * examples: math, keyword, statistics, etc.
 * to use a module you must `import` it, then you can use its functionality
   * imports should be at the top of file
-  * use `name_of_module.function(params)
+  * use `name_of_module.method(params)

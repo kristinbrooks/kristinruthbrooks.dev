@@ -28,7 +28,7 @@
           }
         };
         ```
-      
+
 ## Declaring and Initializing
 
 * declare empty objects: `let objectName = {}`, `let objectName = new Object()`
@@ -47,9 +47,10 @@
       key3: value3
     };
     ```
+
 ## Retrieving Data
 
-* to retrieve data you have two options: 
+* to retrieve data you have two options:
     * bracket notation --- `objectName['key']` --- key must be input as a string
         * example: `person['name']`
         * similar to arrays but with a string key instead of an index number
@@ -72,7 +73,7 @@
         * can't use this notation if the key starts with a number
         * can't use if key has a space in it
         * can't use a variable for the key like with bracket notation (no `person.str`)
-    
+
 ## Updating Data
 
 * access a property and reassign it
@@ -105,11 +106,11 @@
       person.age = 21;
       person.city = 'LA';
       ```
-      
+
 ## Comparison with Arrays
 
 * |Arrays                                    |Objects                                           |
-  |------------------------------------------|--------------------------------------------------|
+    |------------------------------------------|--------------------------------------------------|
   |- list of elements                        |- no specific order                               |
   |- specific order                          |- use key-value pairs                             |       
   |- every item is bound to an index         |- sometimes called dictionaries in other languages|
@@ -118,9 +119,8 @@
   |- access elements by index                |- access pairs by key with bracket or dot notation|
   |- use `push` to add                       |- `objectName.key = value` to add                 |
   |- `arrayName[index] = newInfo` to reassign|- `objectName.key = newValue` to reassign         |
-  
-* can think of arrays as a special type of object where the keys are always numbers and they're
- always in order
+
+* can think of arrays as a special type of object where the keys are always numbers and they're always in order
     * actually is an object behind the scene
 
 ## Nested Arrays and Objects
@@ -141,18 +141,18 @@
       } 
     ]
     ```
-  * to access the second comment of the second post - `posts[1].comments[1]`
+    * to access the second comment of the second post - `posts[1].comments[1]`
 
 ## Adding Methods to Objects
 
 * a method is a function that is a property in an object
 * it will be a value (=> it will have a key)
-* the value method is written as an anonymous function 
+* the value method is written as an anonymous function
 * call with `objectName.key(arguments to pass to value method)`
-* methods help keep code organized and grouped logically together vs. writing all the functions
- separately outside the object
-* methods in objects help avoid namespace collisions --- can have functions named the same
- thing and they don't conflict because they are stored in different objects
+* methods help keep code organized and grouped logically together vs. writing all the functions separately outside the
+  object
+* methods in objects help avoid namespace collisions --- can have functions named the same thing and they don't conflict
+  because they are stored in different objects
     * example: could have two delete functions - `blogPost.delete` and `comment.delete`
 * example:
     ```javascript
@@ -177,6 +177,7 @@
   
     john.calcAge();
     ```
+
 ### ES6 Enhancement
 
 * no longer need to write `function` or use `;` in the method declarations
@@ -215,74 +216,78 @@
 ### An Object Contained in Another Object
 
 * in this example we want `restaurant` to contain `operatingHours`
+
 ```javascript
 const operatingHours = {
-thu: {
-open: 12,
-close: 22,
-},
-fri: {
-open:11,
-close: 23,
-},
-sat: {
-open: 0, 
-close:24
-},
+  thu: {
+    open: 12,
+    close: 22,
+  },
+  fri: {
+    open: 11,
+    close: 23,
+  },
+  sat: {
+    open: 0,
+    close: 24
+  },
 }
 
 const restaurant = {
-name: 'Classico Italiano',
-location: 'Via Angelo Tavanti 23, Firenze, Italy',
-categories: ['Italian', 'Pizzeria', 'Vegetarian', 'Organic'],
-starterMenu: ['Focaccia', 'Bruschetta', 'Garlic Bread', 'Caprese Salad'],
-mainMenu: ['Pizza', 'Pasta', 'Risotto'],
-order: function(starterIndex, mainIndex) {
-return [this.starterMenu[starterIndex], this.mainMenu[mainIndex]]
-},
+  name: 'Classico Italiano',
+  location: 'Via Angelo Tavanti 23, Firenze, Italy',
+  categories: ['Italian', 'Pizzeria', 'Vegetarian', 'Organic'],
+  starterMenu: ['Focaccia', 'Bruschetta', 'Garlic Bread', 'Caprese Salad'],
+  mainMenu: ['Pizza', 'Pasta', 'Risotto'],
+  order: function (starterIndex, mainIndex) {
+    return [this.starterMenu[starterIndex], this.mainMenu[mainIndex]]
+  },
 // pre ES6:
-// openingHours: openingHours  
-  
+// operatingHours: operatingHours  
+
 // with ES6:
-openingHours,  
-orderDelivery({
-starterIndex = 1,
-mainIndex = 0,
-time = '20:00',
-address,
-}) {
-console.log(`Order recieved! ${this.starterMenu[starterIndex]}  and ${this.mainMenu[mainIndex]} will be delivers to ${address} at ${time}`)
-},
-orderPasta(ing1, ing2, ing3) {
-console.log(`Here is your delicious pasta with ${ing1}, ${ing2}, and ${ing3}.`)
-},
-orderPizza(mainIngredient, ...additionalIngredients) {
+  operatingHours,
+  orderDelivery({
+                  starterIndex = 1,
+                  mainIndex = 0,
+                  time = '20:00',
+                  address,
+                }) {
+    console.log(`Order recieved! ${this.starterMenu[starterIndex]}  and ${this.mainMenu[mainIndex]} will be delivers to ${address} at ${time}`)
+  },
+  orderPasta(ing1, ing2, ing3) {
+    console.log(`Here is your delicious pasta with ${ing1}, ${ing2}, and ${ing3}.`)
+  },
+  orderPizza(mainIngredient, ...additionalIngredients) {
 // just going to log them here, but really you'd do something with the ingredients
-console.log(mainIngredient)
-console.log(additionalIngredients)
-},
+    console.log(mainIngredient)
+    console.log(additionalIngredients)
+  },
 }
 ```
 
 ### Compute Property Names
 
 * want to pull the days from the array into the object
+
 ```javascript
 const weekdays = ['mon', 'tues', 'wed', 'thu', 'fri', 'sat', 'sun']
 
 const operatingHours = {
-[weekdays[3]]: {
-open: 12,
-close: 22,
-},
-[weekdays[4]]: {
-open:11,
-close: 23,
-},
-[`day-${2 + 4}`]: {   // different just to show that you can use other ways to compute property names 
-                      // as well, not just arrays
-open: 0,
-close:24
-},
+  [weekdays[3]]: {
+    open: 12,
+    close: 22,
+  },
+  [weekdays[4]]: {
+    open: 11,
+    close: 23,
+  },
+  [`day-${2 + 4}`]: {   // different just to show that you can use other ways to compute property names 
+    // as well, not just arrays
+    open: 0,
+    close: 24
+  },
 }
 ```
+
+“
