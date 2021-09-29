@@ -22,6 +22,15 @@ new_blank_entry:
   links:
     - desc:
       url:
+gitlab_api_optimization:
+  title: # TODO
+  desc:
+  started_at: 2021-09-27
+  finished_at:
+  tags: [ optimization, gitlab, chad_pairing, ruby ]
+  links:
+    - desc:
+      url:
 intro_to_rust:
   title: Introduction to the Rust Programming Language
   desc:

@@ -4,7 +4,7 @@
 
 ### *Classes*
 
-* Introduction to Vue 3 (Frontend Masters)
+[comment]: <> (* Introduction to Vue 3 &#40;Frontend Masters&#41;)
 * The Complete JavaScript Course ([Udemy](https://www.udemy.com/course/the-complete-javascript-course/))
 * Advanced CSS and Sass ([Udemy](https://www.udemy.com/course/advanced-css-and-sass/))
 * (The Web Developer Bootcamp 2020 ([Udemy](https://www.udemy.com/course/the-web-developer-bootcamp/)) updated weeks 
@@ -34,8 +34,6 @@
 ### *Classes*
 
 ### *Projects*
-
-* (hopefully) Code-in-Place section leader
 
 ### *Reading*
 

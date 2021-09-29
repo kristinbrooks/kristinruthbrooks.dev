@@ -21,6 +21,14 @@ new_blank_entry:
   date:
   amount:
   notes:
+how_to_performance:
+  media_type: video
+  title: How to Performance
+  author/speaker: Eileen Uchitelle
+  url: http://videos.goruco.com/2015/eileen-uchitelle-how-to-performance
+  date: 2021-09-27
+  amount: all
+  notes: # TODO
 anxiety_apps:
   media_type: article
   title: These apps make a game out of relieving anxiety. They may be onto something.

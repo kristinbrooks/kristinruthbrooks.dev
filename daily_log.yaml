@@ -104,12 +104,8 @@
 2021-04-15:
   - typing practice
   - helping Chad refactor class heirarchy to be type safe in Ruby
-2021-04-19:
-  -
 2021-04-20:
   - reviewing and flushing out Rust notes from FM Workshop
-2021-04-21:
-  -
 2021-04-23:
   - studied training materials for Code in Place week 1
   - lead first Code in Place section
@@ -120,5 +116,14 @@
 2021-09-20:
   - started reviewing RWFP
 2021-09-21:
-  -reviewing RWFP
-  -learning basics of using Jetbrains Rider
+  - reviewing RWFP
+  - learning basics of using Jetbrains Rider
+2021-09-22:
+  - Chad helped get Rider working properly
+  - worked on F# examples from RWFP
+2021-09-27:
+  - watched 'How to Performance' video
+  - worked with Chad on script to generate nested test groups/projects on Gitlab to work on optimization
+2021-09-28:
+  - school housekeeping--timesheets, planning, etc.
+  - worked with Chad on getting benchmarks for the slow API calls for info on the generated nested groups/projects
