@@ -21,6 +21,22 @@ new_blank_entry:
   date:
   amount:
   notes:
+how_to_think_like_a_programmer:
+  media_type: video
+  title: How To Think Like A Programmer
+  author/speaker: Andy Harris
+  url: https://www.youtube.com/watch?v=azcrPFhaY9k
+  date: 2021-09-29
+  amount: all
+  notes: # TODO
+performance_matters:
+  media_type: video
+  title: Performance Matters
+  author/speaker: Emery Berger
+  url: https://www.youtube.com/watch?v=r-TLSBdHe1A
+  date: 2021-09-29
+  amount: all
+  notes: # TODO
 how_to_performance:
   media_type: video
   title: How to Performance
