@@ -1,4 +1,0 @@
-# Tuples, Lists, and Functions
-
-## 
-
