@@ -25,4 +25,23 @@
 ## Lightweight Syntax
 
 * indentation determines where constructs start and finish
-* 
+* `;;` is used to terminate entries in F# Interactive
+* use `in` to write `let` definitions on a single line
+  * example: `let pat = expr1 in expr2`
+  * the compiler inserts the `in` if `expr2` is column-aligned with the `let` keyword on a subsequent line
+
+## Scope
+
+* for variables defined with `let`, the scope is the entire expression that follows the definition, but not the definition itself
+  * they follow a top-down order
+    * ```
+      let badDefinition1 =
+          let words = splitAtSpaces text
+          let text = "We three kings"
+          words.Length
+      ```
+      * `error FS0039: The value or constructor 'text' is not defined`     
+    * ```
+      let badDefinition2 = badDefinition2 + 1
+      ```
+      * `error FS0039: The value or constructor 'badDefinition2' is not defined` 
