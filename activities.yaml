@@ -22,6 +22,19 @@ new_blank_entry:
   links:
     - desc:
       url:
+joy_of_coding_academy:
+  title: Joy of Coding Academy
+  desc: # TODO
+  started_at: 2021-11-30
+  finished_at:
+  tags: [ ]
+  links:
+    - desc: website for The Joy of Coding Academy
+      url: https://joyofcoding.academy/
+    - desc: Joy of Coding Facebook Group
+      url: https://www.facebook.com/groups/644320339502166
+    - desc: Emily Hill's Linkedin
+      url: https://www.linkedin.com/in/emily-hill-6921b92
 expert_f-sharp_4:
   title: Expert F-sharp 4.0
   desc:
