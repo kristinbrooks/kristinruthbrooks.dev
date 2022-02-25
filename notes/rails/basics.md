@@ -36,3 +36,43 @@
 * `.gitignore` - This file tells git which files (or patterns) it should ignore. See [GitHub - 
   Ignoring files](https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files) for more info about ignoring files.
 * `.ruby-version` - This file contains the default Ruby version.
+
+## Starting the Web Server
+
+* from the application's directory use `bin/rails server`
+* starts the default web server, Puma, that comes with Rails
+
+## Stopping the Web Server
+
+* `ctrl-c
+
+## Autoloading
+
+* Rails apps **do not** use `require` to load application code
+* application classes and modules are available everywhere => **should not** load anything in 
+  `app` with `require`
+* only need `require` in two cases:
+  * to load files under the `lib` directory
+  * to load gem dependencies that have `require: false` in the `Gemfile`
+
+## Generating a Model
+
+* a *model* is a Ruby class used to represent data
+* they can interact with the app's database through a Rails feature called *Active Record*
+* names are singular
+  * use command `bin/rails generate model <Model name> <any colums you want to create with the 
+    generator>`
+    * example: `bin/rails generate model Article title:string body:text`
+      * this generates the model:
+        ```ruby
+        class CreateArticles < ActiveRecord::Migration[7.0]
+          def change
+            create_table :articles do |t|
+              t.string :title
+              t.text :body
+
+              t.timestamps
+            end
+          end
+        end
+        ```

@@ -1,5 +1,7 @@
 # Git
 
+* **NOTE: older repos will have `master` rather than `main`**
+
 (note: see command_line notes to find info on VIM)
 
 * version control system
@@ -41,8 +43,8 @@ the `.gitignore` directory
 
 * `git init` - initializes empty git repository (easier to make new repository on github/gitlab first and then clone it)
 * `git remote add origin https:/...` - connect repository to a blank github repository at the address "https:/..."
-* `git push --set-upstream git@gitlab.com:kristinbrooks/new-project-name.git master` - makes a new project on gitlab and
-pushes my local repository to master
+* `git push --set-upstream git@gitlab.com:kristinbrooks/new-project-name.git main` - makes a new 
+  project on gitlab and pushes my local repository to main
 * `git clone https://...` - clone new github/gitlab repository with address "https://..."
 
 ## Checkout
@@ -121,4 +123,5 @@ changes between two trees, changes between two blob objects, or changes between 
 
 ## Resetting
 
-* `git reset --hard <upstream/master, origin/master>` - Resets the index and working tree. Any changes to tracked files in the working tree since <commit> are discarded [reset docs](https://git-scm.com/docs/git-reset)
+* `git reset --hard <upstream/main, origin/main>` - Resets the index and working tree. Any 
+  changes to tracked files in the working tree since <commit> are discarded [reset docs](https://git-scm.com/docs/git-reset)
