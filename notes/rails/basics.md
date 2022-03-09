@@ -1,5 +1,8 @@
 # Rails Basics
 
+* the following notes are from [this tutorial](https://guides.rubyonrails.
+* org/getting_started.html)
+
 ## Creating a New Application
 
 * `$ rails new application-name` - creates a Rails app called Application-name in 
@@ -7,10 +10,6 @@
   * see all options accepted by the Rails application generator with `$ rails new --help`
 
 ### Contents of the New Application's Directory
-
-* the following folder descriptions are copied from [here](https://guides.rubyonrails.
-  org/getting_started.html#creating-a-new-rails-project-installing-rails)
-
 
 * `app/` - Contains the controllers, models, views, helpers, mailers, channels, jobs, and assets for your application. You'll focus on this folder for the remainder of this guide.
 * `bin/` - Contains the `rails` script that starts your app and can contain other scripts you use to set up, update, deploy, or run your application.
@@ -76,3 +75,12 @@
           end
         end
         ```
+
+## Database Migrations
+
+* used to alter the structure of an application's database
+* migration command: `bin/rails db:migrate`
+* in Rails, migrations are database-agnostic
+
+## Using Model to Interact with the Database
+
