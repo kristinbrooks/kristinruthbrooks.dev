@@ -22,6 +22,15 @@ new_blank_entry:
   links:
     - desc:
       url:
+anti_if_course:
+  title: # TODO
+  desc:
+  started_at:
+  finished_at:
+  tags: [ ]
+  links:
+    - desc:
+      url: https://courses.arkademy.dev/courses/713/curriculum
 joy_of_coding_academy:
   title: Joy of Coding Academy
   desc: # TODO
