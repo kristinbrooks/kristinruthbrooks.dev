@@ -25,13 +25,13 @@ just think of it as unordered and use key/value lookups
     * start/end with `{}`
     * Key:Value pairs separated by colon
     * each pair separated by comma
-    * example: `ages = ['Chris': 32, 'Brahm': 23, 'Mehran': 50}`
+    * example: `ages = {'Chris': 32, 'Brahm': 23, 'Mehran': 50}`
 
 ## accessing elements
 
 * to look up/access a value use `dict[key]`
 * exception (`KeyError`) raised if you try to look up key that doesn't exist
-    * use `in` or `not in` to see if a key in in a dictionary (called checking membership)
+    * use `in` or `not in` to see if a key is in a dictionary (called checking membership)
 * can also use `dict.get(key)` to access the value of a key
     * Returns None if the key doesn't exist
         * this is nice because you don't get a `KeyError`
@@ -62,7 +62,7 @@ just think of it as unordered and use key/value lookups
 
 * `dict[key] = value` assigns a value to a key
     * this will create the key if it doesn't already exist
-    * if reassign, it will overwrite existing value
+    * if reassigned, it will overwrite existing value
     * example: 
         ```
         phone = {}
