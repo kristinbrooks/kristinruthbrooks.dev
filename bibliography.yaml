@@ -21,6 +21,14 @@ new_blank_entry:
   date:
   amount:
   notes:
+grokking_algorithms:
+  media_type: book
+  title: grokking algorithms
+  author/speaker: Aditya Y. Bhargava
+  url: # TODO
+  date:
+  amount:
+  notes:
 how_to_think_like_a_programmer:
   media_type: video
   title: How To Think Like A Programmer
