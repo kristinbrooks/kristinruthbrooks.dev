@@ -70,7 +70,7 @@ changes between two trees, changes between two blob objects, or changes between 
 * `git sw -c new_branch_name` - create new branch and switch to it (switch alias `sw`)
 * `git cherry-pick commit_sha` - puts the sha on the tip of a new branch 
     * if doing this make sure remaining commit/s on original branch are still intact
-* `cherry-pick <current-branch>..<other-branch>` - cherry-pick from one branch to another branch
+* `git cherry-pick <current-branch>..<other-branch>` - cherry-pick from one branch to another branch
     * example: 
         ```
         git checkout Branch1
