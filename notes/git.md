@@ -65,12 +65,33 @@ changes between two trees, changes between two blob objects, or changes between 
 
 ## Branches
 
-* `git branch new_branch_name` creates a new branch, but does not switch to it
+* `git branch new_branch_name` - creates a new branch, but does not switch to it
 * `git sw name_of_branch_want_to_switch_to` - switch branches (old way is `git co branch_name`)
 * `git sw -c new_branch_name` - create new branch and switch to it (switch alias `sw`)
 * `git cherry-pick commit_sha` - puts the sha on the tip of a new branch 
     * if doing this make sure remaining commit/s on original branch are still intact
-
+* `cherry-pick <current-branch>..<other-branch>` - cherry-pick from one branch to another branch
+    * example: 
+        ```
+        git checkout Branch1
+        git cherry-pick Branch1..Branch2
+        ```
+    * start with this:
+        ```
+        a -- b -- c                  <-- Master
+            \     \
+             \      d -- e           <-- Branch1
+              \
+                f -- g               <-- Branch2
+        ```
+    * get this:
+        ```
+        a -- b -- c                  <-- Master
+            \     \
+             \      d -- e -- f -- g <-- Branch1 (Cherry-Pick f & g)
+              \
+                f -- g               <-- Branch2
+        ```
 ## Pulling
 
 * `git pull` - runs `git fetch` and calls `git merge` to merge the retrieved branch heads into the current branch
