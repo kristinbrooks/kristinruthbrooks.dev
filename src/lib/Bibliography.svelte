@@ -1,5 +1,5 @@
 <script>
-  import bibliographyYaml from '../../bibliography.yaml?raw'
+  import bibliographyYaml from '../../self-taught/bibliography.yaml?raw'
   import yaml from 'js-yaml'
   import _ from 'lodash'
 

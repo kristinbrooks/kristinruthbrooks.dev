@@ -206,7 +206,7 @@ web_developer_bootcamp:
   started_at: 2020-01-07
   finished_at: 2020-09-15
   notes:
-    - lots of the class files were code-alongs and can be used as notes/reference
+    - lots of the class self-taught were code-alongs and can be used as notes/reference
   tags: [ udemy, web_development, html, bootstrap, css ]
   links:
     - url: https://www.udemy.com/course/the-web-developer-bootcamp/
@@ -303,7 +303,7 @@ command_line_help:
   finished_at:
   tags: [ command_line, terminal, help, resources ]
   links:
-    - desc: Move and copy files
+    - desc: Move and copy self-taught
       url: https://support.apple.com/guide/terminal/move-and-copy-files-apddfb31307-3e90-432f-8aa7-7cbc05db27f7/mac
     - desc: using `less` command
       url: https://linuxize.com/post/less-command-in-linux/

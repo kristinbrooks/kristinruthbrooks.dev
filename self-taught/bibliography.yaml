@@ -1,15 +1,12 @@
 --- # bibliography
 
-blank_sample_entry:
-  # book, article, videos, etc.
-  media_type:
+blank_sample_entry: # book, article, videos, etc.
+  media_type: # if book, link to Library of Congress
   title:
   author/speaker:
-  # if book, link to Library of Congress
   url:
   date:
-  # all, some, referenced/skimmed
-  amount:
+  amount: # all, some, referenced/skimmed
   notes:
 
 
@@ -73,7 +70,7 @@ dark_ui_patterns_targeting_children:
 best_css_framework_2021:
   media_type: blog
   title: Yes, here's the best CSS framework in 2021
-  author/speaker: @maisonfutari
+  author/speaker: \@maisonfutari
   url: https://itnext.io/yes-heres-the-best-css-framework-in-2021-2c9eb2ced678
   date: 2021-03-19
   amount: all
