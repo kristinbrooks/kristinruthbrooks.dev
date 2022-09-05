@@ -78,9 +78,9 @@ flanderizer:
   tags: [ chad_pairing, webapp, gitlab, vue, nuxt ]
   links:
     - desc: Made a simple Simpsons/Ned Flanders themed app that takes a word and returns a list of
-    antonyms if the sentiment analysis returns negative. Made as a 'secret santa' style gift for a
-    coworker of Chad's. Not responsive,so it should be viewed in a wed browser with at least a
-    medium sized window.
+        antonyms if the sentiment analysis returns negative. Made as a 'secret santa' style gift for a
+        coworker of Chad's. Not responsive,so it should be viewed in a wed browser with at least a
+        medium sized window.
     - url: https://upbeat-beaver-f4f7ac.netlify.app/
 intro-theoretical-computer-science:
   title: Intro to Theoretical Computer Science
@@ -286,7 +286,7 @@ open_source_contributions:
   tags: [ merge_request, open_source, contribution, gitlab ]
   links:
     - desc: made first GitLab MR (done following 'Everyone Can Contribute' Virtual Meeting hosted by GitLab)
-      ...unfortunately someone beat me to it so mine didn't get merged and was closed instead
+        ...unfortunately someone beat me to it so mine didn't get merged and was closed instead
       url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/30758
     - desc: second GitLab MR...but first actually merged!!!
       url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/30768
