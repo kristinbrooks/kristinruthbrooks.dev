@@ -184,6 +184,7 @@ code_in_place:
   finished_at: 2020-05-29
   tags: [ python, intro, karel, stanford, testing, doctest, SimpleImage, Pillow ]
   links:
+    - url: https://codeinplace.stanford.edu/
     - desc: Stanford daily article describing the class.
       url: https://www.stanforddaily.com/2020/03/31/stanford-to-offer-free-online-cs-class-during-pandemic/
     - desc: precedence and associativity of operators in Python
