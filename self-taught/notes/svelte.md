@@ -13,4 +13,4 @@
 * https://stackoverflow.com/questions/72483848/how-can-i-get-all-files-in-a-directory-with-svelte/72859846#72859846
 * https://vitejs.dev/guide/features.html#glob-import
 * https://svelte.dev/tutorial/reactive-declarations
-* 
+* https://docs.netlify.com/integrations/frameworks/sveltekit/
