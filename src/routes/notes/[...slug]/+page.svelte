@@ -3,9 +3,10 @@
   // noinspection TypeScriptCheckImport
   import type {PageData} from './$types'
 
-
   export let data: PageData
   $:source = data.markdown
 </script>
 
-<SvelteMarkdown {source} />
+<article class="prose">
+  <SvelteMarkdown {source} />
+</article>

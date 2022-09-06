@@ -4,7 +4,6 @@
 * https://pnpm.io/installation
 * https://github.com/sveltejs/kit/discussions/4857
 * https://kit.svelte.dev/docs/routing
-* https://tailwindcss.com/docs/guides/sveltekit
 * https://kit.svelte.dev/docs/routing#page-page-js
 * https://kit.svelte.dev/docs/types#generated-types
 * https://github.com/sveltejs/kit/issues/2712
@@ -15,4 +14,5 @@
 * https://svelte.dev/tutorial/reactive-declarations
 * https://docs.netlify.com/integrations/frameworks/sveltekit/
 * https://github.com/sveltejs/kit/issues/6462
-* 
+* https://tailwindcss.com/docs/guides/sveltekit
+* https://daisyui.com/docs/install/
