@@ -14,3 +14,5 @@
 * https://vitejs.dev/guide/features.html#glob-import
 * https://svelte.dev/tutorial/reactive-declarations
 * https://docs.netlify.com/integrations/frameworks/sveltekit/
+* https://github.com/sveltejs/kit/issues/6462
+* 
