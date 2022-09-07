@@ -37,7 +37,7 @@ devDependencies:
   '@playwright/test': 1.25.1
   '@sveltejs/adapter-auto': 1.0.0-next.71
   '@sveltejs/adapter-netlify': 1.0.0-next.76
-  '@sveltejs/kit': 1.0.0-next.474_qevq5tvhizyxp44gfhkn6m3ljq
+  '@sveltejs/kit': 1.0.0-next.475_qevq5tvhizyxp44gfhkn6m3ljq
   '@tailwindcss/typography': 0.5.7_tailwindcss@3.1.8
   '@typescript-eslint/eslint-plugin': 5.36.1_wa5wfrbhchn2iw6bswuemn7pui
   '@typescript-eslint/parser': 5.36.1_shit3uhl6a7megkzgoz6xssnfa
@@ -231,8 +231,8 @@ packages:
       - supports-color
     dev: true
 
-  /@sveltejs/kit/1.0.0-next.474_qevq5tvhizyxp44gfhkn6m3ljq:
-    resolution: {integrity: sha512-RhyWczm95S4VIlnjCAc5TPRGl2OoVWZ4cQRBKmzdF7MUScTduNzo6WB2JWkImgwE3nqdvepgnem56GbEUj3e5Q==}
+  /@sveltejs/kit/1.0.0-next.475_qevq5tvhizyxp44gfhkn6m3ljq:
+    resolution: {integrity: sha512-UuQ0QqxeAJrFtpbMN9nXitTXIBwY+b53oI24wKc04511XXily1qoXBKBsFqc/xYcWWFt03Ld/CG3rnLocvhGYg==}
     engines: {node: '>=16.14'}
     hasBin: true
     requiresBuild: true
