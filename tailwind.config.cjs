@@ -8,7 +8,7 @@ module.exports = {
   // https://daisyui.com/docs/config/
   daisyui: {
     styled: true,
-    themes: true,
+    themes: ["retro", "coffee"],
     base: true,
     utils: true,
     logs: true,
