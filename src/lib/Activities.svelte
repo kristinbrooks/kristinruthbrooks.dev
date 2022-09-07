@@ -10,7 +10,11 @@
 
 <main>
   {#each activitiesArray as [key, entry]}
-    <div>{key}</div>
-    <div>{entry.title}</div>
+    <div>Title: {entry.title}</div>
+    <div>Description: {entry.desc}</div>
+    <div>Started: {entry.started_at}</div>
+    <div>Finished: {entry.finished_at}</div>
+    <div>Tags: {entry.tags}</div>
+    <div>Links: {entry.links}</div>
   {/each}
 </main>

@@ -1,5 +1,6 @@
 --- # bibliography
 
+
 blank_sample_entry: # book, article, videos, etc.
   media_type: # if book, link to Library of Congress
   title:
@@ -10,18 +11,10 @@ blank_sample_entry: # book, article, videos, etc.
   notes:
 
 
-new_blank_entry:
-  media_type:
-  title:
-  author/speaker:
-  url:
-  date:
-  amount:
-  notes:
 grokking_algorithms:
   media_type: book
   title: grokking algorithms
-  author/speaker: Aditya Y. Bhargava
+  author_speaker: Aditya Y. Bhargava
   url: # TODO
   date:
   amount:
@@ -29,7 +22,7 @@ grokking_algorithms:
 how_to_think_like_a_programmer:
   media_type: video
   title: How To Think Like A Programmer
-  author/speaker: Andy Harris
+  author_speaker: Andy Harris
   url: https://www.youtube.com/watch?v=azcrPFhaY9k
   date: 2021-09-29
   amount: all
@@ -37,7 +30,7 @@ how_to_think_like_a_programmer:
 performance_matters:
   media_type: video
   title: Performance Matters
-  author/speaker: Emery Berger
+  author_speaker: Emery Berger
   url: https://www.youtube.com/watch?v=r-TLSBdHe1A
   date: 2021-09-29
   amount: all
@@ -45,7 +38,7 @@ performance_matters:
 how_to_performance:
   media_type: video
   title: How to Performance
-  author/speaker: Eileen Uchitelle
+  author_speaker: Eileen Uchitelle
   url: http://videos.goruco.com/2015/eileen-uchitelle-how-to-performance
   date: 2021-09-27
   amount: all
@@ -53,7 +46,7 @@ how_to_performance:
 anxiety_apps:
   media_type: article
   title: These apps make a game out of relieving anxiety. They may be onto something.
-  author/speaker: Sigal Samuel
+  author_speaker: Sigal Samuel
   url: https://www.vox.com/the-highlight/2019/9/17/20863016/anxiety-app-phone-gamification
   date: 2021-03-20
   amount: all
@@ -62,7 +55,7 @@ anxiety_apps:
 dark_ui_patterns_targeting_children:
   media_type: article
   title: THe Dark UX pattterns targeting children - And how in-app advertising proliferated during the pandemic
-  author/speaker: Chris Kernaghan
+  author_speaker: Chris Kernaghan
   url: https://uxdesign.cc/the-dark-ux-patterns-targeting-children-6c6cb1f0624d
   date: 2021-03-19
   amount: all
@@ -70,7 +63,7 @@ dark_ui_patterns_targeting_children:
 best_css_framework_2021:
   media_type: blog
   title: Yes, here's the best CSS framework in 2021
-  author/speaker: \@maisonfutari
+  author_speaker: \@maisonfutari
   url: https://itnext.io/yes-heres-the-best-css-framework-in-2021-2c9eb2ced678
   date: 2021-03-19
   amount: all
@@ -79,7 +72,7 @@ best_css_framework_2021:
 real_world_functiona_programming:
   media_type: book
   title: Real World Functional Programming With Examples in F-sharp and C#
-  author/speaker: Tomas Petricek with Jon Skeet
+  author_speaker: Tomas Petricek with Jon Skeet
   url: https://www.manning.com/books/real-world-functional-programming
   date: 2021-03-17
   amount:
@@ -87,14 +80,14 @@ real_world_functiona_programming:
 dynamically_switching_html_elements:
   media_type: article
   title: Dynamically Switching From One HMTL Element to Another in Vue
-  author/speaker: Travis Almand
+  author_speaker: Travis Almand
   url: https://css-tricks.com/dynamically-switching-from-one-html-element-to-another-in-vue/
   date: 2021-02-02
   amount: all
 getting_things_done:
   media_type: book
   title: Getting Things Done - The Art of Stress-Free Productivity
-  author/speaker: David Allen
+  author_speaker: David Allen
   url: https://www.amazon.com/Getting-Things-Done-Stress-Free-Productivity-dp-0143126563/dp/0143126563/ref=dp_ob_title_bk
   date: 2021-02-01
   amount: some
@@ -102,7 +95,7 @@ getting_things_done:
 all_the_little_things:
   media_type: video
   title: All the Little Things
-  author/speaker: Sandi Metz
+  author_speaker: Sandi Metz
   url: https://www.youtube.com/watch?v=8bZh5LMaSmE
   date: 2021-01-21
   amount: all
@@ -110,7 +103,7 @@ all_the_little_things:
 complexity_theory3:
   media_type: article
   title: Computational Complexity Theory
-  author/speaker: Hakan Erbaş
+  author_speaker: Hakan Erbaş
   url: https://medium.com/@erbashakann/computational-complexity-theory-ab8bdb7f69d
   date: 2021-01-05
   amount:
@@ -118,7 +111,7 @@ complexity_theory3:
 break_travelling_salesperson_record:
   media_type: article
   title: Computer Scientists Break Travelling Salesperson Record
-  author/speaker: Erica Klarreich
+  author_speaker: Erica Klarreich
   url: https://www.quantamagazine.org/computer-scientists-break-traveling-salesperson-record-20201008/
   date: 2021-01-04
   amount: all
@@ -126,7 +119,7 @@ break_travelling_salesperson_record:
 complexity_theory2:
   media_type: article
   title: Complexity Theory
-  author/speaker: Karleigh Moore, Christopher Williams
+  author_speaker: Karleigh Moore, Christopher Williams
   url: https://brilliant.org/wiki/complexity-theory/#:~:text=Complexity%20theory%20is%20a%20central%20topic%20in%20theoretical%20computer%20science.&text=Complexity%20theory%20helps%20computer%20scientists,problems%20in%20its%20complexity%20class.
   date: 2021-01-04
   amount:
@@ -134,7 +127,7 @@ complexity_theory2:
 complexity_theory1:
   media_type: article
   title: Computational Complexity Theory
-  author/speaker: Walter Dean
+  author_speaker: Walter Dean
   url: https://plato.stanford.edu/entries/computational-complexity/
   date: 2021-01-04
   amount: skimmed
@@ -142,7 +135,7 @@ complexity_theory1:
 the_pragmatic_programmer:
   media_type: book (kindle)
   title: The Pragmatic Programmer - Your journey to Mastery, 20th Anniversary Edition
-  author/speaker:
+  author_speaker:
   url: https://lccn.loc.gov/2019944178
   date: 2020-8-24
   amount: in progress
@@ -151,7 +144,7 @@ the_pragmatic_programmer:
 promise:
   media_type: article
   title: Promise
-  author/speaker: ???
+  author_speaker: ???
   url: https://javascript.info/promise-basics
   date: 2020-09-19
   amount: # TODO
@@ -160,7 +153,7 @@ promise:
 javascript_callback_functions:
   media_type: article
   title: JavaScript Callback Functions - What are Callbacks in JS and How to Use Them
-  author/speaker: Cem Eygi
+  author_speaker: Cem Eygi
   url: https://www.freecodecamp.org/news/javascript-callback-functions-what-are-callbacks-in-js-and-how-to-use-them/
   date: 2020-09-16
   amount: all
@@ -168,7 +161,7 @@ javascript_callback_functions:
 url_encode_mongodb_atlas_password:
   media_type: video
   title: How to Url Encode Your MongoDB Atlas Connection Password
-  author/speaker: Ian Schoonover
+  author_speaker: Ian Schoonover
   url: https://www.youtube.com/watch?v=sM7B0l0f69E
   date: 2020-09-09
   amount: all
@@ -181,7 +174,7 @@ url_encode_mongodb_atlas_password:
 understand_javascripts_prototype:
   media_type: article
   title: All You Need to Know to Understand Javascript's Prototype
-  author/speaker: Shirshendu Bhowmick
+  author_speaker: Shirshendu Bhowmick
   url: https://www.freecodecamp.org/news/all-you-need-to-know-to-understand-javascripts-prototype-a2bff2d28f03/
   date: 2020-09-15
   amount: # TODO

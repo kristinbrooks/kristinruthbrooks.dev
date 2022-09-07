@@ -10,7 +10,12 @@
 
 <main>
   {#each bibliographyArray as [key, entry]}
-    <div>{key}</div>
-    <div>{entry.title}</div>
+    <div>Title: {entry.title}</div>
+    <div>Author/Speaker: {entry.author_speaker}</div>
+    <div>Media Type: {entry.media_type}</div>
+    <div>URL: {entry.url}</div>
+    <div>Date: {entry.date}</div>
+    <div>Amount: {entry.amount}</div>
+    <div>Notes: {entry.notes}</div>
   {/each}
 </main>
