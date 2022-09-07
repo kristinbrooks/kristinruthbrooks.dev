@@ -39,7 +39,19 @@
       <!-- Sidebar content here -->
       <ul>
         <li><a href="/portfolio">Portfolio</a></li>
-        <li><a href="/notes">Notes</a></li>
+        <li>
+<!--      TODO: collapse not working-->
+          <div class="collapse">
+            <input type="checkbox" />
+            <div class="collapse-title">
+              Notes
+            </div>
+            <div class="collapse-content">
+              <p>hello</p>
+              <a href="/notes">blah</a>
+            </div>
+          </div>
+        </li>
         <li><a href="/bibliography">Bibliography</a></li>
         <li><a href="/activities">Activities</a></li>
       </ul>
@@ -52,8 +64,8 @@
   </div>
 </div>
 
-<footer class="footer items-center p-4 bg-neutral text-neutral-content">
-  <div class="items-center grid-flow-col">
+<footer class="footer p-4 bg-neutral text-neutral-content">
+  <div class="grid gap-3 grid-flow-col">
     <a href="https://www.facebook.com/himemiyaanthy">
       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
            class="fill-current">
@@ -97,7 +109,7 @@
       </svg>
     </a>
   </div>
-  <div class="grid-flow-col gap-4 md:place-self-center md:justify-self-end">
+  <div class="md:justify-self-end">
     <p>Copyright © 2022</p>
   </div>
 </footer>
