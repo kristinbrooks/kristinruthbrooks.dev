@@ -1,7 +1,8 @@
 <script>
-  import activitiesYaml from '../../self-taught/activities.yaml?raw'
   import yaml from 'js-yaml'
   import _ from 'lodash'
+  import activitiesYaml from '../../self-taught/activities.yaml?raw'
+  import parseDate from '$lib/parseDate.ts'
 
   const activities = yaml.load(activitiesYaml)
   const activitiesArray = _.toPairs(activities)
@@ -10,11 +11,16 @@
 
 <main>
   {#each activitiesArray as [key, entry]}
-    <div>Title: {entry.title}</div>
-    <div>Description: {entry.desc}</div>
-    <div>Started: {entry.started_at}</div>
-    <div>Finished: {entry.finished_at}</div>
-    <div>Tags: {entry.tags}</div>
-    <div>Links: {entry.links}</div>
+
+    <div class="flex flex-col">
+      <div class="px-8 items-center space-y-2 whitespace-normal">
+        <div class="text-lg font-bold">{entry.title}</div>
+        <div class="indent-8"><span class="font-bold">Description:</span> {entry.desc}</div>
+        <div class="indent-8"><span class="font-bold">Started:</span> {parseDate(entry.started_at)}</div>
+        <div class="indent-8"><span class="font-bold">Finished:</span> {parseDate(entry.finished_at)}</div>
+        <div class="indent-8"><span class="font-bold">Links:</span> {entry.links}</div>
+        <div class="divider "></div>
+      </div>
+    </div>
   {/each}
 </main>

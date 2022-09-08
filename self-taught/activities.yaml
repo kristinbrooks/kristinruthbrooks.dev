@@ -3,8 +3,8 @@
 blank_sample_entry:
   title: Fill me in for each activity
   desc:
-  started_at:
-  finished_at:
+  started_at: ''
+  finished_at: ''
   tags: [ ]
   notes:
     -
@@ -13,20 +13,11 @@ blank_sample_entry:
       url:
 
 
-new_blank_entry:
-  title:
-  desc:
-  started_at:
-  finished_at:
-  tags: [ ]
-  links:
-    - desc:
-      url:
 anti_if_course:
   title: # TODO
   desc:
-  started_at:
-  finished_at:
+  started_at: ''
+  finished_at: ''
   tags: [ ]
   links:
     - desc:
@@ -34,8 +25,8 @@ anti_if_course:
 joy_of_coding_academy:
   title: Joy of Coding Academy
   desc: # TODO
-  started_at: 2021-11-30
-  finished_at:
+  started_at: '2021-11-30'
+  finished_at: ''
   tags: [ ]
   links:
     - desc: website for The Joy of Coding Academy
@@ -47,8 +38,8 @@ joy_of_coding_academy:
 expert_f-sharp_4:
   title: Expert F-sharp 4.0
   desc:
-  started_at: 2021-09-30
-  finished_at:
+  started_at: '2021-09-30'
+  finished_at: ''
   tags: [ f-sharp, functional_programming ]
   links:
     - desc:
@@ -56,8 +47,8 @@ expert_f-sharp_4:
 gitlab_api_optimization:
   title: # TODO
   desc:
-  started_at: 2021-09-27
-  finished_at:
+  started_at: '2021-09-27'
+  finished_at: ''
   tags: [ optimization, gitlab, chad_pairing, ruby ]
   links:
     - desc:
@@ -65,16 +56,16 @@ gitlab_api_optimization:
 intro_to_rust:
   title: Introduction to the Rust Programming Language
   desc:
-  started_at: 2021-03-29
-  finished_at: 2021-03-29
+  started_at: '2021-03-29'
+  finished_at: '2021-03-29'
   tags: [ rust, frontend_masters, live_workshop ]
   links:
     - url: # TODO
 flanderizer:
   title: Flanderizer
   desc: Takes words entered by the user and gives them antonyms if they enter a negative word.
-  started_at: 2021-01-07
-  finished_at: 2021-01-12
+  started_at: '2021-01-07'
+  finished_at: '2021-01-12'
   tags: [ chad_pairing, webapp, gitlab, vue, nuxt ]
   links:
     - desc: Made a simple Simpsons/Ned Flanders themed app that takes a word and returns a list of
@@ -84,86 +75,86 @@ flanderizer:
     - url: https://upbeat-beaver-f4f7ac.netlify.app/
 intro-theoretical-computer-science:
   title: Intro to Theoretical Computer Science
-  desc: |
+  desc: >
     Udacity Course Description:
     This class teaches you about basic concepts in theoretical computer science -- such as
     NP-completeness -- and what they imply for solving tough algorithmic problems.
-  started_at: 2021-01-05
-  finished_at:
+  started_at: '2021-01-05'
+  finished_at: ''
   tags: [ computer_science, udacity, complexity_theory, computability ]
   links:
     - url: # TODO
 introduction_to_vue3:
   title: Introduction to Vue 3
-  desc: |
+  desc: >
     Frontend Masters Description:
     Get started quickly with the Vue.js JavaScript framework. You’ll learn how to build reusable
     components and make them flexible with props, lifecycles, and slots. Use directives to build
     functionality with markup and learn to make your own custom directives. And learn what’s new in
     Vue 3 and how to abstract functionality with the new Composition API!
-  started_at: 2020-12-14
-  finished_at:
+  started_at: '2020-12-14'
+  finished_at: ''
   tags: [ vue3, vue, frontend_masters, javascript ]
   links:
     - url: # TODO
 advanced_css_and_sass:
   title: Advanced CSS and Sass - Flexbox, Grid, Animations and More!
-  desc: |
+  desc: >
     Udemy Course Description:
     The most advanced and modern CSS course on the internet: master flexbox, CSS Grid, responsive
     design, and so much more.
-  started_at: 2020-12-12
-  finished_at:
+  started_at: '2020-12-12'
+  finished_at: ''
   tags: [ udemy, css, sass, flexbox, grid ]
   links:
     - url: https://www.udemy.com/course/advanced-css-and-sass/
 build_responsive_real_world_websites:
   title: Build Responsive Real World Websites with HTML5 and CSS3
-  desc: |
+  desc: >
     Udemy Course Description:
     The easiest way to learn modern web design, HTML5 and CSS3 step-by-step from scratch. Design AND
     code a huge project.
-  started_at: 2020-10-05
-  finished_at: 2020-11-11
+  started_at: '2020-10-05'
+  finished_at: '2020-11-11'
   tags: [ udemy, html, html5, css, css3, design ]
   links:
     - url: https://www.udemy.com/course/design-and-develop-a-killer-website-with-html5-and-css3/
 javascript30:
   title: Fill me in for each activity
   desc:
-  started_at: 2020-10-29
-  finished_at: 2020-12-12
+  started_at: '2020-10-29'
+  finished_at: '2020-12-12'
   tags: [ javascript ]
   links:
     - desc:
       url: https://javascript30.com/
 complete-javascript-course:
   title: The Complete Javascript Course 2020 - Build Real Projects
-  desc: |
+  desc: >
     Udemy Course Description:
     Master JavaScript with the most complete course! Projects, challenges, quizzes, JavaScript ES6+,
     OOP, AJAX, Webpack
-  started_at: 2020-09-08
-  finished_at:
+  started_at: '2020-09-08'
+  finished_at: ''
   tags: [ udemy, javascript ]
   links:
     - url: https://www.udemy.com/course/the-complete-javascript-course/
 learning_functional_javascript_with_ramda:
   title: Learning Funtional Javascript with Ramda
-  desc: |
+  desc: >
     Udemy Course Description:
     Ramda is a awesome library which helps you to write simple and reusable code in functional
     way.
-  started_at: 2020-09-15
-  finished_at:
+  started_at: '2020-09-15'
+  finished_at: ''
   tags: [ udemy, javascript, functional_programming, ramda ]
   links:
     - url: https://www.udemy.com/course/learning-functional-javascript-with-ramda/
 data_serialization_examples:
   title: Data Serialization Examples
   desc: Learned YAML and JSON structure
-  started_at: 2020-04-26
-  finished_at: 2020-04-26
+  started_at: '2020-04-26'
+  finished_at: '2020-04-26'
   tags: [ yaml, json, data_serialization, chad_pairing, ruby ]
   links:
     - url: https://en.wikipedia.org/wiki/YAML
@@ -176,12 +167,12 @@ data_serialization_examples:
       url: https://rubyinrails.com/2014/04/20/ruby-read-json-file-to-hash/
 code_in_place:
   title: Stanford's Code in Place
-  desc: |
+  desc: >
     A shortened version of Stanford's intro class CS 106A offered for free online during the coronavirus
     Shelter in Place. It was open to anyone in the world over 18. They accepted 10,000 of the 80,000 people that
     applied and had over 800 volunteer section leaders to run small weekly Zoom sections for all the students.
-  started_at: 2020-04-13
-  finished_at: 2020-05-29
+  started_at: '2020-04-13'
+  finished_at: '2020-05-29'
   tags: [ python, intro, karel, stanford, testing, doctest, SimpleImage, Pillow ]
   links:
     - url: https://codeinplace.stanford.edu/
@@ -189,7 +180,7 @@ code_in_place:
       url: https://www.stanforddaily.com/2020/03/31/stanford-to-offer-free-online-cs-class-during-pandemic/
     - desc: precedence and associativity of operators in Python
       url: https://www.programiz.com/python-programming/precedence-associativity
-    - desc: |
+    - desc: >
         How to check if a user's string input is a number. Used isdigit() in nimm_full.py to validate that
         the user entered a non-negative integer.
       url: https://pynative.com/python-check-user-input-is-number-or-string/
@@ -201,11 +192,11 @@ code_in_place:
       url: https://youtu.be/jMF4NbWA0xc
 web_developer_bootcamp:
   title: The Web Developer Bootcamp
-  desc: |
+  desc: >
     Udemy course description:
     The only course you need to learn web development - HTML, CSS, JS, Node, and More!
-  started_at: 2020-01-07
-  finished_at: 2020-09-15
+  started_at: '2020-01-07'
+  finished_at: '2020-09-15'
   notes:
     - lots of the class self-taught were code-alongs and can be used as notes/reference
   tags: [ udemy, web_development, html, bootstrap, css ]
@@ -213,30 +204,30 @@ web_developer_bootcamp:
     - url: https://www.udemy.com/course/the-web-developer-bootcamp/
 command_line_ninja:
   title: Learn to be a macOS Command Line Ninja
-  desc: |
+  desc: >
     Udemy course description:
     The complete beginner's guide: First gain confidence with macOS Terminal, then master the
     command line like a pro
-  started_at: 2020-04-25
-  finished_at: 2020-05-11
+  started_at: '2020-04-25'
+  finished_at: '2020-05-11'
   tags: [ udemy, intro, command_line, terminal ]
   links:
     - url: https://www.udemy.com/course/learn-to-be-a-macos-command-line-ninja/
 master_math_python:
   title: Master Math by Coding in Python
-  desc: |
+  desc: >
     Udemy course description:
     Use Python to learn algebra, calculus, graphing, trigonometry and more math topics!
-  started_at: 2020-04-25
-  finished_at:
+  started_at: '2020-04-25'
+  finished_at: ''
   tags: [ udemy, python, math ]
   links:
     - url: https://www.udemy.com/course/math-with-python/
 git_help:
   title: Git Resources
   desc: Things I've looked up about git to help me do what I want/need to do.
-  started_at: 2020-04-25
-  finished_at:
+  started_at: '2020-04-25'
+  finished_at: ''
   tags: [ git, help, research ]
   links:
     - desc: Make new gitlab repo from a local repo
@@ -254,8 +245,8 @@ git_help:
 setting_up_website:
   title: Website How-To Resources
   desc: Things I've used while figuring out how to make and host my first ever website.
-  started_at: 2020-04-28
-  finished_at:
+  started_at: '2020-04-28'
+  finished_at: ''
   tags: [ ci/cd, help, research, hosting, gitlab ]
   links:
     - desc: Gitlab CI/CD Docs
@@ -268,11 +259,11 @@ setting_up_website:
       url: https://stackoverflow.com/questions/50535308/hugo-theme-not-rendering-when-built
 gitlab_stale_cleanup:
   title: One time cleanup of stale MRs and branches
-  desc: |
+  desc: >
     Screen shared and worked with Chad Woolley to write a series scripts to cleanup stale branches
     and merge requests on the www-gitlab-com repo.
-  started_at: 2020-04-01
-  finished_at:
+  started_at: '2020-04-01'
+  finished_at: ''
   tags: [ gitlab, chad_pairing, ruby, api, stale, git ]
   links:
     - desc: Issue for the project
@@ -282,8 +273,8 @@ gitlab_stale_cleanup:
 open_source_contributions:
   title: Open-source Contributions
   desc: Projects worked to practice and contribute to the open-source community while I'm learning.
-  started_at: 2020-04-29
-  finished_at:
+  started_at: '2020-04-29'
+  finished_at: ''
   tags: [ merge_request, open_source, contribution, gitlab ]
   links:
     - desc: made first GitLab MR (done following 'Everyone Can Contribute' Virtual Meeting hosted by GitLab)
@@ -300,8 +291,8 @@ open_source_contributions:
 command_line_help:
   title: Command Line Resources
   desc: Things I've looked up about commands to help me do what I want/need to do.
-  started_at: 2020-04-29
-  finished_at:
+  started_at: '2020-04-29'
+  finished_at: ''
   tags: [ command_line, terminal, help, resources ]
   links:
     - desc: Move and copy self-taught
@@ -311,8 +302,8 @@ command_line_help:
 testing:
   title: Testing
   desc: Testing Info/Resources
-  started_at: 2020-04-29
-  finished_at:
+  started_at: '2020-04-29'
+  finished_at: ''
   tags: [ testing, resources, help ]
   links:
     - desc:
@@ -326,8 +317,8 @@ testing:
 python:
   title: Python Resources
   desc: Things I've looked up about Python to help me do what I want/need to do.
-  started_at: 2020-05-08
-  finished_at:
+  started_at: '2020-05-08'
+  finished_at: ''
   tags: [ python, resources, help ]
   notes:
     - tkinter tutorials with notes in the 'eight-bit-avatar-gui' repo
@@ -336,11 +327,11 @@ python:
       url: https://pythonexamples.org/
 self_taught_programmer:
   title: The Self-Taught Programmer
-  desc: |
+  desc: >
     Udemy Course Description:
     The Definitive Guide to Programming Professionally
-  started_at: 2020-05-11
-  finished_at: 2020-05-19
+  started_at: '2020-05-11'
+  finished_at: '2020-05-19'
   tags: [ python, basics, jobs, udemy ]
   links:
     - url: https://www.udemy.com/course/self-taught-programmer/
@@ -349,8 +340,8 @@ self_taught_programmer:
 conferences:
   title: Attended Events/Conferences
   desc: # TODO
-  started_at:
-  finished_at:
+  started_at: ''
+  finished_at: ''
   tags: [ collision, jamstack, events, conferences ]
   links:
     - desc: Jamstack Conference Virtual; May 27-28
@@ -360,8 +351,8 @@ conferences:
 learn-you-a-haskell-for-greater-good:
   title: Fill me in for each activity
   desc:
-  started_at: 2020-05-30
-  finished_at:
+  started_at: '2020-05-30'
+  finished_at: ''
   tags: [ book, haskell ]
   notes:
     -
@@ -371,8 +362,8 @@ learn-you-a-haskell-for-greater-good:
 haskell-programming-from-first-principals:
   title: Fill me in for each activity
   desc:
-  started_at: 2020-06-04
-  finished_at:
+  started_at: '2020-06-04'
+  finished_at: ''
   tags: [ book, haskell ]
   notes:
     -
@@ -381,48 +372,48 @@ haskell-programming-from-first-principals:
       url:
 user-experience-design-essentials:
   title: User Experience Design Essentials - Adobe XD UI UX Design
-  desc: |
+  desc: >
     Udemy Course Description:
     Use XD to get a job in UI Design, User Interface, User Experience design, UX design & Web Design
-  started_at: 2020-06-25
-  finished_at:
+  started_at: '2020-06-25'
+  finished_at: ''
   tags: [ adobe_xd, ui, ux, udemy, design ]
   notes:
     -
   links:
     - url: https://www.udemy.com/course/ui-ux-web-design-using-adobe-xd/
 learn_python_the_hard_way: # TODO
-  title: Fill me in for each activity
+  title: Learn Python the Hard Way
   desc:
-  started_at:
-  finished_at:
+  started_at: ''
+  finished_at: ''
   tags: [ python ]
   links:
     - desc:
       url:
 cis129: # TODO
-  title: Fill me in for each activity
+  title: CIS129
   desc:
-  started_at:
-  finished_at:
+  started_at: ''
+  finished_at: ''
   tags: [ pima ]
   links:
     - desc:
       url:
 cse110: # TODO
-  title: Fill me in for each activity
+  title: CSE110
   desc:
-  started_at:
-  finished_at:
+  started_at: ''
+  finished_at: ''
   tags: [ asu ]
   links:
     - desc:
       url:
 cse205: # TODO
-  title: Fill me in for each activity
+  title: CSE205
   desc:
-  started_at:
-  finished_at:
+  started_at: ''
+  finished_at: ''
   tags: [ asu ]
   links:
     - desc:

@@ -30,13 +30,16 @@
 
 <div class="drawer drawer-mobile">
   <input id="drawer" type="checkbox" class="drawer-toggle" />
-  <div class="drawer-content flex flex-col items-center justify-center">
-    <slot />
+  <div class="drawer-content flex flex-col items-center justify-center w-full">
+    <!-- Main page content -->
+    <div class="w-9/10">
+      <slot />
+    </div>
   </div>
   <div class="drawer-side drop-shadow-md">
     <label for="drawer" class="drawer-overlay"></label>
     <div class="menu p-4 overflow-y-auto w-80 bg-base-100 text-base-content">
-      <!-- Sidebar content here -->
+      <!-- Sidebar content -->
       <ul>
         <li><a href="/portfolio">Portfolio</a></li>
         <li>
