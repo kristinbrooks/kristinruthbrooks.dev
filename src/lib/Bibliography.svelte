@@ -1,7 +1,8 @@
 <script>
-  import bibliographyYaml from '../../self-taught/bibliography.yaml?raw'
   import yaml from 'js-yaml'
   import _ from 'lodash'
+  import bibliographyYaml from '../../self-taught/bibliography.yaml?raw'
+  import parseDate from '$lib/parseDate.ts'
 
   const bibliography = yaml.load(bibliographyYaml)
   const bibliographyArray = _.toPairs(bibliography)
@@ -10,12 +11,24 @@
 
 <main>
   {#each bibliographyArray as [key, entry]}
-    <div>Title: {entry.title}</div>
-    <div>Author/Speaker: {entry.author_speaker}</div>
-    <div>Media Type: {entry.media_type}</div>
-    <div>URL: {entry.url}</div>
-    <div>Date: {entry.date}</div>
-    <div>Amount: {entry.amount}</div>
-    <div>Notes: {entry.notes}</div>
+    <div class="flex flex-col">
+      <div class="px-8 items-center space-y-2 whitespace-normal">
+        <div class="text-lg font-bold">{entry.title}</div>
+        <div class="flex flex-col px-6 whitespace-normal">
+          <div><span class="font-bold">Author/Speaker:</span> {entry.author_speaker}</div>
+          <div>
+            <span class="font-bold">Media Type:</span>
+            <a href="{entry.url}"
+               class="text-primary hover:text-primary-focus"
+            >
+            {entry.media_type}
+            </a></div>
+          <div><span class="font-bold">Date:</span> {parseDate(entry.date)}</div>
+          <div><span class="font-bold">Amount:</span> {entry.amount}</div>
+          <div><span class="font-bold">Notes:</span> {entry.notes}</div>
+        </div>
+        <div class="divider"></div>
+      </div>
+    </div>
   {/each}
 </main>

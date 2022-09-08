@@ -11,15 +11,16 @@
 
 <main>
   {#each activitiesArray as [key, entry]}
-
     <div class="flex flex-col">
       <div class="px-8 items-center space-y-2 whitespace-normal">
         <div class="text-lg font-bold">{entry.title}</div>
-        <div class="indent-8"><span class="font-bold">Description:</span> {entry.desc}</div>
-        <div class="indent-8"><span class="font-bold">Started:</span> {parseDate(entry.started_at)}</div>
-        <div class="indent-8"><span class="font-bold">Finished:</span> {parseDate(entry.finished_at)}</div>
-        <div class="indent-8"><span class="font-bold">Links:</span> {entry.links}</div>
-        <div class="divider "></div>
+        <div class="flex flex-col px-6 whitespace-normal">
+          <div><span class="font-bold">Description:</span> {entry.desc}</div>
+          <div><span class="font-bold">Started:</span> {parseDate(entry.started_at)}</div>
+          <div><span class="font-bold">Finished:</span> {parseDate(entry.finished_at)}</div>
+          <div><span class="font-bold">Links:</span> {entry.links}</div>
+        </div>
+        <div class="divider"></div>
       </div>
     </div>
   {/each}
