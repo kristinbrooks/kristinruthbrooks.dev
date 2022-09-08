@@ -1,18 +1,16 @@
 --- # self-taught activities
 
-blank_sample_entry:
-  title: Fill me in for each activity
-  desc:
-  started_at: ''
-  finished_at: ''
-  tags: [ ]
-  notes:
-    -
-  links:
-    - desc:
-      url:
-
-
+#blank_sample_entry:
+#  title: Fill me in for each activity
+#  desc:
+#  started_at: ''
+#  finished_at: ''
+#  tags: [ ]
+#  notes:
+#    -
+#  links:
+#    - desc:
+#      url:
 anti_if_course:
   title: # TODO
   desc:

@@ -1,21 +1,19 @@
 --- # bibliography
 
-blank_sample_entry: # book, article, videos, etc.
-  media_type: # if book, link to Library of Congress
-  title:
-  author/speaker:
-  url:
-  date:
-  amount: # all, some, referenced/skimmed
-  notes:
-
-
+#blank_sample_entry: # book, article, videos, etc.
+#  media_type: # if book, link to Library of Congress
+#  title:
+#  author/speaker:
+#  url:
+#  date: ''
+#  amount: # all, some, referenced/skimmed
+#  notes:
 grokking_algorithms:
   media_type: book
   title: grokking algorithms
   author_speaker: Aditya Y. Bhargava
   url: # TODO
-  date:
+  date: ''
   amount:
   notes:
 how_to_think_like_a_programmer:
@@ -23,7 +21,7 @@ how_to_think_like_a_programmer:
   title: How To Think Like A Programmer
   author_speaker: Andy Harris
   url: https://www.youtube.com/watch?v=azcrPFhaY9k
-  date: 2021-09-29
+  date: '2021-09-29'
   amount: all
   notes: # TODO
 performance_matters:
@@ -31,7 +29,7 @@ performance_matters:
   title: Performance Matters
   author_speaker: Emery Berger
   url: https://www.youtube.com/watch?v=r-TLSBdHe1A
-  date: 2021-09-29
+  date: '2021-09-29'
   amount: all
   notes: # TODO
 how_to_performance:
@@ -39,7 +37,7 @@ how_to_performance:
   title: How to Performance
   author_speaker: Eileen Uchitelle
   url: http://videos.goruco.com/2015/eileen-uchitelle-how-to-performance
-  date: 2021-09-27
+  date: '2021-09-27'
   amount: all
   notes: # TODO
 anxiety_apps:
@@ -47,7 +45,7 @@ anxiety_apps:
   title: These apps make a game out of relieving anxiety. They may be onto something.
   author_speaker: Sigal Samuel
   url: https://www.vox.com/the-highlight/2019/9/17/20863016/anxiety-app-phone-gamification
-  date: 2021-03-20
+  date: '2021-03-20'
   amount: all
   notes: interesting mix of tech and soft science, about apps designed to help anxiety with games based on theraputic tools
     (like CBT), seems currently applicable during the current pandemic
@@ -56,7 +54,7 @@ dark_ui_patterns_targeting_children:
   title: THe Dark UX pattterns targeting children - And how in-app advertising proliferated during the pandemic
   author_speaker: Chris Kernaghan
   url: https://uxdesign.cc/the-dark-ux-patterns-targeting-children-6c6cb1f0624d
-  date: 2021-03-19
+  date: '2021-03-19'
   amount: all
   notes: talks about sneaky ad designs targeting kids (particulary in games)
 best_css_framework_2021:
@@ -64,7 +62,7 @@ best_css_framework_2021:
   title: Yes, here's the best CSS framework in 2021
   author_speaker: \@maisonfutari
   url: https://itnext.io/yes-heres-the-best-css-framework-in-2021-2c9eb2ced678
-  date: 2021-03-19
+  date: '2021-03-19'
   amount: all
   notes: describes the 3 types of css frameworks, what the best of each are, and in what circumstances
     you want want to use each one
@@ -73,7 +71,7 @@ real_world_functiona_programming:
   title: Real World Functional Programming With Examples in F-sharp and C#
   author_speaker: Tomas Petricek with Jon Skeet
   url: https://www.manning.com/books/real-world-functional-programming
-  date: 2021-03-17
+  date: '2021-03-17'
   amount:
   notes: reading/working on it with Chad as our book club book
 dynamically_switching_html_elements:
@@ -81,14 +79,14 @@ dynamically_switching_html_elements:
   title: Dynamically Switching From One HMTL Element to Another in Vue
   author_speaker: Travis Almand
   url: https://css-tricks.com/dynamically-switching-from-one-html-element-to-another-in-vue/
-  date: 2021-02-02
+  date: '2021-02-02'
   amount: all
 getting_things_done:
   media_type: book
   title: Getting Things Done - The Art of Stress-Free Productivity
   author_speaker: David Allen
   url: https://www.amazon.com/Getting-Things-Done-Stress-Free-Productivity-dp-0143126563/dp/0143126563/ref=dp_ob_title_bk
-  date: 2021-02-01
+  date: '2021-02-01'
   amount: some
   notes:
 all_the_little_things:
@@ -96,7 +94,7 @@ all_the_little_things:
   title: All the Little Things
   author_speaker: Sandi Metz
   url: https://www.youtube.com/watch?v=8bZh5LMaSmE
-  date: 2021-01-21
+  date: '2021-01-21'
   amount: all
   notes: # TODO
 complexity_theory3:
@@ -104,7 +102,7 @@ complexity_theory3:
   title: Computational Complexity Theory
   author_speaker: Hakan Erbaş
   url: https://medium.com/@erbashakann/computational-complexity-theory-ab8bdb7f69d
-  date: 2021-01-05
+  date: '2021-01-05'
   amount:
   notes:
 break_travelling_salesperson_record:
@@ -112,7 +110,7 @@ break_travelling_salesperson_record:
   title: Computer Scientists Break Travelling Salesperson Record
   author_speaker: Erica Klarreich
   url: https://www.quantamagazine.org/computer-scientists-break-traveling-salesperson-record-20201008/
-  date: 2021-01-04
+  date: '2021-01-04'
   amount: all
   notes:
 complexity_theory2:
@@ -120,7 +118,7 @@ complexity_theory2:
   title: Complexity Theory
   author_speaker: Karleigh Moore, Christopher Williams
   url: https://brilliant.org/wiki/complexity-theory/#:~:text=Complexity%20theory%20is%20a%20central%20topic%20in%20theoretical%20computer%20science.&text=Complexity%20theory%20helps%20computer%20scientists,problems%20in%20its%20complexity%20class.
-  date: 2021-01-04
+  date: '2021-01-04'
   amount:
   notes:
 complexity_theory1:
@@ -128,7 +126,7 @@ complexity_theory1:
   title: Computational Complexity Theory
   author_speaker: Walter Dean
   url: https://plato.stanford.edu/entries/computational-complexity/
-  date: 2021-01-04
+  date: '2021-01-04'
   amount: skimmed
   notes: too advanced for me to fully comprehend at this time
 the_pragmatic_programmer:
@@ -136,7 +134,7 @@ the_pragmatic_programmer:
   title: The Pragmatic Programmer - Your journey to Mastery, 20th Anniversary Edition
   author_speaker:
   url: https://lccn.loc.gov/2019944178
-  date: 2020-8-24
+  date: '2020-08-24'
   amount: in progress
   notes:
 promise:
@@ -144,7 +142,7 @@ promise:
   title: Promise
   author_speaker: ???
   url: https://javascript.info/promise-basics
-  date: 2020-09-19
+  date: '2020-09-19'
   amount: # TODO
   notes: see https://gitlab.com/kristinbrooks/notes/-/blob/master/javascript
     /asynchronous_programming.md
@@ -153,7 +151,7 @@ javascript_callback_functions:
   title: JavaScript Callback Functions - What are Callbacks in JS and How to Use Them
   author_speaker: Cem Eygi
   url: https://www.freecodecamp.org/news/javascript-callback-functions-what-are-callbacks-in-js-and-how-to-use-them/
-  date: 2020-09-16
+  date: '2020-09-16'
   amount: all
   notes: see https://gitlab.com/kristinbrooks/notes/-/blob/master/javascript/asynchronous_programming.md
 url_encode_mongodb_atlas_password:
@@ -161,7 +159,7 @@ url_encode_mongodb_atlas_password:
   title: How to Url Encode Your MongoDB Atlas Connection Password
   author_speaker: Ian Schoonover
   url: https://www.youtube.com/watch?v=sM7B0l0f69E
-  date: 2020-09-09
+  date: '2020-09-09'
   amount: all
   notes:
     - if have special characters in password, replace them with the corresponding encodings (Hex
@@ -174,7 +172,7 @@ understand_javascripts_prototype:
   title: All You Need to Know to Understand Javascript's Prototype
   author_speaker: Shirshendu Bhowmick
   url: https://www.freecodecamp.org/news/all-you-need-to-know-to-understand-javascripts-prototype-a2bff2d28f03/
-  date: 2020-09-15
+  date: '2020-09-15'
   amount: # TODO
   notes:  # TODO
 build_brand_as_programmer:
@@ -182,7 +180,7 @@ build_brand_as_programmer:
   title: How to build your brand as a programmer
   author/speaker: Cory Althoff
   url: https://selftaught.blog/how-to-build-your-brand-as-a-programmer/
-  date: 2020-09=08
+  date: '2020-09-08'
   amount: all
   notes:
     - start a blog
@@ -195,7 +193,7 @@ machine_learning_failures:
   title: Machine Learning Failures - for Art!
   author/speaker: Janelle Shane
   url: https://www.thestrangeloop.com/2018/machine-learning-failures---for-art.html
-  date: 2020-08-27
+  date: '2020-08-27'
   amount: all
   notes:
     - from Strange Loop 2018
@@ -229,7 +227,7 @@ why_you_should_never_use_mongodb:
   title: Why You Should Never Use MongoDB
   author/speaker: Sara Mei
   url: http://www.sarahmei.com/blog/2013/11/11/why-you-should-never-use-mongodb/
-  date: 2020-08-10
+  date: '2020-08-10'
   amount: all
   notes: # TODO: ********WRITE SUMMARY**********
 monitoring_global_traffic_in_space:
@@ -237,7 +235,7 @@ monitoring_global_traffic_in_space:
   title: AstriaGraph - Monitoring Global Traffic in Space
   author/speaker: Moriba Jah
   url: https://www.thestrangeloop.com/2019/astriagraph-monitoring-global-traffic-in-space.html
-  date: 2020-08-05
+  date: '2020-08-05'
   amount: all
   notes:
     - from Strange Loop 2019
@@ -272,7 +270,7 @@ beyond_alt-text:
   title: Beyond Alt-Text - Trends in Online Accessibility
   author/speaker: Ian Forrest
   url: https://www.thestrangeloop.com/2019/beyond-alt-text-trends-in-online-accessibility.html
-  date: 2020-07-23
+  date: '2020-07-23'
   amount: all
   notes:
     - from Strange Loop 2019
@@ -345,7 +343,7 @@ how_to_not_read_a_room:
   title: How to Not Read the Room - Creating Wearables with ML
   author/speaker: Stephanie Nemeth
   url: https://www.thestrangeloop.com/2019/how-not-to-read-the-room-creating-wearables-with-ml.html
-  date: 2020-07-23
+  date: '2020-07-23'
   amount: all
   notes:
     - from Strange Loop 2019
@@ -363,7 +361,7 @@ se-radio_episode_278:
   title: Peter Hilton on Naming
   author/speaker: Felienne Hermans, Pete Hilton
   url: https://www.se-radio.net/2016/12/se-radio-episode-278-peter-hilton-on-naming/
-  date: 2020-07-21
+  date: '2020-07-21'
   amount: some
   notes:
     - naming is hard even though it's not difficult in a technical way
@@ -380,7 +378,7 @@ how_to_teach_programming_(and_other_things):
   title: How to Teach Programming (and Other Things)?
   author/speaker: Felienne Hermans
   url: https://www.thestrangeloop.com/2019/how-to-teach-programming-and-other-things.html
-  date: 2020-07-21
+  date: '2020-07-21'
   amount: all
   notes:
     - from Strange Loop 2019
