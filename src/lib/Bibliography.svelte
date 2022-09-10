@@ -9,7 +9,7 @@
   console.log(bibliographyArray)
 </script>
 
-<main>
+<div>
   {#each bibliographyArray as [key, entry]}
     <div class="flex flex-col">
       <div class="px-8 items-center space-y-2 whitespace-normal">
@@ -31,4 +31,4 @@
       </div>
     </div>
   {/each}
-</main>
+</div>
