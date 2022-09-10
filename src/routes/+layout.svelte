@@ -3,66 +3,11 @@
 </script>
 
 
-<!--<nav class="navbar w-full bg-secondary text-primary-content sticky top-0">-->
-<!--  &lt;!&ndash;  TODO: button swap won't work with drawer&ndash;&gt;-->
-<!--  <label for="drawer" class="btn btn-square btn-ghost drawer-button  lg:hidden">-->
-<!--    <input type="checkbox" />-->
-<!--    <svg xmlns="http://www.w3.org/2000/svg"-->
-<!--         class="h-6 w-6 swap-on"-->
-<!--         fill="none"-->
-<!--         viewBox="0 0 24 24"-->
-<!--         stroke="currentColor">-->
-<!--      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"-->
-<!--            d="M6 18L18 6M6 6l12 12" />-->
-<!--    </svg>-->
-<!--  </label>-->
-<!--  <a class="btn btn-ghost normal-case text-xl" href="https://www.kristinruthbrooks.dev/">Home</a>-->
-<!--</nav>-->
-
-<!--<div class="drawer drawer-mobile">-->
-<!--  <input id="drawer" type="checkbox" class="drawer-toggle" />-->
-<!--  <div class="drawer-content flex flex-col items-center justify-center w-full">-->
-<!--    &lt;!&ndash; Main page content &ndash;&gt;-->
-<!--    <div class="w-9/10">-->
-<!--      <slot />-->
-<!--    </div>-->
-<!--  </div>-->
-<!--  <div class="drawer-side drop-shadow-md">-->
-<!--    <label for="drawer" class="drawer-overlay"></label>-->
-<!--    <div class="menu p-4 overflow-y-auto w-80 bg-base-100 text-base-content">-->
-<!--      &lt;!&ndash; Sidebar content &ndash;&gt;-->
-<!--      <ul>-->
-<!--        <li><a href="/portfolio">Portfolio</a></li>-->
-<!--        <li>-->
-<!--&lt;!&ndash;      TODO: collapse not working&ndash;&gt;-->
-<!--          <div class="collapse">-->
-<!--            <input type="checkbox" />-->
-<!--            <div class="collapse-title">-->
-<!--              Notes-->
-<!--            </div>-->
-<!--            <div class="collapse-content">-->
-<!--              <p>hello</p>-->
-<!--              <a href="/notes">blah</a>-->
-<!--            </div>-->
-<!--          </div>-->
-<!--        </li>-->
-<!--        <li><a href="/bibliography">Bibliography</a></li>-->
-<!--        <li><a href="/activities">Activities</a></li>-->
-<!--      </ul>-->
-<!--      <div class="divider"></div>-->
-<!--      <ul>-->
-<!--        <li><a href="/contact">Contact</a></li>-->
-<!--        <li><a href="/about">About Me</a></li>-->
-<!--      </ul>-->
-<!--    </div>-->
-<!--  </div>-->
-<!--</div>-->
-
 <div class="drawer">
   <input id="my-drawer" type="checkbox" class="drawer-toggle" />
   <div class="drawer-content flex flex-col">
     <!-- Navbar -->
-    <div class="w-full navbar bg-secondary fixed t-0">
+    <div class="w-full navbar bg-secondary fixed t-0 drop-shadow-md">
       <div class="flex-none lg:hidden">
         <label for="my-drawer" class="btn btn-square btn-ghost">
           <svg xmlns="http://www.w3.org/2000/svg"
@@ -75,7 +20,8 @@
           </svg>
         </label>
       </div>
-      <div class="flex-1 px-2 mx-2">Navbar Title</div>
+      <div class="text-lg btn btn-ghost">
+        <a href="https://www.kristinruthbrooks.dev">Home</a></div>
       <div class="flex-none hidden lg:block">
         <ul class="menu menu-horizontal">
           <!-- Navbar menu content here -->
@@ -86,9 +32,9 @@
     </div>
     <!-- Page content here -->
     <div class="flex flex-col items-center justify-center w-full">
-      <div class="w-9/10 pt-20 min-h-screen">
+      <main class="w-9/10 pt-20 min-h-screen">
         <slot />
-      </div>
+      </main>
       <footer class="footer p-4 bg-neutral text-neutral-content mt-auto">
         <div class="grid gap-3 grid-flow-col">
           <a href="https://www.facebook.com/himemiyaanthy">
@@ -135,7 +81,7 @@
             </svg>
           </a>
         </div>
-        <div class="md:justify-self-end">
+        <div class="md:items-end">
           <p>Copyright © 2022</p>
         </div>
       </footer>
@@ -145,7 +91,7 @@
     <label for="my-drawer" class="drawer-overlay"></label>
     <div class="menu p-4 overflow-y-auto w-80 bg-base-100">
       <div>
-        <label for="my-drawer" class="btn btn-square btn-ghost">
+        <label for="my-drawer" class="btn btn-square btn-ghost float-right">
           <svg xmlns="http://www.w3.org/2000/svg"
                class="h-6 w-6 swap-on"
                fill="none"
@@ -154,13 +100,14 @@
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                   d="M6 18L18 6M6 6l12 12" />
           </svg>
+        </label>
       </div>
       <!-- Sidebar content here -->
       <ul>
         <li><a href="/portfolio">Portfolio</a></li>
         <li>
           <!--      TODO: collapse not working-->
-          <div class="collapse">
+          <div class="collapse menu overflow-y-auto w-full bg-base-100">
             <input type="checkbox" />
             <div class="collapse-title">
               Notes
