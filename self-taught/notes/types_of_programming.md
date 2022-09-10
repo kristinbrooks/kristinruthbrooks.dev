@@ -1,4 +1,4 @@
-# Types of Programming
+# Programming Paradigms
 
 * (examples are in Python unless otherwise noted)
 

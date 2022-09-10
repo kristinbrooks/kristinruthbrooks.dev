@@ -5,16 +5,16 @@
   </div>
   <div class="collapse-content">
     <ul>
+      <li><a href="/notes/HTML-CSS-Design/behind_the_scene.md">Behind the Scenes</a></li>
+      <li><a href="/notes/HTML-CSS-Design/css.md">CSS</a></li>
+      <li><a href="/notes/HTML-CSS-Design/html.md">HTML</a></li>
+      <li><a href="/notes/HTML-CSS-Design/responsive_web_design.md">Responsive Web Design</a></li>
       <li>
-        <a href="/notes/adobeXD/adobe_keyboard_shortcuts.md">
-          Keyboard Shortcuts
+        <a href="/notes/HTML-CSS-Design/steps_to_a_fully_functional_website.md">
+          Steps to a Fully Functional Website
         </a>
       </li>
-      <li><a href="/notes/adobeXD/intro.md">Intro</a></li>
-      <li><a href="/notes/adobeXD/type_color_icon_intro.md">Type, Color, and Icon
-        Intro</a></li>
-      <li><a href="/notes/adobeXD/wireframing_low_fidelity.md">Low Fidelity
-        Wireframing</a></li>
+      <li><a href="/notes/HTML-CSS-Design/web_design_basics.md">Web Design Basics</a></li>
     </ul>
   </div>
 </div>
