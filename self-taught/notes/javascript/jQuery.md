@@ -5,7 +5,7 @@
     * a javascript library is code someone else wrote that we can use in our code
     * helps us do things faster and makes it easier to do those things
 
-## Should You USe jQuery?
+## Should You Use jQuery?
 
 * there is a debate in the community about whether and/or when you should use jQuery
     * example of one of many websites addressing its use:
