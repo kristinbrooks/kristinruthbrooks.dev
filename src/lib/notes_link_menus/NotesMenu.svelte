@@ -1,7 +1,6 @@
 <script>
   import Misc from '$lib/notes_link_menus/Misc.svelte'
   import AdobeXD from '$lib/notes_link_menus/AdobeXD.svelte'
-  import Bibliography from '$lib/notes_link_menus/Bibliography.svelte'
   import FunctionalProgramming from '$lib/notes_link_menus/FunctionalProgramming.svelte'
   import HtmlCssDesign from '$lib/notes_link_menus/HtmlCssDesign.svelte'
   import Javascript from '$lib/notes_link_menus/Javascript.svelte'
@@ -20,7 +19,6 @@
   <div class="collapse-content">
     <Misc />
     <AdobeXD />
-    <Bibliography />
     <FunctionalProgramming />
     <HtmlCssDesign />
     <Javascript />

@@ -21,11 +21,20 @@
             <a href="{entry.url}"
                class="text-primary-focus hover:text-primary"
             >
-            {entry.media_type}
-            </a></div>
+              {entry.media_type}
+            </a>
+          </div>
           <div><span class="font-bold">Date:</span> {parseDate(entry.date)}</div>
           <div><span class="font-bold">Amount:</span> {entry.amount}</div>
-          <div><span class="font-bold">Notes:</span> {entry.notes}</div>
+          {#if entry.summary}
+            <div><span class="font-bold">Comments:</span> {entry.summary}</div>
+          {:else if entry.notes}
+            <a href="{entry.notes}"
+               class="font-bold text-primary-focus hover:text-primary"
+            >
+              Notes
+            </a>
+          {/if}
         </div>
         <div class="divider"></div>
       </div>

@@ -7,6 +7,7 @@
 #  url:
 #  date: ''
 #  amount: # all, some, referenced/skimmed
+#  summary:
 #  notes:
 grokking_algorithms:
   media_type: book
@@ -15,6 +16,7 @@ grokking_algorithms:
   url: # TODO
   date: ''
   amount:
+  summary:
   notes:
 how_to_think_like_a_programmer:
   media_type: video
@@ -23,6 +25,7 @@ how_to_think_like_a_programmer:
   url: https://www.youtube.com/watch?v=azcrPFhaY9k
   date: '2021-09-29'
   amount: all
+  summary:
   notes: # TODO
 performance_matters:
   media_type: video
@@ -31,6 +34,7 @@ performance_matters:
   url: https://www.youtube.com/watch?v=r-TLSBdHe1A
   date: '2021-09-29'
   amount: all
+  summary:
   notes: # TODO
 how_to_performance:
   media_type: video
@@ -39,6 +43,7 @@ how_to_performance:
   url: http://videos.goruco.com/2015/eileen-uchitelle-how-to-performance
   date: '2021-09-27'
   amount: all
+  summary:
   notes: # TODO
 anxiety_apps:
   media_type: article
@@ -47,6 +52,7 @@ anxiety_apps:
   url: https://www.vox.com/the-highlight/2019/9/17/20863016/anxiety-app-phone-gamification
   date: '2021-03-20'
   amount: all
+  summary:
   notes: interesting mix of tech and soft science, about apps designed to help anxiety with games based on theraputic tools
     (like CBT), seems currently applicable during the current pandemic
 dark_ui_patterns_targeting_children:
@@ -56,6 +62,7 @@ dark_ui_patterns_targeting_children:
   url: https://uxdesign.cc/the-dark-ux-patterns-targeting-children-6c6cb1f0624d
   date: '2021-03-19'
   amount: all
+  summary:
   notes: talks about sneaky ad designs targeting kids (particulary in games)
 best_css_framework_2021:
   media_type: blog
@@ -64,6 +71,7 @@ best_css_framework_2021:
   url: https://itnext.io/yes-heres-the-best-css-framework-in-2021-2c9eb2ced678
   date: '2021-03-19'
   amount: all
+  summary:
   notes: describes the 3 types of css frameworks, what the best of each are, and in what circumstances
     you want want to use each one
 real_world_functiona_programming:
@@ -73,6 +81,7 @@ real_world_functiona_programming:
   url: https://www.manning.com/books/real-world-functional-programming
   date: '2021-03-17'
   amount:
+  summary:
   notes: reading/working on it with Chad as our book club book
 dynamically_switching_html_elements:
   media_type: article
@@ -81,6 +90,8 @@ dynamically_switching_html_elements:
   url: https://css-tricks.com/dynamically-switching-from-one-html-element-to-another-in-vue/
   date: '2021-02-02'
   amount: all
+  summary:
+  notes:
 getting_things_done:
   media_type: book
   title: Getting Things Done - The Art of Stress-Free Productivity
@@ -88,6 +99,7 @@ getting_things_done:
   url: https://www.amazon.com/Getting-Things-Done-Stress-Free-Productivity-dp-0143126563/dp/0143126563/ref=dp_ob_title_bk
   date: '2021-02-01'
   amount: some
+  summary:
   notes:
 all_the_little_things:
   media_type: video
@@ -96,6 +108,7 @@ all_the_little_things:
   url: https://www.youtube.com/watch?v=8bZh5LMaSmE
   date: '2021-01-21'
   amount: all
+  summary:
   notes: # TODO
 complexity_theory3:
   media_type: article
@@ -104,6 +117,7 @@ complexity_theory3:
   url: https://medium.com/@erbashakann/computational-complexity-theory-ab8bdb7f69d
   date: '2021-01-05'
   amount:
+  summary:
   notes:
 break_travelling_salesperson_record:
   media_type: article
@@ -112,6 +126,7 @@ break_travelling_salesperson_record:
   url: https://www.quantamagazine.org/computer-scientists-break-traveling-salesperson-record-20201008/
   date: '2021-01-04'
   amount: all
+  summary:
   notes:
 complexity_theory2:
   media_type: article
@@ -120,6 +135,7 @@ complexity_theory2:
   url: https://brilliant.org/wiki/complexity-theory/#:~:text=Complexity%20theory%20is%20a%20central%20topic%20in%20theoretical%20computer%20science.&text=Complexity%20theory%20helps%20computer%20scientists,problems%20in%20its%20complexity%20class.
   date: '2021-01-04'
   amount:
+  summary:
   notes:
 complexity_theory1:
   media_type: article
@@ -128,7 +144,8 @@ complexity_theory1:
   url: https://plato.stanford.edu/entries/computational-complexity/
   date: '2021-01-04'
   amount: skimmed
-  notes: too advanced for me to fully comprehend at this time
+  summary: a bit too advanced for me to fully comprehend at this time
+  notes:
 the_pragmatic_programmer:
   media_type: book (kindle)
   title: The Pragmatic Programmer - Your journey to Mastery, 20th Anniversary Edition
@@ -136,6 +153,7 @@ the_pragmatic_programmer:
   url: https://lccn.loc.gov/2019944178
   date: '2020-08-24'
   amount: in progress
+  summary:
   notes:
 promise:
   media_type: article
@@ -144,8 +162,8 @@ promise:
   url: https://javascript.info/promise-basics
   date: '2020-09-19'
   amount: # TODO
-  notes: see https://gitlab.com/kristinbrooks/notes/-/blob/master/javascript
-    /asynchronous_programming.md
+  summary:
+  notes: https://www.kristinruthbrooks.dev/notes/javascript/asynchronous_programming.md
 javascript_callback_functions:
   media_type: article
   title: JavaScript Callback Functions - What are Callbacks in JS and How to Use Them
@@ -153,6 +171,7 @@ javascript_callback_functions:
   url: https://www.freecodecamp.org/news/javascript-callback-functions-what-are-callbacks-in-js-and-how-to-use-them/
   date: '2020-09-16'
   amount: all
+  summary:
   notes: see https://gitlab.com/kristinbrooks/notes/-/blob/master/javascript/asynchronous_programming.md
 url_encode_mongodb_atlas_password:
   media_type: video
@@ -161,6 +180,7 @@ url_encode_mongodb_atlas_password:
   url: https://www.youtube.com/watch?v=sM7B0l0f69E
   date: '2020-09-09'
   amount: all
+  summary:
   notes:
     - if have special characters in password, replace them with the corresponding encodings (Hex
       value)with a `%` added to the beginning
@@ -174,6 +194,7 @@ understand_javascripts_prototype:
   url: https://www.freecodecamp.org/news/all-you-need-to-know-to-understand-javascripts-prototype-a2bff2d28f03/
   date: '2020-09-15'
   amount: # TODO
+  summary:
   notes:  # TODO
 build_brand_as_programmer:
   media_type: blog
@@ -182,6 +203,7 @@ build_brand_as_programmer:
   url: https://selftaught.blog/how-to-build-your-brand-as-a-programmer/
   date: '2020-09-08'
   amount: all
+  summary:
   notes:
     - start a blog
     - build side projects
@@ -195,6 +217,7 @@ machine_learning_failures:
   url: https://www.thestrangeloop.com/2018/machine-learning-failures---for-art.html
   date: '2020-08-27'
   amount: all
+  summary:
   notes:
     - from Strange Loop 2018
     - speaker's blog -- AIweirdness.com
@@ -237,6 +260,7 @@ monitoring_global_traffic_in_space:
   url: https://www.thestrangeloop.com/2019/astriagraph-monitoring-global-traffic-in-space.html
   date: '2020-08-05'
   amount: all
+  summary:
   notes:
     - from Strange Loop 2019
     - don't have any space traffic rules, but do have space highways
@@ -272,6 +296,7 @@ beyond_alt-text:
   url: https://www.thestrangeloop.com/2019/beyond-alt-text-trends-in-online-accessibility.html
   date: '2020-07-23'
   amount: all
+  summary:
   notes:
     - from Strange Loop 2019
     - SECTION 1 - TERMINOLOGY
@@ -345,6 +370,7 @@ how_to_not_read_a_room:
   url: https://www.thestrangeloop.com/2019/how-not-to-read-the-room-creating-wearables-with-ml.html
   date: '2020-07-23'
   amount: all
+  summary:
   notes:
     - from Strange Loop 2019
     - necklace of blinking tiles made to respond to those around the wearer
@@ -363,16 +389,8 @@ se-radio_episode_278:
   url: https://www.se-radio.net/2016/12/se-radio-episode-278-peter-hilton-on-naming/
   date: '2020-07-21'
   amount: some
-  notes:
-    - naming is hard even though it's not difficult in a technical way
-    - Hilton says it's hard because it's communication
-    - programming is about communicating with compuers but also other programmers who will read
-      the code
-    - names are part of making beautiful, clean code
-    - takes creativity, but also a solid understanding of the thing you are naming
-    - one of most common refactorings
-    - bad name examples-> data, object, thing, foo
-    - good names are good in their particular context
+  summary:
+  notes: https://www.kristinruthbrooks.dev/notes/bibliography/how_to_teach_programming.md
 how_to_teach_programming_(and_other_things):
   media_type: video
   title: How to Teach Programming (and Other Things)?
@@ -380,45 +398,5 @@ how_to_teach_programming_(and_other_things):
   url: https://www.thestrangeloop.com/2019/how-to-teach-programming-and-other-things.html
   date: '2020-07-21'
   amount: all
-  notes:
-    - from Strange Loop 2019
-    - about children learning to code
-    - interesting comparison between teaching methods in english (phonics vs. whole language), math
-      (practice vs. exploration/proofs), and programming
-    - Seymour Papert (created LOGO, programming language for kids) studied with Jean Piaget
-      (psycologist,founder of constructivism)
-    - Papert said "By explaining something you take away the opportunity for a child to discover
-      it" --- i.e. don't explain --- common vibe in programming instruction books for kids
-    - in other things (especially outside of school), like guitar or tennis, you aren't expected to
-      just figure it out ---  you are taught and must do deliberate practice --- practice the
-      small things
-    - this is like the phonics side in the language teaching debate
-    - comparing the types of teaching
-        - group 1-> instruction, phonics, explaining (direct instruction)
-        - group 2-> inquiry, whole language, exploration
-        - turns out explaining things to kids works really well
-    - it is always said based on research from the 50s that we can only hold 7 +- 2 items in our
-      short term memory --- newer research indicates it may actually only be 4 +- 2
-    - we use chunking to remember more things (e.g. remembering words vs. all the individual
-      characters)
-    - when our short term memory gets full we feel cognitive load
-    - KEY POINT-> You don't become an expert by doing expert things
-    - reseach on direct instruction of programming->
-        - vocalize syntax --- reading code out loud --- group that read code aloud every week did
-          better than the kids in the control group that didn't (paper --- The effect of reading
-          code aloud on comprehension by Swidan and Hermans '19)
-        - tell students how to solve problems --- works really well (paper --- The case for case
-          studies in Pascal by Linn and Clancy '92)
-            - three goups
-                - write own code and then read expert code
-                - write own code and then read expert code with explanation
-                - read expert code with explanation
-            - teachers preferred the first group method
-            - the second and third groups did equally better than the first group --- lightens
-              cognitive load, leaving more room to remember things
-            - takeaway-> teaching explicit strategies works really well
-        - assessment (specifically in code clubs) --- gives insight into what students actually
-          know and helps them remember it better
-    - KEY POINT-> having fun is not important for learning
-    - there is the idea that Motivation => Skill --- they are related, but it's actually ususally
-      in the opposite way --- Skill => Motivation --- if aquiring skill then will be motivated
+  summary:
+  notes: https://www.kristinruthbrooks.dev/notes/bibliography/peter_hamilton_on_naming.md
