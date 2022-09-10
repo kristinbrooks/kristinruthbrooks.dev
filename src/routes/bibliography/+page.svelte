@@ -1,5 +1,5 @@
 <script>
-  import Bibliography from '$lib/Bibliography.svelte'
+  import BibliographyList from '$lib/BibliographyList.svelte'
 </script>
 
-<Bibliography />
+<BibliographyList />

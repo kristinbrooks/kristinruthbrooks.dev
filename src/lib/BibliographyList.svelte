@@ -9,7 +9,7 @@
   console.log(bibliographyArray)
 </script>
 
-<div>
+<div class="pt-20">
   {#each bibliographyArray as [key, entry]}
     <div class="flex flex-col">
       <div class="px-8 items-center space-y-2 whitespace-normal">
@@ -19,7 +19,7 @@
           <div>
             <span class="font-bold">Media Type:</span>
             <a href="{entry.url}"
-               class="text-primary hover:text-primary-focus"
+               class="text-primary-focus hover:text-primary"
             >
             {entry.media_type}
             </a></div>

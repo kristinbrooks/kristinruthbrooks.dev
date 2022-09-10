@@ -9,7 +9,7 @@
   console.log(activitiesArray)
 </script>
 
-<div>
+<div class="pt-20">
   {#each activitiesArray as [key, entry]}
     <div class="flex flex-col">
       <div class="px-8 items-center space-y-2 whitespace-normal">

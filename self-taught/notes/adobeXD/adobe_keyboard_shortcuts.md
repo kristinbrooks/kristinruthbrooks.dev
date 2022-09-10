@@ -1,4 +1,4 @@
-# Adobe XD Keyboard Shortcuts
+# Keyboard Shortcuts
 
 * `spacebar` + mouse-click and drag - cursor changes to a hand, and you can move the artboard around
 * `cmd +` or `cmd -` - zoom in/out
