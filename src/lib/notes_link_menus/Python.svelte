@@ -5,16 +5,21 @@
   </div>
   <div class="collapse-content">
     <ul>
-      <li>
-        <a href="/notes/adobeXD/adobe_keyboard_shortcuts.md">
-          Keyboard Shortcuts
-        </a>
-      </li>
-      <li><a href="/notes/adobeXD/intro.md">Intro</a></li>
-      <li><a href="/notes/adobeXD/type_color_icon_intro.md">Type, Color, and
-        Icon Intro</a></li>
-      <li><a href="/notes/adobeXD/wireframing_low_fidelity.md">Low Fidelity
-        Wireframing</a></li>
+      <li><a href="/notes/python/dictionaries.md">Dictionaries</a></li>
+      <li><a href="/notes/python/doctest.md">Doctest</a></li>
+      <li><a href="/notes/python/exception_handling.md">Exception Handling</a></li>
+      <li><a href="/notes/python/files.md">Files</a></li>
+      <li><a href="/notes/python/linked_list.md">Linked Lists</a></li>
+      <li><a href="/notes/python/lists_basics.md">Lists: Basics</a></li>
+      <li><a href="/notes/python/lists_extended.md">Lists: Extended</a></li>
+      <li><a href="/notes/python/loops.md">Loops</a></li>
+      <li><a href="/notes/python/modules.md">Modules</a></li>
+      <li><a href="/notes/python/searching.md">Searching</a></li>
+      <li><a href="/notes/python/stacks_and_queues.md">Stacks & Queues</a></li>
+      <li><a href="/notes/python/strings.md">Strings</a></li>
+      <li><a href="/notes/python/text_processing.md">Text Processing</a></li>
+      <li><a href="/notes/python/tuples.md">Tuples</a></li>
+      <li><a href="/notes/python/variable_parameters.md">Variable Parameters</a></li>
     </ul>
   </div>
 </div>
