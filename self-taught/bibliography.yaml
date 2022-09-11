@@ -11,12 +11,12 @@
 #  notes:
 grokking_algorithms:
   media_type: book
-  title: grokking algorithms
+  title: Grokking Algorithms
   author_speaker: Aditya Y. Bhargava
-  url: # TODO
+  url: https://livebook.manning.com/book/grokking-algorithms/table-of-contents/
   date: ''
-  amount:
-  summary:
+  amount: some
+  summary: As a visual learner, I like the illustrations in the book.
   notes:
 how_to_think_like_a_programmer:
   media_type: video
@@ -26,7 +26,7 @@ how_to_think_like_a_programmer:
   date: '2021-09-29'
   amount: all
   summary:
-  notes: # TODO
+  notes:
 performance_matters:
   media_type: video
   title: Performance Matters
@@ -35,7 +35,7 @@ performance_matters:
   date: '2021-09-29'
   amount: all
   summary:
-  notes: # TODO
+  notes:
 how_to_performance:
   media_type: video
   title: How to Performance
@@ -44,7 +44,7 @@ how_to_performance:
   date: '2021-09-27'
   amount: all
   summary:
-  notes: # TODO
+  notes:
 anxiety_apps:
   media_type: article
   title: These apps make a game out of relieving anxiety. They may be onto something.
@@ -52,9 +52,9 @@ anxiety_apps:
   url: https://www.vox.com/the-highlight/2019/9/17/20863016/anxiety-app-phone-gamification
   date: '2021-03-20'
   amount: all
-  summary:
-  notes: interesting mix of tech and soft science, about apps designed to help anxiety with games based on theraputic tools
-    (like CBT), seems currently applicable during the current pandemic
+  summary: Interesting mix of tech and soft science, about apps designed to help anxiety with games
+    based on theraputic tools (like CBT), seems currently applicable during the current pandemic
+  notes:
 dark_ui_patterns_targeting_children:
   media_type: article
   title: THe Dark UX pattterns targeting children - And how in-app advertising proliferated during the pandemic
@@ -62,8 +62,8 @@ dark_ui_patterns_targeting_children:
   url: https://uxdesign.cc/the-dark-ux-patterns-targeting-children-6c6cb1f0624d
   date: '2021-03-19'
   amount: all
-  summary:
-  notes: talks about sneaky ad designs targeting kids (particulary in games)
+  summary: Talks about sneaky ad designs targeting kids (particularly in games)
+  notes:
 best_css_framework_2021:
   media_type: blog
   title: Yes, here's the best CSS framework in 2021
@@ -71,21 +71,21 @@ best_css_framework_2021:
   url: https://itnext.io/yes-heres-the-best-css-framework-in-2021-2c9eb2ced678
   date: '2021-03-19'
   amount: all
-  summary:
-  notes: describes the 3 types of css frameworks, what the best of each are, and in what circumstances
-    you want want to use each one
-real_world_functiona_programming:
+  summary: Describes the 3 types of css frameworks, what the best of each are, and in what 
+    circumstances you want want to use each one
+  notes:
+real_world_functional_programming:
   media_type: book
   title: Real World Functional Programming With Examples in F-sharp and C#
   author_speaker: Tomas Petricek with Jon Skeet
   url: https://www.manning.com/books/real-world-functional-programming
   date: '2021-03-17'
-  amount:
+  amount: some
   summary:
   notes: reading/working on it with Chad as our book club book
 dynamically_switching_html_elements:
   media_type: article
-  title: Dynamically Switching From One HMTL Element to Another in Vue
+  title: Dynamically Switching From One HTML Element to Another in Vue
   author_speaker: Travis Almand
   url: https://css-tricks.com/dynamically-switching-from-one-html-element-to-another-in-vue/
   date: '2021-02-02'
@@ -109,14 +109,14 @@ all_the_little_things:
   date: '2021-01-21'
   amount: all
   summary:
-  notes: # TODO
+  notes:
 complexity_theory3:
   media_type: article
   title: Computational Complexity Theory
   author_speaker: Hakan Erbaş
   url: https://medium.com/@erbashakann/computational-complexity-theory-ab8bdb7f69d
   date: '2021-01-05'
-  amount:
+  amount: #TODO
   summary:
   notes:
 break_travelling_salesperson_record:
@@ -134,7 +134,7 @@ complexity_theory2:
   author_speaker: Karleigh Moore, Christopher Williams
   url: https://brilliant.org/wiki/complexity-theory/#:~:text=Complexity%20theory%20is%20a%20central%20topic%20in%20theoretical%20computer%20science.&text=Complexity%20theory%20helps%20computer%20scientists,problems%20in%20its%20complexity%20class.
   date: '2021-01-04'
-  amount:
+  amount: #TODO
   summary:
   notes:
 complexity_theory1:
@@ -144,7 +144,7 @@ complexity_theory1:
   url: https://plato.stanford.edu/entries/computational-complexity/
   date: '2021-01-04'
   amount: skimmed
-  summary: a bit too advanced for me to fully comprehend at this time
+  summary: A bit too advanced for me to fully comprehend at this time
   notes:
 the_pragmatic_programmer:
   media_type: book (kindle)
@@ -172,7 +172,7 @@ javascript_callback_functions:
   date: '2020-09-16'
   amount: all
   summary:
-  notes: see https://gitlab.com/kristinbrooks/notes/-/blob/master/javascript/asynchronous_programming.md
+  notes: https://www.kristinruthbrooks.dev/notes/javascript/asynchronous_programming.md
 url_encode_mongodb_atlas_password:
   media_type: video
   title: How to Url Encode Your MongoDB Atlas Connection Password
@@ -181,12 +181,7 @@ url_encode_mongodb_atlas_password:
   date: '2020-09-09'
   amount: all
   summary:
-  notes:
-    - if have special characters in password, replace them with the corresponding encodings (Hex
-      value)with a `%` added to the beginning
-        - example --> `p@ssw0rd'9'!` becomes `p%40ssw0rd%279%27%21`
-    - ASCII Codes Table --> https://ascii.cl/
-    - Encoder --> https://www.urlencoder.org/
+  notes: https://www.kristinruthbrooks.dev/notes/bibliography/url_encode_mongodb_atlas_password.md
 understand_javascripts_prototype:
   media_type: article
   title: All You Need to Know to Understand Javascript's Prototype
@@ -195,7 +190,7 @@ understand_javascripts_prototype:
   date: '2020-09-15'
   amount: # TODO
   summary:
-  notes:  # TODO
+  notes:
 build_brand_as_programmer:
   media_type: blog
   title: How to build your brand as a programmer
@@ -204,12 +199,7 @@ build_brand_as_programmer:
   date: '2020-09-08'
   amount: all
   summary:
-  notes:
-    - start a blog
-    - build side projects
-    - use social media to build your brand
-    - write a book
-    - build your brand with speeches
+  notes: https://www.kristinruthbrooks.dev/notes/bibliography/build_brand_as_programmer.md
 machine_learning_failures:
   media_type: video
   title: Machine Learning Failures - for Art!
@@ -218,33 +208,7 @@ machine_learning_failures:
   date: '2020-08-27'
   amount: all
   summary:
-  notes:
-    - from Strange Loop 2018
-    - speaker's blog -- AIweirdness.com
-    - about interesting ways in which AIs fail at their intended tasks
-    - main takeaway - the failures are often surreal and more interesting than if it had worked
-      as intended (as long as it's not for something really important - like medical diagnosis, etc)
-    - talk sections:
-        - Failure 1 -- Limited info
-        - Failure 2 -- Don't look too closely
-        - Failure 3 -- Limited memory
-        - Failure 4 -- It was not prepared for this
-        - Failure 5 -- Problem is too broad
-        - Failure 6 -- Training data is all-important
-    - some projects discussed:
-        - cookiebot that got into Harvard dorms
-        - generated pick-up lines, jokes, April fools prank ideas
-        - making up new colors, cookie types, ice cream types, recipes
-        - deciding if a name given is a pony or a metal band
-        - photo identification/generation -- sheep that aren't there, giraffes everywhere, creepy
-          people with the wrong number of orfices, etc
-            - one of sites used as an example -- http://demo.visualdialog.org/
-        - AI art collaboration
-            - https://aiartists.org/tom-white#:~:text=Tom%20White%20is%20a%20New%20Zealand%20based%20artist%20investigating%20artificial,of%20Wellington%20School%20of%20Design.
-        - SkyKnit -- AI generated knitting patterns -- lots of tentacles, human debugging, and
-          hurting brains trying to figure them out
-            - https://aiweirdness.com/post/173096796277/skyknit-when-knitters-teamed-up-with-a-neural
-            - https://www.theatlantic.com/technology/archive/2018/03/the-making-of-skyknit-an-ai-yarn/554894/
+  notes: https://www.kristinruthbrooks.dev/notes/bibliography/machine_learning_failures.md
 why_you_should_never_use_mongodb:
   media_type: blog post
   title: Why You Should Never Use MongoDB
