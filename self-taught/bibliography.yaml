@@ -216,43 +216,17 @@ why_you_should_never_use_mongodb:
   url: http://www.sarahmei.com/blog/2013/11/11/why-you-should-never-use-mongodb/
   date: '2020-08-10'
   amount: all
-  notes: # TODO: ********WRITE SUMMARY**********
+  summary:
+  notes:
 monitoring_global_traffic_in_space:
   media_type: video
-  title: AstriaGraph - Monitoring Global Traffic in Space
+  title: c
   author/speaker: Moriba Jah
   url: https://www.thestrangeloop.com/2019/astriagraph-monitoring-global-traffic-in-space.html
   date: '2020-08-05'
   amount: all
   summary:
-  notes:
-    - from Strange Loop 2019
-    - don't have any space traffic rules, but do have space highways
-    - currently track about 26,000 objects
-    - only about 2,500 are functional --- everything else is garbage
-    - 10,000-15,000 sattelites planned to be launched in the next 5 years or so
-    - really need worldwide transparency about location and event data
-      - need independent monitoring, best processes and standards
-        - for example --> India blew up one of its own sattelites which created tons of debris
-          --- they claim it will all come down on one time frame but others think they're wrong
-    - need tracking vs just detecting
-    - comprehensive space object recognition is unsolved
-    - different groups/bodies (owner, government, etc) can't agree on locations of objects --- they
-    - make
-      differnt asumptions that effect the physics
-    - AstriaGraph is a mapping system for the space objects --- can manipulate 3 dimensionally
-      and zoom in and out
-      - when zoom in you can see the potential differnt locarions of objects reported by the
-        different groups/bodies
-    - should determine 'space footprints' for objects to determine their safety and effect on
-    - other objects and the environment
-      - then we would be able to monitize collecting space garbage by placing bounties or similar
-      - also it would help insurance companies underwriting sattelites
-    - speaker would like to introduce crowd sourcing independent sources of info, if can find a way
-      to link the sources in information together --- this could help look for discrepencies in info
-    - amateur astronomers generally like to try and track what they think are hidden/spy sattelites
-    - UN has non-legally binding guidelines put together by commitees from different countries ---
-      it would be really helpful if countries would take these and pass them into law
+  notes: https://www.kristinruthbrooks.dev/notes/bibliography/monitoring_global_traffic_in_space.md
 beyond_alt-text:
   media_type: video
   title: Beyond Alt-Text - Trends in Online Accessibility
@@ -261,72 +235,7 @@ beyond_alt-text:
   date: '2020-07-23'
   amount: all
   summary:
-  notes:
-    - from Strange Loop 2019
-    - SECTION 1 - TERMINOLOGY
-      - disability-> a physical, mental, cognitive, or developmental condition that limits a
-        person's ability to engage in certain tasks or participate in typical daily activities
-      - assistive technology-> tools that help people perform tasks that might otherwise prove
-      - challenging or impossible --- canes, hearing aids, siri, wheelchairs, screen readers,
-        screen magnification, adaptive keyboards
-      - a11y-> accessibilty - a***********y (11*s for 11 letters between a and y)
-      - Americans with Disibilities Act (ADA) 1990, amended in 2009
-      - Web Content Accessibilty Guidelines (WCAG 2.1)-> defines how to make the Web more
-        accessible to people with disabilities - A (lowest); AA (mid-tier); AAA (highest)
-      - Accessible Rich Internet Applications (ARIA)-> HTML attributes that define ways to make
-        web content more accessible
-    - SECTION 2 - WHY WE DO THIS (A HISTIRY LESSON)
-      - in physical spaces, there are a lot of affordances which exist to help people with
-        disabilities
-      - Strong Disability Movement in 60s and 70s --- still not perfect (obviously)
-      - The Curb-Cut Effect-> the idea that improvments we make for users with disabilities end up
-        making things better for everyone
-      - now there is a push for disibility rights in our digital spaces --- there is legislation and
-        guidelines --- the software companies just need to put emphasis on it and make it happen
-    - SECTION 3 - ACCESSIBILITY GREATEST HITS
-      - making sure websites work with keyboards
-        - can tab through a page
-        - 'blue outline' to show where focus is (default feature ina ll web browsers)
-        - adjust focus when things like overlays pop up
-        - skip links
-      - Alt Text and Screen Reader Text
-        - screen reader users can understand what the active element is
-        - context needs to be properly communicated to user
-          - informative images, icons, etc should have alt text descriptions
-          - decorative things should have empty string alt text, which will remove them from
-            the tab order since they are unecessary
-      - Headings
-        - screen readers rely on HTML headings to understand how the content on the page
-          is organized (think of this a slike a table of contents for the page)
-        - headings on the same level don't need to be styled the same
-      - Low Vision
-        - magnification (this a curb-cut effect feature --- people zoom in for all
-          kinds of reasons)
-        - general contrast
-        - high contrast themes
-      - Cognitive Accessibility
-        - users have varied reading levels and cognitive ability
-          - if they can't understand the sentences in a FAQ post it is likely an accessibilty
-            issue (for the content writers)
-          - if they can't underatnd how to use the site it might be an accessibilty issue(for
-            the designers)
-              - or sometimes it's that the user doesn't know how to use their assistive
-                technology
-    - SECTION 4 - EVERYBODY NEED TRAINING
-      - Google's free online course
-        - "Web Accessibility By Google - Developing with Empathy"
-          - on Udacity
-      - Frontend Masters
-        - Accessibility in Javascript Applications by Marcy Sutton
-    - SECTION 5 - TEST FOR A11Y & SHARE KNOWLEDGE
-      - there are companies to help with this (if can afford them) becasue it is hard to tell if
-        things will work for everyone
-      - can have an a11y dashboard for tracking a11y metrics
-        - good for very simple things, but not big issues
-      - can get input from local a11y communities, meet-ups, etc
-      - make your knowledge available to others
-        - document it --- coding best practices, design best practices, etc
-        - can have an accessibility Slack channel
+  notes: https://www.kristinruthbrooks.dev/notes/bibliography/beyond_alt_text.md
 how_to_not_read_a_room:
   media_type: video
   title: How to Not Read the Room - Creating Wearables with ML
@@ -335,17 +244,7 @@ how_to_not_read_a_room:
   date: '2020-07-23'
   amount: all
   summary:
-  notes:
-    - from Strange Loop 2019
-    - necklace of blinking tiles made to respond to those around the wearer
-    - changes colors and patterns based on preset patterns and the number of people it detects
-    - HARDWEAR-> raspberry pi, arduino, camera, leds, battery
-    - camera is around neck, the other hardware is strapped around the waist
-    - SOFTWARE-> NodeJS, Tensorflow.js, C++
-    - had previously made things that responded to other people --- one responded to what she
-      was saying, another responded to input from an app
-    - necklace was to force her to be social --- it was crazy and obnoxious when she wasn't
-      around people, but if she was around people it would turn off
+  notes: https://www.kristinruthbrooks.dev/notes/bibliography/creating_wearables_with_ml.md
 se-radio_episode_278:
   media_type: podcast
   title: Peter Hilton on Naming
