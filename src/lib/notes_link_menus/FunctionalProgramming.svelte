@@ -13,6 +13,7 @@
         <ul>
           <li><a href="/notes/functional_programming/F-sharp/basics.md">Basics</a></li>
           <li><a href="/notes/functional_programming/F-sharp/core_concepts.md">Core Concepts</a>
+          <li><a href="/notes/functional_programming/F-sharp/README.md">Read Me</a>
           </li>
         </ul>
       </div>
