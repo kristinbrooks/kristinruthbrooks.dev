@@ -13,7 +13,7 @@ Schmedtmann's [The Complete Javascript Course 2020](https://www.udemy.com/course
 
 [Execution Context: Scope and the Scope Chain](scope_chain.md)
 
-[Execution Context: The `this` Keyword](this_keyword.md)
+[Execution Context: The 'this' Keyword](this_keyword.md)
 
 ## The Call Stack
 

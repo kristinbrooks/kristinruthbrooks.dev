@@ -6,6 +6,7 @@
 @layer base {
     code {
         background-color: theme('colors.primary');
+        color: theme('colors.primary-content');
     }
 
     pre {
@@ -16,7 +17,7 @@
 @layer utilities {
     .prose :where(pre):not(:where([class~="not-prose"] *)) {
         background-color: theme('colors.primary');
-        @apply text-primary-content;
+        color: theme('colors.primary-content');
     }
 
     .prose :where(ul > li):not(:where([class~="not-prose"] *))::marker {
@@ -24,6 +25,10 @@
     }
 
     .prose :where(a):not(:where([class~="not-prose"] *)) {
-        color: theme('colors.primary');
+        color: theme('colors.secondary-focus');
+    }
+
+    .prose :where(a):not(:where([class~="not-prose"] *)):hover {
+        color: theme('colors.secondary');
     }
 }

@@ -81,8 +81,8 @@ real_world_functional_programming:
   url: https://www.manning.com/books/real-world-functional-programming
   date: '2021-03-17'
   amount: some
-  summary:
-  notes: reading/working on it with Chad as our book club book
+  summary: Reading/working on it with Chad as our book club book
+  notes:
 dynamically_switching_html_elements:
   media_type: article
   title: Dynamically Switching From One HTML Element to Another in Vue
@@ -220,7 +220,7 @@ why_you_should_never_use_mongodb:
   notes:
 monitoring_global_traffic_in_space:
   media_type: video
-  title: c
+  title: AstriaGraph - Monitoring Global Traffic in Space
   author/speaker: Moriba Jah
   url: https://www.thestrangeloop.com/2019/astriagraph-monitoring-global-traffic-in-space.html
   date: '2020-08-05'
@@ -253,7 +253,7 @@ se-radio_episode_278:
   date: '2020-07-21'
   amount: some
   summary:
-  notes: https://www.kristinruthbrooks.dev/notes/bibliography/how_to_teach_programming.md
+  notes:  https://www.kristinruthbrooks.dev/notes/bibliography/peter_hamilton_on_naming.md
 how_to_teach_programming_(and_other_things):
   media_type: video
   title: How to Teach Programming (and Other Things)?
@@ -262,4 +262,4 @@ how_to_teach_programming_(and_other_things):
   date: '2020-07-21'
   amount: all
   summary:
-  notes: https://www.kristinruthbrooks.dev/notes/bibliography/peter_hamilton_on_naming.md
+  notes: https://www.kristinruthbrooks.dev/notes/bibliography/how_to_teach_programming.md
