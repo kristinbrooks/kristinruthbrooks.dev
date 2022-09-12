@@ -1,3 +1,29 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+
+@layer base {
+    code {
+        background-color: theme('colors.primary');
+    }
+
+    pre {
+        @apply overflow-x-scroll;
+    }
+}
+
+@layer utilities {
+    .prose :where(pre):not(:where([class~="not-prose"] *)) {
+        background-color: theme('colors.primary');
+        @apply text-primary-content;
+    }
+
+    .prose :where(ul > li):not(:where([class~="not-prose"] *))::marker {
+        color: theme('colors.secondary-focus');
+    }
+
+    .prose :where(a):not(:where([class~="not-prose"] *)) {
+        color: theme('colors.primary');
+    }
+}

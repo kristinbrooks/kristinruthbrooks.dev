@@ -41,7 +41,7 @@ expert_f-sharp_4:
     - desc:
       url:
 gitlab_api_optimization:
-  title: # TODO
+  title: Gitlab API Optimization
   desc:
   started_at: '2021-09-27'
   finished_at: ''

@@ -7,6 +7,6 @@
   $:source = data.markdown
 </script>
 
-<article class="prose pt-20 px-5">
+<article class="prose w-screen p-6">
   <SvelteMarkdown {source} />
 </article>

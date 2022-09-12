@@ -25,7 +25,7 @@
       <div class="text-xl btn btn-ghost">
         <a href="/">Home</a>
       </div>
-      <div class="flex-none hidden lg:block">
+      <div class="flex-none hidden laptop:visible">
         <ul class="menu menu-horizontal">
           <!-- Navbar menu content here -->
           <li><a>Navbar Item 1</a></li>
@@ -35,7 +35,7 @@
     </div>
     <!-- Page content here -->
     <div class="flex flex-col items-center justify-center w-full">
-      <main class="w-9/10 min-h-screen">
+      <main class="w-9/10 pt-20 min-h-screen">
         <slot />
       </main>
       <Footer />
@@ -43,7 +43,7 @@
   </div>
   <div class="drawer-side">
     <label for="my-drawer" class="drawer-overlay"></label>
-    <div class="menu p-4 overflow-y-auto w-80 bg-base-100 text-lg">
+    <div class="menu p-4 overflow-y-auto w-80 bg-base-100 text-xl">
       <div>
         <label for="my-drawer" class="btn btn-square btn-ghost float-right">
           <svg xmlns="http://www.w3.org/2000/svg"
@@ -57,7 +57,9 @@
         </label>
       </div>
       <!-- Sidebar content here -->
-      <Sidebar />
+      <div class="text-md">
+        <Sidebar />
+      </div>
     </div>
   </div>
 </div>

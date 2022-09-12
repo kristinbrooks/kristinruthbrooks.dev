@@ -1,3 +1,7 @@
+<script>
+  import clicked from '$lib/clicked.ts'
+</script>
+
 <div class="collapse collapse-arrow">
   <input type="checkbox" class="peer"/>
   <div class="collapse-title">
@@ -5,8 +9,8 @@
   </div>
   <div class="collapse-content peer-checked:bg-accent peer-checked:text-accent-content">
     <ul>
-      <li><a href="/notes/theoretical_computer_science/big_o_notation.md">Big O Notation</a></li>
-      <li><a href="/notes/theoretical_computer_science/complexity_theory.md">Complexity Theory</a></li>
+      <li><a on:click={clicked} href="/notes/theoretical_computer_science/big_o_notation.md">Big O Notation</a></li>
+      <li><a on:click={clicked} href="/notes/theoretical_computer_science/complexity_theory.md">Complexity Theory</a></li>
     </ul>
     <div class="collapse collapse-arrow">
       <input type="checkbox" class="peer"/>
@@ -15,8 +19,8 @@
       </div>
       <div class="collapse-content peer-checked:bg-accent-focus peer-checked:text-accent-content">
         <ul>
-          <li><a href="/notes/theoretical_computer_science/Lesson1.md">Lesson 1</a></li>
-          <li><a href="/notes/theoretical_computer_science/README.md">ReadMe</a></li>
+          <li><a on:click={clicked} href="/notes/theoretical_computer_science/Lesson1.md">Lesson 1</a></li>
+          <li><a on:click={clicked} href="/notes/theoretical_computer_science/README.md">ReadMe</a></li>
         </ul>
       </div>
     </div>

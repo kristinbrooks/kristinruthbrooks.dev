@@ -1,4 +1,4 @@
-<footer class="footer p-4 bg-neutral text-neutral-content mt-auto">
+<footer class="footer p-4 bg-neutral text-neutral-content mt-auto ">
   <div class="grid gap-3 grid-flow-col">
     <a href="https://www.facebook.com/himemiyaanthy">
       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
