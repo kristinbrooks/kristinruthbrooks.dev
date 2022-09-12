@@ -10,7 +10,7 @@
 </script>
 
 {#each activitiesArray as [key, entry]}
-  <div class="flex flex-col">
+  <div class="flex flex-col max-w-screen-laptop">
     <div class="px-8 items-center space-y-2 whitespace-normal">
       <div class="text-lg font-bold">{entry.title}</div>
       <div class="flex flex-col px-6 whitespace-normal">
