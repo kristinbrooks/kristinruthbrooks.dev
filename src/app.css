@@ -5,8 +5,8 @@
 /* styling for markdown pages */
 @layer base {
     code {
-        background-color: theme('colors.primary');
-        color: theme('colors.primary-content');
+        background-color: theme('colors.accent');
+        color: theme('colors.accent-content');
     }
 
     pre {
@@ -16,19 +16,19 @@
 
 @layer utilities {
     .prose :where(pre):not(:where([class~="not-prose"] *)) {
-        background-color: theme('colors.primary');
-        color: theme('colors.primary-content');
+        background-color: theme('colors.accent');
+        color: theme('colors.accent-content');
     }
 
     .prose :where(ul > li):not(:where([class~="not-prose"] *))::marker {
-        color: theme('colors.secondary-focus');
+        color: theme('colors.primary-focus');
     }
 
     .prose :where(a):not(:where([class~="not-prose"] *)) {
-        color: theme('colors.secondary-focus');
+        color: theme('colors.primary');
     }
 
     .prose :where(a):not(:where([class~="not-prose"] *)):hover {
-        color: theme('colors.secondary');
+        color: theme('colors.primary-focus');
     }
 }
