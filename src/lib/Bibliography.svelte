@@ -6,7 +6,6 @@
 
   const bibliography = yaml.load(bibliographyYaml)
   const bibliographyArray = _.toPairs(bibliography)
-  console.log(bibliographyArray)
 </script>
 
 {#each bibliographyArray as [key, entry]}

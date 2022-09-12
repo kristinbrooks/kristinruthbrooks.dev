@@ -7,6 +7,9 @@
   const activities = yaml.load(activitiesYaml)
   const activitiesArray = _.toPairs(activities)
   console.log(activitiesArray)
+  activitiesArray.forEach(element => {
+    console.log(element.links)
+  })
 </script>
 
 {#each activitiesArray as [key, entry]}
@@ -17,7 +20,13 @@
         <div><span class="font-bold">Description:</span> {entry.desc}</div>
         <div><span class="font-bold">Started:</span> {parseDate(entry.started_at)}</div>
         <div><span class="font-bold">Finished:</span> {parseDate(entry.finished_at)}</div>
-        <div><span class="font-bold">Links:</span> {entry.links}</div>
+        <div><span class="font-bold">Links:</span>
+          <div class="px-10">
+            {#each entry.links as {desc, url}}
+              <div>{entry.links.desc}</div>
+            {/each}
+          </div>
+        </div>
       </div>
       <div class="divider"></div>
     </div>

@@ -11,16 +11,17 @@
 #      url:
 anti_if_course:
   title: Anti IF Course
-  desc: # TODO
-  started_at: ''
-  finished_at: ''
+  desc: Become the IF/ELSE conqueror in your projects. Safely and confidently refactor ugly 
+    ifs to new objects, methods.
+  started_at: '2022-05-09'
+  finished_at: '2022-05-14'
   tags: [ ]
   links:
     - desc: Arkademy Course Page
-      url: https://courses.arkademy.dev/courses/713/curriculum
+      url: https://courses.arkademy.dev/courses/713
 joy_of_coding_academy:
   title: Joy of Coding Academy
-  desc: # TODO
+  desc: Currently an intern in this program working on the 'Off Road Fun Finder' project.
   started_at: '2021-11-30'
   finished_at: ''
   tags: [ ]
@@ -57,7 +58,7 @@ intro_to_rust:
   tags: [ rust, frontend_masters, live_workshop ]
   links:
     - desc:
-    - url:
+      url:
 flanderizer:
   title: Flanderizer
   desc: Made a simple Simpsons/Ned Flanders themed app that takes a word entered by the user and 
@@ -69,7 +70,7 @@ flanderizer:
   tags: [ chad_pairing, webapp, gitlab, vue, nuxt ]
   links:
     - desc: Flanderizer
-    - url: https://upbeat-beaver-f4f7ac.netlify.app/
+      url: https://upbeat-beaver-f4f7ac.netlify.app/
 intro-theoretical-computer-science:
   title: Intro to Theoretical Computer Science
   desc: >
@@ -81,7 +82,7 @@ intro-theoretical-computer-science:
   tags: [ computer_science, udacity, complexity_theory, computability ]
   links:
     - desc:
-    - url: # TODO
+      url: # TODO
 introduction_to_vue3:
   title: Introduction to Vue 3
   desc: >
@@ -95,7 +96,7 @@ introduction_to_vue3:
   tags: [ vue3, vue, frontend_masters, javascript ]
   links:
     - desc:
-    - url: # TODO
+      url: # TODO
 advanced_css_and_sass:
   title: Advanced CSS and Sass - Flexbox, Grid, Animations and More!
   desc: >
@@ -107,7 +108,7 @@ advanced_css_and_sass:
   tags: [ udemy, css, sass, flexbox, grid ]
   links:
     - desc: Udemy course page
-    - url: https://www.udemy.com/course/advanced-css-and-sass/
+      url: https://www.udemy.com/course/advanced-css-and-sass/
 build_responsive_real_world_websites:
   title: Build Responsive Real World Websites with HTML5 and CSS3
   desc: >
@@ -119,7 +120,7 @@ build_responsive_real_world_websites:
   tags: [ udemy, html, html5, css, css3, design ]
   links:
     - desc: Udemy course page
-    - url: https://www.udemy.com/course/design-and-develop-a-killer-website-with-html5-and-css3/
+      url: https://www.udemy.com/course/design-and-develop-a-killer-website-with-html5-and-css3/
 javascript30:
   title: Fill me in for each activity
   desc:
@@ -140,7 +141,7 @@ complete-javascript-course:
   tags: [ udemy, javascript ]
   links:
     - desc: Udemy course page
-    - url: https://www.udemy.com/course/the-complete-javascript-course/
+      url: https://www.udemy.com/course/the-complete-javascript-course/
 learning_functional_javascript_with_ramda:
   title: Learning Funtional Javascript with Ramda
   desc: >
@@ -152,7 +153,7 @@ learning_functional_javascript_with_ramda:
   tags: [ udemy, javascript, functional_programming, ramda ]
   links:
     - desc: Udemy course page
-    - url: https://www.udemy.com/course/learning-functional-javascript-with-ramda/
+      url: https://www.udemy.com/course/learning-functional-javascript-with-ramda/
 data_serialization_examples:
   title: Data Serialization Examples
   desc: Learned YAML and JSON structure
@@ -161,9 +162,9 @@ data_serialization_examples:
   tags: [ yaml, json, data_serialization, chad_pairing, ruby ]
   links:
     - desc: Yaml Wikipedia
-    - url: https://en.wikipedia.org/wiki/YAML
+      url: https://en.wikipedia.org/wiki/YAML
     - desc: JSON
-    - url: https://www.json.org/json-en.html
+      url: https://www.json.org/json-en.html
     - desc: ruby JSON Module
       url: https://ruby-doc.org/stdlib-2.7.1/libdoc/json/rdoc/JSON.html
     - desc: ruby Psych Module
@@ -181,7 +182,7 @@ code_in_place:
   tags: [ python, intro, karel, stanford, testing, doctest, SimpleImage, Pillow ]
   links:
     - desc: Code in Place
-    - url: https://codeinplace.stanford.edu/
+      url: https://codeinplace.stanford.edu/
     - desc: Stanford daily article
       url: https://www.stanforddaily.com/2020/03/31/stanford-to-offer-free-online-cs-class-during-pandemic/
     - desc: precedence and associativity of operators in Python
@@ -202,7 +203,7 @@ web_developer_bootcamp:
   tags: [ udemy, web_development, html, bootstrap, css ]
   links:
     - desc: Udemy course page
-    - url: https://www.udemy.com/course/the-web-developer-bootcamp/
+      url: https://www.udemy.com/course/the-web-developer-bootcamp/
 command_line_ninja:
   title: Learn to be a macOS Command Line Ninja
   desc: >
@@ -214,7 +215,7 @@ command_line_ninja:
   tags: [ udemy, intro, command_line, terminal ]
   links:
     - desc: Udemy course page
-    - url: https://www.udemy.com/course/learn-to-be-a-macos-command-line-ninja/
+      url: https://www.udemy.com/course/learn-to-be-a-macos-command-line-ninja/
 master_math_python:
   title: Master Math by Coding in Python
   desc: >
@@ -225,7 +226,7 @@ master_math_python:
   tags: [ udemy, python, math ]
   links:
     - desc: Udemy course page
-    - url: https://www.udemy.com/course/math-with-python/
+      url: https://www.udemy.com/course/math-with-python/
 git_help:
   title: Git Resources
   desc: Things I've looked up about git to help me do what I want/need to do.
@@ -270,11 +271,11 @@ gitlab_stale_cleanup:
   tags: [ gitlab, chad_pairing, ruby, api, stale, git ]
   links:
     - desc: Issue for the project
-    - url: https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/5525
+      url: https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/5525
     - desc: Gitlab Docs - Branches API
-    - url: https://docs.gitlab.com/ee/api/branches.html
+      url: https://docs.gitlab.com/ee/api/branches.html
     - desc: Gitlab Docs - Merge Requests API
-    - url: https://docs.gitlab.com/ee/api/merge_requests.html
+      url: https://docs.gitlab.com/ee/api/merge_requests.html
 open_source_contributions:
   title: Open-source Contributions
   desc: Projects worked to practice and contribute to the open-source community while I'm learning.
@@ -284,15 +285,15 @@ open_source_contributions:
   links:
     - desc: made first GitLab MR (done following 'Everyone Can Contribute' Virtual Meeting hosted by GitLab)
         ...unfortunately someone beat me to it so mine didn't get merged and was closed instead
-    - url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/30758
+      url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/30758
     - desc: second GitLab MR...but first actually merged!!!
-    - url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/30768
+      url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/30768
     - desc: first GitLab Q2 2020 hackathon merge request
-    - url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/31852
+      url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/31852
     - desc: second GitLab Q2 2020 hackathon merge request
-    - url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/32246
+      url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/32246
     - desc: helped to replace a bootstrap tooltip with a gitlab tooltip
-    - url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/45638
+      url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/45638
 command_line_help:
   title: Command Line Resources
   desc: Things I've looked up about commands to help me do what I want/need to do.
@@ -301,9 +302,9 @@ command_line_help:
   tags: [ command_line, terminal, help, resources ]
   links:
     - desc: Move and copy self-taught
-    - url: https://support.apple.com/guide/terminal/move-and-copy-files-apddfb31307-3e90-432f-8aa7-7cbc05db27f7/mac
+      url: https://support.apple.com/guide/terminal/move-and-copy-files-apddfb31307-3e90-432f-8aa7-7cbc05db27f7/mac
     - desc: using `less` command
-    - url: https://linuxize.com/post/less-command-in-linux/
+      url: https://linuxize.com/post/less-command-in-linux/
 testing:
   title: Testing
   desc: Testing Info/Resources
@@ -312,13 +313,13 @@ testing:
   tags: [ testing, resources, help ]
   links:
     - desc:
-    - url: https://thoughtbot.com/blog/four-phase-test
+      url: https://thoughtbot.com/blog/four-phase-test
     - desc:
-    - url: https://docs.gitlab.com/ee/development/testing_guide/best_practices.html#general-guidelines
+      url: https://docs.gitlab.com/ee/development/testing_guide/best_practices.html#general-guidelines
     - desc: Python doctest
-    - url: https://docs.python.org/3/library/doctest.html
+      url: https://docs.python.org/3/library/doctest.html
     - desc: Python doctest
-    - url: https://www.geeksforgeeks.org/testing-in-python-using-doctest-module/
+      url: https://www.geeksforgeeks.org/testing-in-python-using-doctest-module/
 python:
   title: Python Resources
   desc: Things I've looked up about Python to help me do what I want/need to do.
@@ -327,7 +328,7 @@ python:
   tags: [ python, resources, help ]
   links:
     - desc: Python Examples
-    - url: https://pythonexamples.org/
+      url: https://pythonexamples.org/
 self_taught_programmer:
   title: The Self-Taught Programmer
   desc: >
@@ -338,9 +339,9 @@ self_taught_programmer:
   tags: [ python, basics, jobs, udemy ]
   links:
     - desc:
-    - url: https://www.udemy.com/course/self-taught-programmer/
+      url: https://www.udemy.com/course/self-taught-programmer/
     - desc: Big-O Notation reference
-    - url: https://runestone.academy/runestone/books/published/pythonds/AlgorithmAnalysis/BigONotation.html
+      url: https://runestone.academy/runestone/books/published/pythonds/AlgorithmAnalysis/BigONotation.html
 conferences:
   title: Attended Events/Conferences
   desc: # TODO
@@ -360,7 +361,7 @@ learn-you-a-haskell-for-greater-good:
   tags: [ book, haskell ]
   links:
     - desc: # TODO
-    - url:
+      url:
 haskell-programming-from-first-principals:
   title: Fill me in for each activity
   desc:
@@ -369,7 +370,7 @@ haskell-programming-from-first-principals:
   tags: [ book, haskell ]
   links:
     - desc: # TODO
-    - url:
+      url:
 user-experience-design-essentials:
   title: User Experience Design Essentials - Adobe XD UI UX Design
   desc: >
@@ -379,8 +380,8 @@ user-experience-design-essentials:
   finished_at: ''
   tags: [ adobe_xd, ui, ux, udemy, design ]
   links:
-    - desc:
-    - url: https://www.udemy.com/course/ui-ux-web-design-using-adobe-xd/
+    - desc: Udemy course page
+      url: https://www.udemy.com/course/ui-ux-web-design-using-adobe-xd/
 learn_python_the_hard_way: # TODO
   title: Learn Python the Hard Way
   desc:
@@ -389,7 +390,7 @@ learn_python_the_hard_way: # TODO
   tags: [ python ]
   links:
     - desc:
-    - url:
+      url:
 cis129: # TODO
   title: CIS129
   desc:
@@ -398,7 +399,7 @@ cis129: # TODO
   tags: [ pima ]
   links:
     - desc:
-    - url:
+      url:
 cse110: # TODO
   title: CSE110
   desc:
@@ -407,7 +408,7 @@ cse110: # TODO
   tags: [ asu ]
   links:
     - desc:
-    - url:
+      url:
 cse205: # TODO
   title: CSE205
   desc:
@@ -416,4 +417,4 @@ cse205: # TODO
   tags: [ asu ]
   links:
     - desc:
-    - url:
+      url:
