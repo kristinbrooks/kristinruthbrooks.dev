@@ -1,9 +1,9 @@
 <div class="collapse collapse-arrow">
-  <input type="checkbox" />
+  <input type="checkbox" class="peer"/>
   <div class="collapse-title">
     Rails
   </div>
-  <div class="collapse-content">
+  <div class="collapse-content peer-checked:bg-primary peer-checked:text-primary-content">
     <ul>
       <li><a href="/notes/rust/basics.md">Basics</a></li>
     </ul>

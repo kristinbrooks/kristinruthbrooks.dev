@@ -1,15 +1,15 @@
 <div class="collapse collapse-arrow">
-  <input type="checkbox" />
+  <input type="checkbox" class="peer"/>
   <div class="collapse-title">
     Functional Programming
   </div>
-  <div class="collapse-content">
+  <div class="collapse-content peer-checked:bg-accent peer-checked:text-accent-content">
     <div class="collapse collapse-arrow">
-      <input type="checkbox" />
+      <input type="checkbox" class="peer"/>
       <div class="collapse-title">
         F#
       </div>
-      <div class="collapse-content">
+      <div class="collapse-content peer-checked:bg-accent-focus peer-checked:text-accent-content">
         <ul>
           <li><a href="/notes/functional_programming/F-sharp/basics.md">Basics</a></li>
           <li><a href="/notes/functional_programming/F-sharp/core_concepts.md">Core Concepts</a>
@@ -19,11 +19,11 @@
       </div>
     </div>
     <div class="collapse collapse-arrow">
-      <input type="checkbox" />
+      <input type="checkbox" class="peer"/>
       <div class="collapse-title">
         Haskell
       </div>
-      <div class="collapse-content">
+      <div class="collapse-content peer-checked:bg-accent-focus peer-checked:text-accent-content">
         <ul>
           <li>
             <a href="/notes/functional_programming/haskell/basic_expressions_and_functions.md">

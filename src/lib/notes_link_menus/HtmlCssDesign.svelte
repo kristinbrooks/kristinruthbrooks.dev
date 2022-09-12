@@ -1,9 +1,9 @@
 <div class="collapse collapse-arrow">
-  <input type="checkbox" />
+  <input type="checkbox" class="peer"/>
   <div class="collapse-title">
     Html/Css/Design
   </div>
-  <div class="collapse-content">
+  <div class="collapse-content peer-checked:bg-accent peer-checked:text-accent-content">
     <ul>
       <li><a href="/notes/HTML-CSS-Design/behind_the_scene.md">Behind the Scenes</a></li>
       <li><a href="/notes/HTML-CSS-Design/css.md">CSS</a></li>

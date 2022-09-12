@@ -1,10 +1,10 @@
 <div class="collapse collapse-arrow">
-  <input type="checkbox" />
+  <input type="checkbox" class="peer"/>
   <div class="collapse-title">
     Adobe XD
   </div>
-  <div class="collapse-content">
-    <ul>
+  <div class="collapse-content peer-checked:bg-accent peer-checked:text-accent-content">
+    <ul class="menu">
       <li>
         <a href="/notes/adobeXD/adobe_keyboard_shortcuts.md">
           Keyboard Shortcuts

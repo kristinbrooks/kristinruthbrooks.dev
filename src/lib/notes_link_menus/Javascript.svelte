@@ -1,15 +1,15 @@
 <div class="collapse collapse-arrow">
-  <input type="checkbox" />
+  <input type="checkbox" class="peer"/>
   <div class="collapse-title">
     Javascript
   </div>
-  <div class="collapse-content">
+  <div class="collapse-content peer-checked:bg-accent peer-checked:text-accent-content">
     <div class="collapse collapse-arrow">
-      <input type="checkbox" />
+      <input type="checkbox" class="peer"/>
       <div class="collapse-title">
         Behind the Scenes
       </div>
-      <div class="collapse-content">
+      <div class="collapse-content peer-checked:bg-accent-focus peer-checked:text-primary-content">
         <ul>
           <li>
             <a href="/notes/javascript/behind_the_scenes/arguments_keyword.md">

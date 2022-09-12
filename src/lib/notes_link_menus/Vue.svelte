@@ -1,15 +1,15 @@
 <div class="collapse collapse-arrow">
-  <input type="checkbox" />
+  <input type="checkbox" class="peer"/>
   <div class="collapse-title">
     Vue
   </div>
-  <div class="collapse-content">
+  <div class="collapse-content peer-checked:bg-accent peer-checked:text-accent-content">
     <div class="collapse collapse-arrow">
-      <input type="checkbox" />
+      <input type="checkbox" class="peer"/>
       <div class="collapse-title">
         Frontend Masters Into Class
       </div>
-      <div class="collapse-content">
+      <div class="collapse-content peer-checked:bg-accent-focus peer-checked:text-accent-content">
         <ul>
           <li><a href="/notes/vue/frontend_masters_intro_class/1-intro.md">1: Intro</a></li>
           <li>
