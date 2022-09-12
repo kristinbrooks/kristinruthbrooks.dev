@@ -10,7 +10,7 @@
 </script>
 
 {#each bibliographyArray as [key, entry]}
-  <div class="flex flex-col max-w-screen-laptop">
+  <div class="flex flex-col max-w-screen-laptop pt-4">
     <div class="px-8 items-center space-y-2 whitespace-normal">
       <div class="text-lg font-bold">{entry.title}</div>
       <div class="flex flex-col px-6 whitespace-normal">
