@@ -7,52 +7,6 @@
 
 <div class="drawer">
   <input id="my-drawer" type="checkbox" class="drawer-toggle" />
-  <div class="drawer-content flex flex-col">
-    <!-- Navbar -->
-    <div class="w-full navbar bg-secondary fixed t-0 drop-shadow-md">
-      <div class="flex-none">
-        <label for="my-drawer" class="btn btn-square btn-ghost">
-          <svg xmlns="http://www.w3.org/2000/svg"
-               class="h-8 w-8"
-               fill="none"
-               viewBox="0 0 24 24"
-               stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                  d="M4 6h16M4 12h16M4 18h16" />
-          </svg>
-        </label>
-      </div>
-
-      <div class="flex-none pl-4">
-        <a href="/" class="btn btn-square btn-ghost">
-            <svg xmlns="http://www.w3.org/2000/svg"
-                 class="h-8 w-8"
-                 viewBox="0 0 600 600">
-              <path
-                d="M299.8 577.9h-126c-13 0-25.5-2.6-37-9-24.2-13.4-37.9-33.8-40.8-61.4-.3-3.3-.4-6.7-.4-10V392.3c0-3.7 0-3.7-3.7-3.7-37.6-.4-71.7-29.7-77.4-66.8-4.3-27.8 3.2-51.9 23.2-72C105.4 182 173.2 114.3 240.9 46.5c13.9-13.9 30.3-22.2 49.8-24 26.3-2.4 49.1 5.1 68 24.1 46.6 46.8 93.4 93.5 140.2 140.2 20.5 20.4 41 40.8 61.4 61.2 6.9 6.9 12.9 14.4 17.3 23.1 14.9 29.5 10.6 64.8-11.2 89.7-15.6 17.9-35.5 27.2-59.3 27.7-2.7.1-3.1 1-3.1 3.4.1 37 .2 74 0 111-.2 35.6-27.9 67.8-63 73.7-5.4.9-10.9 1.3-16.4 1.3H299.8zm47.4-119.6c0-8.6-.1-17.2 0-25.7.1-10.9-3.9-20.2-11.5-27.6-14.9-14.5-32.8-17.9-52.2-11.9-19.1 5.9-30.9 21.7-31.1 40.5-.1 16.4-.1 32.8 0 49.2.1 11 3.8 20.6 11.5 28.5 16 16.5 42.8 19.8 62.6 7.6 13.6-8.4 21.1-20.4 20.8-36.8-.2-8-.1-15.9-.1-23.8z" />
-            </svg>
-        </a>
-      </div>
-<!--      <div class="text-xl btn btn-ghost">-->
-
-<!--        <a href="/"></a>-->
-<!--      </div>-->
-      <div class="flex-none hidden laptop:visible">
-        <ul class="menu menu-horizontal">
-          <!-- Navbar menu content here -->
-          <li><a>Navbar Item 1</a></li>
-          <li><a>Navbar Item 2</a></li>
-        </ul>
-      </div>
-    </div>
-    <!-- Page content here -->
-    <div class="flex flex-col items-center justify-center w-full">
-      <main class="w-9/10 pt-20 min-h-screen">
-        <slot />
-      </main>
-      <Footer />
-    </div>
-  </div>
   <div class="drawer-side">
     <label for="my-drawer" class="drawer-overlay"></label>
     <div class="menu p-4 overflow-y-auto w-80 bg-base-100 text-xl">
@@ -72,6 +26,46 @@
       <div class="text-md">
         <Sidebar />
       </div>
+    </div>
+  </div>
+  <div class="drawer-content flex flex-col">
+    <!-- Navbar -->
+    <div class="w-full navbar bg-secondary fixed t-0 drop-shadow-md">
+      <div class="flex-none">
+        <label for="my-drawer" class="btn btn-square btn-ghost">
+          <svg xmlns="http://www.w3.org/2000/svg"
+               class="h-8 w-8"
+               fill="none"
+               viewBox="0 0 24 24"
+               stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </label>
+      </div>
+      <div class="flex-none pl-4">
+        <a href="/" class="btn btn-square btn-ghost">
+          <svg xmlns="http://www.w3.org/2000/svg"
+               class="h-8 w-8"
+               viewBox="0 0 600 600">
+            <path
+              d="M299.8 577.9h-126c-13 0-25.5-2.6-37-9-24.2-13.4-37.9-33.8-40.8-61.4-.3-3.3-.4-6.7-.4-10V392.3c0-3.7 0-3.7-3.7-3.7-37.6-.4-71.7-29.7-77.4-66.8-4.3-27.8 3.2-51.9 23.2-72C105.4 182 173.2 114.3 240.9 46.5c13.9-13.9 30.3-22.2 49.8-24 26.3-2.4 49.1 5.1 68 24.1 46.6 46.8 93.4 93.5 140.2 140.2 20.5 20.4 41 40.8 61.4 61.2 6.9 6.9 12.9 14.4 17.3 23.1 14.9 29.5 10.6 64.8-11.2 89.7-15.6 17.9-35.5 27.2-59.3 27.7-2.7.1-3.1 1-3.1 3.4.1 37 .2 74 0 111-.2 35.6-27.9 67.8-63 73.7-5.4.9-10.9 1.3-16.4 1.3H299.8zm47.4-119.6c0-8.6-.1-17.2 0-25.7.1-10.9-3.9-20.2-11.5-27.6-14.9-14.5-32.8-17.9-52.2-11.9-19.1 5.9-30.9 21.7-31.1 40.5-.1 16.4-.1 32.8 0 49.2.1 11 3.8 20.6 11.5 28.5 16 16.5 42.8 19.8 62.6 7.6 13.6-8.4 21.1-20.4 20.8-36.8-.2-8-.1-15.9-.1-23.8z" />
+          </svg>
+        </a>
+      </div>
+      <div class="flex-none hidden">
+        <ul class="menu menu-horizontal">
+          <!-- Navbar menu content here -->
+          <li><a>Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="flex flex-col items-center justify-center w-full">
+      <!-- Page content here -->
+      <main class="w-9/10 pt-20 min-h-screen">
+        <slot />
+      </main>
+      <Footer />
     </div>
   </div>
 </div>
