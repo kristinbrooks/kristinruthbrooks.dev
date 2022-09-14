@@ -37,4 +37,12 @@
     .prose :where(a):not(:where([class~="not-prose"] *)):hover {
         color: theme('colors.primary-focus');
     }
+
+    @media print {
+        body {
+            width: 8.5in;
+            height: 11in;
+            margin: 0 0 0 0;
+        }
+    }
 }
