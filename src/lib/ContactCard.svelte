@@ -1,4 +1,4 @@
-<div class="card laptop:card-side bg-accent shadow-xl m-5 max-w-screen-tablet laptop:max-w-screen-laptop">
+<div class="card laptop:card-side bg-accent shadow-xl m-5 max-w-[475px] laptop:max-w-screen-laptop">
   <section class="p-10 divide-x laptop:w-1/2">
     <div class="grid grid-cols-3">
       <div class="font-bold">Name:</div>
