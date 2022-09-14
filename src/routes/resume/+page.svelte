@@ -1,175 +1,183 @@
 <script>
-  import Resume from '$lib/Resume.svelte'
-//  import html2pdf from 'html2pdf.js'
+  // import Resume from '$lib/Resume.svelte'
+  // import html2pdf from 'html2pdf.js'
 
-//  function generatePDF() {
-//    const doc = document.getElementById('resume')
-//    html2pdf(doc)
-//  }
+  // function generatePDF() {
+  //   const doc = document.getElementById('resume')
+  //   const opt = {
+  //     margin: 0,
+  //     filename: 'kristinBrooksResume.pdf',
+  //     image: {type: 'jpeg', quality: 0.98},
+  //     html2canvas: {width: 850, height: 2200},
+  //     jsPDF: {unit: 'in', format: 'letter', orientation: 'portrait'},
+  //     pagebreak: {mode: 'avoid-all', before: '#resume-page-2'},
+  //   }
+  //   html2pdf().set(opt).from(doc).save()
+  // }
 </script>
 
 
 <!--<button class="btn btn-primary btn-lg mt-10 ml-10 hover:text-primary-focus"-->
-<!--        on:click={generatePDF()}-->
+<!--        on:click={generatePDF}-->
 <!--&gt;-->
-<!--  Print Resume-->
+<!--  Save Resume-->
 <!--</button>-->
 
-<Resume />
+<!--<Resume />-->
 
 <div id="resume" class="mt-5 mb-10 ml-5 mr-5">
-  <header class="text-8xl h-[125px] grid">
+  <div id="resume-page-1">
+    <header class="text-8xl h-[125px] grid">
     <span class="font-light place-self-center tracking-widest pt-10 text-white">
       Kristin Brooks
     </span>
-  </header>
-  <div id="resume-page-1" class="grid grid-cols-7 bg-white w-[850px] h-[1100px] pl-12 pr-12">
-    <!-- left column -->
-    <section class="col-start-1 col-end-4 pt-5">
-      <!-- profile/contact -->
-      <section class="pb-4">
-        <div class="text-2xl text-right font-bold">Contact Info</div>
-        <div class="divider -mt-2 -mb-0"></div>
-        <div class="text-center pr-3">
-          <div>503.961.4774</div>
-          <div>kristin.ruth.brooks@gmail.com</div>
-          <div>1931 N Tucker Drive, Tucson, AZ 85716</div>
-          <div>kristinruthbrooks.dev</div>
-        </div>
-      </section>
-      <!-- objective -->
-      <section class="pb-4">
-        <div class="text-2xl text-right font-bold">Objective</div>
-        <div class="divider -mt-2 -mb-0"></div>
-        <p class="pr-3 text-justify">
-          Hello! I know I'm still early in my journey, but here is some of the stuff I've learned so
-          far. This shows I have the capacity and aptitude to be a great programmer, and would I
-          would like the opportunity to grow into an entry level position with the proper support.
-        </p>
-      </section>
-      <!-- skills -->
-      <section class="pb-4">
-        <div class="text-2xl text-right font-bold">Skills</div>
-        <div class="divider -mt-2 -mb-0"></div>
-        <div class="grid grid-cols-2">
-          <div class="text-center">
-            <div class="text-xl font-bold">Experience with:</div>
-            <ul>
-              <li>JavaScript</li>
-              <li>Python</li>
-              <li>React</li>
-              <li>Django</li>
-              <li>Svelte</li>
-              <li>HTML</li>
-              <li>CSS</li>
-              <li>Tailwind</li>
-              <li>Git</li>
-            </ul>
-          </div>
-          <div class="text-center">
-            <div class="text-xl font-bold">Exposure to:</div>
-            <ul>
-              <li>Ruby</li>
-              <li>Rails</li>
-              <li>Rust</li>
-              <li>Functional Programming</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-      <!-- memberships/awards -->
-      <section class="pb-4">
-        <div class="text-2xl text-right font-bold">Memberships & Awards</div>
-        <div class="divider -mt-2 -mb-0"></div>
-        <ul>
-          <li class="pb-1">Phi Theta Kappa Honor Society</li>
-          <li class="pb-1">Society of Women Engineers</li>
-          <li class="pb-1">
-            <div>Historical Society Internship:</div>
-            <ul class="list-disc pl-6">
-              <li class="pb-2">
-                Interview and Profile of Dress Restoration on PBS show, Arizona Illustrated,
-                November 2009;
-              </li>
-              <li>
-                Article about Project in MAA (Museum Association of Arizona) Gallery, Spring 2010
-                Issue
-              </li>
-            </ul>
-          </li>
-          <li>
-            <div class="grid grid-flow-col">
-              <span>Best in Show</span>
-              <span class="place-self-end">May 2009</span>
-            </div>
-            <div class="pl-6">Pima Community College Spring Fashion Show</div>
-          </li>
-        </ul>
-      </section>
-    </section>
-    <!--  middle section-->
-    <section class="col-start-4 col-end-5 col"></section>
-    <!-- right column -->
-    <section class="col-start-5 col-end-8 pt-5">
-      <!-- coding -->
-      <section>
-        <!-- joy of coding -->
+    </header>
+    <div class="grid grid-cols-7 bg-white w-[850px] h-[1100px] pl-12 pr-12">
+      <!-- left column -->
+      <section class="col-start-1 col-end-4 pt-5">
+        <!-- profile/contact -->
         <section class="pb-4">
-          <div class="text-2xl font-bold">Joy of Coding Academy</div>
+          <div class="text-2xl text-right font-bold">Contact Info</div>
           <div class="divider -mt-2 -mb-0"></div>
-          <div class="pl-3 pb-2 text-justify">
-            An online bootcamp style program headed by Dr. Emily Hill. It begins with classwork
-            covering the programming fundamentals, followed by a team internship project.
+          <div class="text-center pr-3">
+            <div>503.961.4774</div>
+            <div>kristin.ruth.brooks@gmail.com</div>
+            <div>1931 N Tucker Drive, Tucson, AZ 85716</div>
+            <div>kristinruthbrooks.dev</div>
           </div>
-          <div class="pl-3 pb-2">
-            <div class="text-xl font-bold">'Off Road Fun Finder' Internship</div>
-            <div class="text-lg">Joined team in June 2022</div>
-            <div class="text-lg">Backend Lead since August 2022</div>
+        </section>
+        <!-- objective -->
+        <section class="pb-4">
+          <div class="text-2xl text-right font-bold">Objective</div>
+          <div class="divider -mt-2 -mb-0"></div>
+          <p class="pr-3 text-justify">
+            Hello! I know I'm still early in my journey, but here is some of the stuff I've learned
+            so
+            far. This shows I have the capacity and aptitude to be a great programmer, and would I
+            would like the opportunity to grow into an entry level position with the proper support.
+          </p>
+        </section>
+        <!-- skills -->
+        <section class="pb-4">
+          <div class="text-2xl text-right font-bold">Skills</div>
+          <div class="divider -mt-2 -mb-0"></div>
+          <div class="grid grid-cols-2">
+            <div class="text-center">
+              <div class="text-xl font-bold">Experience with:</div>
+              <ul>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>React</li>
+                <li>Django</li>
+                <li>Svelte</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Tailwind</li>
+                <li>Git</li>
+              </ul>
+            </div>
+            <div class="text-center">
+              <div class="text-xl font-bold">Exposure to:</div>
+              <ul>
+                <li>Ruby</li>
+                <li>Rails</li>
+                <li>Rust</li>
+                <li>Functional Programming</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+        <!-- memberships/awards -->
+        <section class="pb-4">
+          <div class="text-2xl text-right font-bold">Memberships & Awards</div>
+          <div class="divider -mt-2 -mb-0"></div>
+          <ul>
+            <li class="pb-1">Phi Theta Kappa Honor Society</li>
+            <li class="pb-1">Society of Women Engineers</li>
+            <li class="pb-1">
+              <div>Historical Society Internship:</div>
+              <ul class="list-disc pl-6">
+                <li class="pb-2">
+                  Interview and Profile of Dress Restoration on PBS show, Arizona Illustrated,
+                  November 2009;
+                </li>
+                <li>
+                  Article about Project in MAA (Museum Association of Arizona) Gallery, Spring 2010
+                  Issue
+                </li>
+              </ul>
+            </li>
+            <li>
+              <div class="grid grid-flow-col">
+                <span>Best in Show</span>
+                <span class="place-self-end">May 2009</span>
+              </div>
+              <div class="pl-6">Pima Community College Spring Fashion Show</div>
+            </li>
+          </ul>
+        </section>
+      </section>
+      <!--  middle section-->
+      <section class="col-start-4 col-end-5 col"></section>
+      <!-- right column -->
+      <section class="col-start-5 col-end-8 pt-5">
+        <!-- coding -->
+        <section>
+          <!-- joy of coding -->
+          <section class="pb-4">
+            <div class="text-2xl font-bold">Joy of Coding Academy</div>
+            <div class="divider -mt-2 -mb-0"></div>
+            <div class="pl-3 pb-2 text-justify">
+              An online bootcamp style program headed by Dr. Emily Hill. It begins with classwork
+              covering the programming fundamentals, followed by a team internship project.
+            </div>
+            <div class="pl-3 pb-2">
+              <div class="text-xl font-bold">'Off Road Fun Finder' Internship</div>
+              <div class="text-lg">Joined team in June 2022</div>
+              <div class="text-lg">Backend Lead since August 2022</div>
+              <div class="pl-3 text-justify">
+                The team is building an app for a client that is designed to find
+                motocross tracks in the user's area and allow them to participate in challenges. I
+                built the majority of the base functionality (Django and React) for the admin
+                interface to be used by the client. Now, as the backend lead, in addition to my own
+                tickets, I help other team members learn how to add their features' functionality to
+                the backend so that the endpoints are ready for the frontend to connect to.
+              </div>
+            </div>
+            <div class="pl-3">
+              <div class="text-xl font-bold">Employee, June 2022</div>
+              <div class="pl-3 text-justify">
+                Host two Q&A sessions a week and give feedback on the students' Python
+                assignments.
+              </div>
+            </div>
+          </section>
+          <!-- code in place -->
+          <section class="pb-4">
+            <div class="text-2xl font-bold">Code in Place</div>
+            <div class="divider -mt-2 -mb-0"></div>
             <div class="pl-3 text-justify">
-              The team is building an app for a client that is designed to find
-              motocross tracks in the user's area and allow them to participate in challenges. I
-              built the majority of the base functionality (Django and React) for the admin
-              interface to be used by the client. Now, as the backend lead, in addition to my own
-              tickets, I help other team members learn how to add their features' functionality to
-              the backend so that the endpoints are ready for the frontend to connect to.
+              Stanford hosted a worldwide version of their introductory Python class online for
+              people to learn new skills at the start of the pandemic. It was a six week class with
+              10,000 students and 800 volunteers to lead weekly discussion sessions. I made an 8-bit
+              Avatar maker as my final project.
             </div>
-          </div>
-          <div class="pl-3">
-            <div class="text-xl font-bold">Employee, June 2022</div>
+          </section>
+          <section class="pb-4">
+            <div class="text-2xl font-bold">Arizona State University</div>
+            <div class="divider -mt-2 -mb-0"></div>
             <div class="pl-3 text-justify">
-              Host two Q&A sessions a week and give feedback on the students' Python
-              assignments.
+              Took two introductory java programming classes online.
             </div>
-          </div>
-        </section>
-        <!-- code in place -->
-        <section class="pb-4">
-          <div class="text-2xl font-bold">Code in Place</div>
-          <div class="divider -mt-2 -mb-0"></div>
-          <div class="pl-3 text-justify">
-            Stanford hosted a worldwide version of their introductory Python class online for
-            people to learn new skills at the start of the pandemic. It was a six week class with
-            10,000 students and 800 volunteers to lead weekly discussion sessions. I made an 8-bit
-            Avatar maker as my final project.
-          </div>
-        </section>
-        <section class="pb-4">
-          <div class="text-2xl font-bold">Arizona State University</div>
-          <div class="divider -mt-2 -mb-0"></div>
-          <div class="pl-3 text-justify">
-            Took two introductory java programming classes online.
-          </div>
+          </section>
         </section>
       </section>
-    </section>
+    </div>
   </div>
-
-  <br />
-
-  <div>
+  <div id="resume-page-2">
     <header class="h-[20px]">
     </header>
-    <div id="resume-page-2" class="grid grid-cols-7 bg-white w-[850px] h-[1100px] p-12">
+    <div class="grid grid-cols-7 bg-white w-[850px] h-[1100px] p-12">
       <!-- left column -->
       <section class="col-start-1 col-end-4 pt-10">
         <!-- prior experience: education -->
