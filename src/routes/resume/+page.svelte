@@ -2,8 +2,9 @@
   import Resume from '$lib/Resume.svelte'
 </script>
 
+
 <Resume />
-<div id="resume" class="">
+<div id="resume" class="mt-10 mb-10 ml-5 mr-5">
   <div id="resume-page-1" class="grid grid-cols-7 bg-white w-[875px] h-[1175px] p-10">
     <header class="text-3xl col-start-1 col-end-8 text-center">Kristin Brooks</header>
     <!-- left column -->
@@ -30,7 +31,7 @@
         </p>
       </section>
       <!-- skills -->
-      <section>
+      <section class="pt-4 pb-4">
         <div class="text-2xl text-right">Skills</div>
         <div class="grid grid-cols-2">
           <div>
