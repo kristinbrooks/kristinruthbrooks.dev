@@ -56,7 +56,7 @@
       <div class="flex-none hidden">
         <ul class="menu menu-horizontal">
           <!-- Navbar menu content here -->
-          <li><a>Contact</a></li>
+          <li><a href="/contact">Contact</a></li>
         </ul>
       </div>
     </div>

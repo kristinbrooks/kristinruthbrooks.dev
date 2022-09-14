@@ -1,38 +1,38 @@
 <script>
   // import Resume from '$lib/Resume.svelte'
-  // import html2pdf from 'html2pdf.js'
+  import html2pdf from 'html2pdf.js'
 
-  // function generatePDF() {
-  //   const doc = document.getElementById('resume')
-  //   const opt = {
-  //     margin: 0,
-  //     filename: 'kristinBrooksResume.pdf',
-  //     image: {type: 'jpeg', quality: 0.98},
-  //     html2canvas: {width: 850, height: 2200},
-  //     jsPDF: {unit: 'in', format: 'letter', orientation: 'portrait'},
-  //     pagebreak: {mode: 'avoid-all', before: '#resume-page-2'},
-  //   }
-  //   html2pdf().set(opt).from(doc).save()
-  // }
+  function generatePDF() {
+    const doc = document.getElementById('resume')
+    const opt = {
+      margin: 0,
+      filename: 'kristinBrooksResume.pdf',
+      image: {type: 'jpeg', quality: 0.98},
+      html2canvas: {scale: 2, x: .25, y: .25},
+      jsPDF: {unit: 'in', format: 'letter', orientation: 'portrait'},
+      pagebreak: {mode: 'avoid-all', before: '#resume-page-2'},
+    }
+    html2pdf().set(opt).from(doc).save()
+  }
 </script>
 
 
-<!--<button class="btn btn-primary btn-lg mt-10 ml-10 hover:text-primary-focus"-->
-<!--        on:click={generatePDF}-->
-<!--&gt;-->
-<!--  Save Resume-->
-<!--</button>-->
+<button class="btn btn-primary mt-10 ml-10 hover:text-primary-focus"
+        on:click={generatePDF}
+>
+  Save Resume
+</button>
 
 <!--<Resume />-->
 
-<div id="resume" class="mt-5 mb-10 ml-5 mr-5">
+<div id="resume" class="mt-5 mb-10 ml-5 mr-5 leading-tight">
   <div id="resume-page-1">
     <header class="text-8xl h-[125px] grid">
     <span class="font-light place-self-center tracking-widest pt-10 text-white">
       Kristin Brooks
     </span>
     </header>
-    <div class="grid grid-cols-7 bg-white w-[850px] h-[1100px] pl-12 pr-12">
+    <div class="grid grid-cols-7 bg-white w-[816px] h-[1054px] pl-12 pr-12">
       <!-- left column -->
       <section class="col-start-1 col-end-4 pt-5">
         <!-- profile/contact -->
@@ -67,6 +67,7 @@
               <ul>
                 <li>JavaScript</li>
                 <li>Python</li>
+                <li>Java</li>
                 <li>React</li>
                 <li>Django</li>
                 <li>Svelte</li>
@@ -83,6 +84,9 @@
                 <li>Rails</li>
                 <li>Rust</li>
                 <li>Functional Programming</li>
+                <li>SQL</li>
+                <li>MongoDB</li>
+                <li>jQuery</li>
               </ul>
             </div>
           </div>
@@ -127,7 +131,7 @@
           <section class="pb-4">
             <div class="text-2xl font-bold">Joy of Coding Academy</div>
             <div class="divider -mt-2 -mb-0"></div>
-            <div class="pl-3 pb-2 text-justify">
+            <div class="pl-6 pb-2 text-justify">
               An online bootcamp style program headed by Dr. Emily Hill. It begins with classwork
               covering the programming fundamentals, followed by a team internship project.
             </div>
@@ -163,11 +167,11 @@
               Avatar maker as my final project.
             </div>
           </section>
-          <section class="pb-4">
+          <section>
             <div class="text-2xl font-bold">Arizona State University</div>
             <div class="divider -mt-2 -mb-0"></div>
             <div class="pl-3 text-justify">
-              Took two introductory java programming classes online.
+              Took two online introductory java programming classes.
             </div>
           </section>
         </section>
@@ -177,7 +181,7 @@
   <div id="resume-page-2">
     <header class="h-[20px]">
     </header>
-    <div class="grid grid-cols-7 bg-white w-[850px] h-[1100px] p-12">
+    <div class="grid grid-cols-7 bg-white w-[816px] h-[1054px] p-12">
       <!-- left column -->
       <section class="col-start-1 col-end-4 pt-10">
         <!-- prior experience: education -->
