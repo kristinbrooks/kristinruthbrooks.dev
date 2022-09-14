@@ -4,38 +4,39 @@
 
 <Resume />
 
-<div id="resume" class="grid grid-cols-2 bg-white w-[875px] h-[1175px]">
+<div id="resume" class="grid grid-cols-7 bg-white w-[875px] h-[1175px]">
+  <div class="text-lg col-span-7 text-center">Kristin Brooks</div>
   <!-- left column -->
-  <section>
+  <section class="col-start-1 col-end-4 p-4">
     <!-- profile/contact -->
-    <div>
-      <div class="text-lg text-right">Kristin Brooks</div>
-      <br />
-      <div>Contact Info</div>
-      <div>+1.503.961.4774</div>
-      <div>kristin.ruth.brooks@gmail.com</div>
-      <div>1931 N Tucker Drive</div>
-      <div>Tucson, AZ 85716</div>
-    </div>
+    <section class="text-right">
+      <div class="text-lg">Contact Info</div>
+      <div class="text-center">
+        <div>+1.503.961.4774</div>
+        <div>kristin.ruth.brooks@gmail.com</div>
+        <div>1931 N Tucker Drive, Tucson, AZ 85716</div>
+        <div>kristinruthbrooks.dev</div>
+      </div>
+    </section>
     <br />
     <!-- coding -->
-    <div>
+    <section>
       <div>
-        <div>Joy of Coding Academy</div>
+        <div class="text-lg text-right">Joy of Coding Academy</div>
         <div>
-          A new online bootcamp style program headed by Dr. Emily Hill. It begins with classwork
-          covering the programming fundamentals followed by a team internship project.
+          An online bootcamp style program headed by Dr. Emily Hill. It begins with classwork
+          covering the programming fundamentals, followed by a team internship project.
         </div>
         <div>
           <div>
             <div>'Off Road Fun Finder' Internship</div>
             <div>Joined team in June 2022, Backend Lead since August 2022</div>
             <div>
-              This is a team project for a client to build an app to find motocross tracks in your
+              This is a team project designed for a client that is building an app to find motocross tracks in your
               area and compete on challenges with other users. I built the majority of the base
-              functionality (Django and React) for the admin interface to be used by the client. Now
+              functionality (Django and React) for the admin interface to be used by the client. Now,
               as the backend lead, in addition to my own tickets, I help other team members learn to
-              add their features functionality to the backend so the endpoints are ready for the
+              add their features' functionality to the backend so that the endpoints are ready for the
               frontend to connect to.
             </div>
           </div>
@@ -61,11 +62,11 @@
           <div>Computer Engineering</div>
         </div>
       </div>
-    </div>
+    </section>
     <br />
     <!-- prior experience: education -->
-    <div>
-      <div class="text-lg">Prior Education Experience</div>
+    <section>
+      <div class="text-lg text-right">Prior Education Experience</div>
       <ul>
         <li>
           <div>Associate of Applied Arts,Pima Community College</div>
@@ -88,11 +89,11 @@
           <div>Fine Arts, Apparel Design, and Japanese</div>
         </li>
       </ul>
-    </div>
+    </section>
     <br />
     <!-- references -->
-    <div>
-      <div class="text-lg">References</div>
+    <section>
+      <div class="text-lg text-right">References</div>
       <div>
         <div>Emily Hill</div>
         <div>201-317-3554</div>
@@ -111,21 +112,23 @@
         <div>starkey.sherri@gmail.com</div>
         <div>Internship partner at the Arizona Historical Society</div>
       </div>
-    </div>
+    </section>
   </section>
+  <!--  middle section-->
+  <section class="col-start-4 col-end-5 col"></section>
   <!-- right column -->
-  <section>
+  <section class="col-start-5 col-end-8 p-4">
     <!-- objective -->
-    <div>
+    <section>
       <div class="text-lg">Objective</div>
-      <p>Hi! I know I just started this journey, but see the stuff I've learned so far. This shows
-        I have the capacity and aptitude to be a programmer, and would like the opportunity to grow
+      <p>Hi! I know I just started this journey, but here is some of the stuff I've learned so far. This shows
+        I have the capacity and aptitude to be a great programmer, and would I would like the opportunity to grow
         into an entry level position with the proper support.
       </p>
-    </div>
+    </section>
     <br />
     <!-- skills -->
-    <div>
+    <section>
       <div class="text-lg">Skills</div>
       <div class="grid grid-cols-2">
         <div>
@@ -139,6 +142,7 @@
             <li>HTML</li>
             <li>CSS</li>
             <li>Tailwind</li>
+            <li>Git</li>
           </ul>
         </div>
         <div class="">
@@ -151,10 +155,10 @@
           </ul>
         </div>
       </div>
-    </div>
+    </section>
     <br />
     <!-- memberships/awards -->
-    <div>
+    <section>
       <div class="text-lg">Memberships & Awards</div>
       <ul>
         <li>Phi Theta Kappa Honor Society</li>
@@ -166,19 +170,19 @@
         </li>
         <li>Best in Show, Pima Community College Spring Fashion Show, May 2009</li>
       </ul>
-    </div>
+    </section>
     <br />
     <!-- prior experience: work -->
-    <div>
+    <section>
       <div class="text-lg">Prior Work Experience</div>
       <div>
-        <div>Embroiderer,Mr.Tee's</div>
-        <div>Ran one head and six head embroidery machines for shirts, hats, and custom items</div>
+        <div>Embroiderer, Mr.Tee's</div>
+        <div>Ran one and six head embroidery machines for shirts, hats, and custom items</div>
       </div>
       <div>
         <div>Library Assistant, Secrist Middle School</div>
-        <div>Ran the library, including: managing book class sets for the staff, creating displays
-          for events and holidays, planning and running student focused activities, and recoded the
+        <div>Ran the library, including: managing book class sets for staff, creating displays
+          for events and holidays, planning and running student focused activities; re-coded the
           Scholastic Guided Reading Library in the library computer system to ease use for teachers
         </div>
       </div>
@@ -198,7 +202,7 @@
           founding Tucson family for a museum exhibit
         </div>
       </div>
-    </div>
+    </section>
   </section>
 </div>
 
