@@ -32,3 +32,12 @@
         color: theme('colors.primary-focus');
     }
 }
+
+@media print {
+    #resume {
+        width: 8.5in;
+        height: 11in;
+        margin: 0;
+    }
+}
+

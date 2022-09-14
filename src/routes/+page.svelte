@@ -1,3 +1,7 @@
+<script>
+  import Resume from '$lib/Resume.svelte'
+</script>
+
 <div class="flex flex-col items-center justify-items-center">
 <!--  <div class="text-2xl">Help me hit the last step on this journey!</div>-->
 <!--  <ul class="steps steps-vertical tablet:steps-horizontal p-4">-->
@@ -16,8 +20,5 @@
         <a href="/portfolio" class="btn btn-primary">Portfolio</a>
       </div>
     </div>
-  </div>
-  <div>
-    <h1>Resume Here</h1>
   </div>
 </div>

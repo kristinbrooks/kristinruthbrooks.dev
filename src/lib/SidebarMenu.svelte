@@ -5,6 +5,7 @@
 
 <div>
   <ul>
+    <li><a on:click={clicked} href="/resume">Resume</a></li>
     <li><a on:click={clicked} href="/portfolio">Portfolio</a></li>
     <li><a on:click={clicked} href="/bibliography">Bibliography</a></li>
     <li><a on:click={clicked} href="/activities">Activities</a></li>

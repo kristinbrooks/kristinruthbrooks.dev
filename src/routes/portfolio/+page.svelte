@@ -1,1 +1,5 @@
-<h1>Portfolio</h1>
+<script>
+  import Portfolio from '$lib/Portfolio.svelte'
+</script>
+
+<Portfolio />
