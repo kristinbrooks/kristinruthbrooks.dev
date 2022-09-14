@@ -2,19 +2,21 @@
 @tailwind components;
 @tailwind utilities;
 
-/* styling for markdown pages */
-@layer base {
+
+@layer utilities {
     code {
         background-color: theme('colors.accent');
         color: theme('colors.accent-content');
     }
 
+    header {
+        background-color: hsl(259, 94%, 84%);
+    }
+
     pre {
         @apply overflow-x-scroll;
     }
-}
 
-@layer utilities {
     #resume {
         font-family: 'Open Sans', sans-serif;
     }
@@ -36,12 +38,3 @@
         color: theme('colors.primary-focus');
     }
 }
-
-@media print {
-    #resume {
-        width: 8.5in;
-        height: 11in;
-        margin: 0;
-    }
-}
-
