@@ -38,11 +38,17 @@
         color: theme('colors.primary-focus');
     }
 
+    @media screen {
+        @page resume{
+            width: 816px;
+            height: 1056px;
+        }
+    }
+
     @media print {
-        body {
-            width: 8.5in;
-            height: 11in;
-            margin: 0 0 0 0;
+        @page resume {
+            size: letter portrait;
+            margin: 0;
         }
     }
 }

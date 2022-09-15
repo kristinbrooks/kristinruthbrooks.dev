@@ -1,30 +1,29 @@
 <script>
   // import Resume from '$lib/Resume.svelte'
-  import html2pdf from 'html2pdf.js'
+  // import html2pdf from 'html2pdf.js'
 
-  function generatePDF() {
-    const doc = document.getElementById('resume')
-    const opt = {
-      margin: 0,
-      filename: 'kristinBrooksResume.pdf',
-      image: {type: 'jpeg', quality: 0.98},
-      html2canvas: {scale: 2, x: .25, y: .25},
-      jsPDF: {unit: 'in', format: 'letter', orientation: 'portrait'},
-      pagebreak: {mode: 'avoid-all', before: '#resume-page-2'},
-    }
-    html2pdf().set(opt).from(doc).save()
-  }
+  // function generatePDF() {
+  //   const doc = document.getElementById('resume')
+  //   const opt = {
+  //     margin: 0,
+  //     filename: 'kristinBrooksResume.pdf',
+  //     image: {type: 'jpeg', quality: 0.98},
+  //     html2canvas: {scale: 2, x: .25, y: .25},
+  //     jsPDF: {unit: 'in', format: 'letter', orientation: 'portrait'},
+  //     pagebreak: {mode: 'avoid-all', before: '#resume-page-2'},
+  //   }
+  //   html2pdf().set(opt).from(doc).save()
+  // }
 </script>
 
 
-<button class="btn btn-primary mt-10 ml-10 hover:text-primary-focus"
-        on:click={generatePDF}
->
-  Save Resume
-</button>
+<!--<button class="btn btn-primary mt-10 ml-10 hover:text-primary-focus"-->
+<!--        on:click={generatePDF}-->
+<!--&gt;-->
+<!--  Save Resume-->
+<!--</button>-->
 
 <!--<Resume />-->
-
 <div id="resume" class="mt-5 mb-10 ml-5 mr-5 leading-tight">
   <div id="resume-page-1">
     <header class="text-8xl h-[125px] grid">
@@ -52,8 +51,7 @@
           <div class="divider -mt-2 -mb-0"></div>
           <p class="pr-3 text-justify">
             Hello! I know I'm still early in my journey, but here is some of the stuff I've learned
-            so
-            far. This shows I have the capacity and aptitude to be a great programmer, and would I
+            so far. This shows I have the capacity and aptitude to be a great programmer, and I
             would like the opportunity to grow into an entry level position with the proper support.
           </p>
         </section>
@@ -178,6 +176,7 @@
       </section>
     </div>
   </div>
+  <br />
   <div id="resume-page-2">
     <header class="h-[20px]">
     </header>
