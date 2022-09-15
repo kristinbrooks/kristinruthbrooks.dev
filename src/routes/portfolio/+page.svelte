@@ -1,9 +1,9 @@
 <script>
-  import Portfolio from '$lib/Portfolio.svelte'
+  // import Portfolio from '$lib/Portfolio.svelte'
   import GitPodButton from '$lib/GitPodButton.svelte'
 </script>
 
-<Portfolio />
+<!--<Portfolio />-->
 
 <h1>Portfolio</h1>
 <div>

@@ -1,5 +1,5 @@
 <script>
-  import clicked from '$lib/clicked.ts'
+  import clicked from '$lib/helperFunctions/clicked.ts'
 </script>
 
 <div class="collapse collapse-arrow">

@@ -1,14 +1,14 @@
 <script>
-  import AdobeXD from '$lib/notes_link_menus/AdobeXD.svelte'
-  import FunctionalProgramming from '$lib/notes_link_menus/FunctionalProgramming.svelte'
-  import HtmlCssDesign from '$lib/notes_link_menus/HtmlCssDesign.svelte'
-  import Javascript from '$lib/notes_link_menus/Javascript.svelte'
-  import Python from '$lib/notes_link_menus/Python.svelte'
-  import Rails from '$lib/notes_link_menus/Rails.svelte'
-  import Rust from '$lib/notes_link_menus/Rust.svelte'
-  import TheoreticalComputerScience from '$lib/notes_link_menus/TheoreticalComputerScience.svelte'
-  import Vue from '$lib/notes_link_menus/Vue.svelte'
-  import clicked from '$lib/clicked.ts'
+  import AdobeXD from '$lib/Sidebar/notes_link_menus/AdobeXD.svelte'
+  import FunctionalProgramming from '$lib/Sidebar/notes_link_menus/FunctionalProgramming.svelte'
+  import HtmlCssDesign from '$lib/Sidebar/notes_link_menus/HtmlCssDesign.svelte'
+  import Javascript from '$lib/Sidebar/notes_link_menus/Javascript.svelte'
+  import Python from '$lib/Sidebar/notes_link_menus/Python.svelte'
+  import Rails from '$lib/Sidebar/notes_link_menus/Rails.svelte'
+  import Rust from '$lib/Sidebar/notes_link_menus/Rust.svelte'
+  import TheoreticalComputerScience from '$lib/Sidebar/notes_link_menus/TheoreticalComputerScience.svelte'
+  import Vue from '$lib/Sidebar/notes_link_menus/Vue.svelte'
+  import clicked from '$lib/helperFunctions/clicked.ts'
 </script>
 
 <div class="collapse collapse-arrow">

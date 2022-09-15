@@ -1,6 +1,6 @@
 <script lang="ts">
   import '../app.css'
-  import Sidebar from '../lib/SidebarMenu.svelte'
+  import Sidebar from '../lib/Sidebar/SidebarMenu.svelte'
   import Footer from '$lib/Footer.svelte'
 </script>
 
@@ -11,7 +11,8 @@
     <label for="my-drawer" class="drawer-overlay"></label>
     <div class="menu p-4 overflow-y-auto w-80 bg-base-100 text-xl">
       <div>
-        <label for="my-drawer" class="btn btn-square btn-ghost float-right">
+<!--        TODO: button on the left or right of sidebar? -->
+        <label for="my-drawer" class="btn btn-square btn-ghost float-left">
           <svg xmlns="http://www.w3.org/2000/svg"
                class="h-8 w-8 swap-on"
                fill="none"

@@ -73,6 +73,8 @@
                 <li>CSS</li>
                 <li>Tailwind</li>
                 <li>Git</li>
+                <li>Heroku</li>
+                <li>Netlify</li>
               </ul>
             </div>
             <div class="text-center">
@@ -81,10 +83,10 @@
                 <li>Ruby</li>
                 <li>Rails</li>
                 <li>Rust</li>
-                <li>Functional Programming</li>
                 <li>SQL</li>
                 <li>MongoDB</li>
                 <li>jQuery</li>
+<!--                <li>Functional Programming</li>-->
               </ul>
             </div>
           </div>

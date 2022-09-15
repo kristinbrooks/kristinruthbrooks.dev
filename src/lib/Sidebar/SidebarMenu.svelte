@@ -1,6 +1,6 @@
 <script>
-  import NotesLinks from '$lib/notes_link_menus/NotesMenu.svelte'
-  import clicked from '$lib/clicked.ts'
+  import NotesLinks from '$lib/Sidebar/NotesMenu.svelte'
+  import clicked from '$lib/helperFunctions/clicked.ts'
 </script>
 
 <div>
@@ -13,7 +13,8 @@
   <NotesLinks />
   <div class="divider"></div>
   <ul>
+    <li><a on:click={clicked} href="/">Home</a></li>
     <li><a on:click={clicked} href="/contact">Contact</a></li>
-    <li><a on:click={clicked} href="/about">About Me</a></li>
+<!--    <li><a on:click={clicked} href="/about">About Me</a></li>-->
   </ul>
 </div>

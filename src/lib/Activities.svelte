@@ -2,7 +2,7 @@
   import yaml from 'js-yaml'
   import _ from 'lodash'
   import activitiesYaml from '../../self-taught/activities.yaml?raw'
-  import parseDate from '$lib/parseDate.ts'
+  import parseDate from '$lib/helperFunctions/parseDate.ts'
 
   const activities = yaml.load(activitiesYaml)
   const activitiesArray = _.toPairs(activities)

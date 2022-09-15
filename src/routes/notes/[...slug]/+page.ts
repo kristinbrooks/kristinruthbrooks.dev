@@ -1,5 +1,5 @@
 import type {Load} from '@sveltejs/kit'
-import setMarkdown from '../../../lib/setMarkdown'
+import setMarkdown from '../../../lib/helperFunctions/setMarkdown'
 
 
 // noinspection JSUnusedGlobalSymbols

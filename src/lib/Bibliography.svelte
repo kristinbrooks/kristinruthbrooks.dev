@@ -2,7 +2,7 @@
   import yaml from 'js-yaml'
   import _ from 'lodash'
   import bibliographyYaml from '../../self-taught/bibliography.yaml?raw'
-  import parseDate from '$lib/parseDate.ts'
+  import parseDate from '$lib/helperFunctions/parseDate.ts'
 
   const bibliography = yaml.load(bibliographyYaml)
   const bibliographyArray = _.toPairs(bibliography)
