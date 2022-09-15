@@ -13,32 +13,44 @@
       <div class="col-span-2 text-right mt-2 text-primary">Tucson, AZ</div>
       <div class="font-bold mt-2">GitLab:</div>
       <a class="col-span-2 text-right mt-2 text-primary hover:text-primary-focus underline"
-         href="https://gitlab.com/kristinbrooks">
+         href="https://gitlab.com/kristinbrooks"
+         target="_blank"
+      >
         kristinbrooks
       </a>
       <div class="font-bold mt-2">GitHub:</div>
       <a class="col-span-2 text-right mt-2 text-primary hover:text-primary-focus underline"
-         href="https://github.com/kristinbrooks">
+         href="https://github.com/kristinbrooks"
+         target="_blank"
+      >
         kristinbrooks
       </a>
       <div class="font-bold mt-2">LinkedIn:</div>
       <a class="col-span-2 text-right mt-2 text-primary hover:text-primary-focus underline"
-         href="https://www.linkedin.com/in/kristinrbrooks/">
+         href="https://www.linkedin.com/in/kristinrbrooks/"
+         target="_blank"
+      >
         kristinrbrooks
       </a>
       <div class="font-bold mt-2">Discord:</div>
       <a class="col-span-2 text-right mt-2 text-primary hover:text-primary-focus underline"
-         href="https://discord.com/users/653115937679081494">
+         href="https://discord.com/users/653115937679081494"
+         target="_blank"
+      >
         ktown
       </a>
       <div class="font-bold mt-2">FaceBook:</div>
       <a class="col-span-2 text-right mt-2 text-primary hover:text-primary-focus underline"
-         href="https://www.facebook.com/himemiyaanthy">
+         href="https://www.facebook.com/himemiyaanthy"
+         target="_blank"
+      >
         Kristin Brooks
       </a>
       <div class="font-bold mt-2">Twitter:</div>
       <a class="col-span-2 text-right mt-2 text-primary hover:text-primary-focus underline"
-         href="https://twitter.com/kristinCoder">
+         href="https://twitter.com/kristinCoder"
+         target="_blank"
+      >
         kristinCoder
       </a>
     </div>
