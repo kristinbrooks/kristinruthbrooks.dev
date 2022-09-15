@@ -71,6 +71,8 @@ flanderizer:
   links:
     - desc: Flanderizer
       url: https://upbeat-beaver-f4f7ac.netlify.app/
+    - desc: GitLab repo
+      url: https://gitlab.com/thewoolleyman/flanderizer
 intro-theoretical-computer-science:
   title: Intro to Theoretical Computer Science
   desc: >

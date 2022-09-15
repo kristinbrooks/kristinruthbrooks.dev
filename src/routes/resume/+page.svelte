@@ -18,7 +18,7 @@
 
 
 <!--<button class="btn btn-primary mt-10 ml-10 hover:text-primary-focus"-->
-<!--        on:click={generatePDF}-->
+<!--        on:click={window.print()}-->
 <!--&gt;-->
 <!--  Save Resume-->
 <!--</button>-->
