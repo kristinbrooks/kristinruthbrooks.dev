@@ -11,7 +11,7 @@
     <li><a on:click={clicked} href="/activities">Activities</a></li>
   </ul>
   <NotesLinks />
-  <div class="divider"></div>
+  <div class="divider before:bg-primary after:bg-primary"></div>
   <ul>
     <li><a on:click={clicked} href="/">Home</a></li>
     <li><a on:click={clicked} href="/contact">Contact</a></li>

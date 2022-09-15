@@ -56,7 +56,7 @@
     </div>
   </section>
   <!--  TODO: this line is throwing an error? -->
-  <div class="divider laptop:divider-horizontal"></div>
+  <div class="divider laptop:divider-horizontal before:bg-secondary-focus after:bg-secondary-focus"></div>
   <section class="card-body laptop:w-1/2">
     <h2 class="card-title pb-3">Send me a Note...</h2>
     <form name="contact" method="POST" data-netlify="true">
