@@ -1,7 +1,7 @@
 <script lang="ts">
-  import '../app.css'
-  import Sidebar from '../lib/Sidebar/SidebarMenu.svelte'
-  import Footer from '$lib/Footer.svelte'
+  import '../../app.css'
+  import Sidebar from '../../lib/Sidebar/SidebarMenu.svelte'
+  import Footer from '../../lib/Footer.svelte'
 </script>
 
 
@@ -45,7 +45,7 @@
         </label>
       </div>
       <div class="flex-none pl-4">
-        <a href="/" class="btn btn-square btn-ghost">
+        <a href="/static" class="btn btn-square btn-ghost">
           <svg xmlns="http://www.w3.org/2000/svg"
                class="h-8 w-8"
                viewBox="0 0 600 600">
