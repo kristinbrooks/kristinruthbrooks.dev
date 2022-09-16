@@ -4,36 +4,46 @@
 </script>
 
 <!--<Portfolio />-->
-<div class="bg-base-300 w-screen -pt-12">
-  <div class="text-5xl p-4 pl-10">Portfolio</div>
-
-    <div class="card w-96 bg-base-100 shadow-xl">
-      <figure><img src="https://placeimg.com/400/225/arch" alt="Shoes" /></figure>
-      <div class="card-body">
-        <h2 class="card-title">Hush Hush Kleine Hex</h2>
-        <p>If a dog chews shoes whose shoes does he choose?</p>
-        <div class="card-actions justify-end">
-          <a href="https://gitpod.io/#https://gitlab.com/kristinbrooks/Hush-Hush-Keine-Hexe"
-             target="_blank"
-          >
-            <GitPodButton />
-          </a>
+<div class="w-screen">
+  <div class="max-w-screen-laptop">
+    <div class="text-5xl p-4 pl-10">Portfolio</div>
+    <div class="flex flex-wrap">
+      <div class="card w-96 bg-base-200 shadow-xl m-5">
+        <figure><img src="https://placeimg.com/400/225/arch" alt="Hush Hush Kleine Hex" /></figure>
+        <div class="card-body">
+          <h2 class="card-title">Hush Hush Kleine Hex</h2>
+          <p>If a dog chews shoes whose shoes does he choose?</p>
+          <div class="card-actions justify-end">
+            <a href="https://gitpod.io/#https://gitlab.com/kristinbrooks/Hush-Hush-Keine-Hexe"
+               target="_blank"
+            >
+              <GitPodButton />
+            </a>
+          </div>
         </div>
       </div>
-    </div>
 
       <br />
 
-      <div>
-        <p>YelpCamp</p>
-        <a href="https://cryptic-meadow-28195.herokuapp.com/" target="_blank">Link</a>
-        <p>something broke since it was posted --- need to fix</p>
+      <div class="card w-96 bg-base-200 shadow-xl m-5">
+        <figure><img src="https://placeimg.com/400/225/arch" alt="Shoes" /></figure>
+        <div class="card-body">
+          <h2 class="card-title">Yelpcamp</h2>
+          <p>If a dog chews shoes whose shoes does he choose?</p>
+          <div class="card-actions justify-end">
+            <a class="btn btn-primary rounded-[20px]"
+               href="https://cryptic-meadow-28195.herokuapp.com/"
+               target="_blank"
+            >
+              Go to Site
+            </a>
+          </div>
+        </div>
       </div>
 
       <br />
 
-      <div>
-        <p>8 Bit Avatar</p>
+      <div class="card w-96 bg-base-200 shadow-xl m-5">
         <div class="video-container">
           <iframe width="560" height="315" src="https://www.youtube.com/embed/jMF4NbWA0xc"
                   title="YouTube video player"
@@ -42,32 +52,73 @@
 
           </iframe>
         </div>
-        <a href="https://gitpod.io/#https://gitlab.com/kristinbrooks/eight-bit-avatar-gui"
-           target="_blank"
-        >
-          <GitPodButton />
-        </a>
+        <div class="card-body">
+          <h2 class="card-title">8 Bit Avatar</h2>
+          <p>If a dog chews shoes whose shoes does he choose?</p>
+          <div class="card-actions justify-end">
+            <a href="https://gitpod.io/#https://gitlab.com/kristinbrooks/Hush-Hush-Keine-Hexe"
+               target="_blank"
+            >
+              <GitPodButton />
+            </a>
+          </div>
+        </div>
       </div>
 
       <br />
 
-      <div>
-        <p>Flanderizer</p>
-        <a href="https://upbeat-beaver-f4f7ac.netlify.app/" target="_blank">Link</a>
+      <div class="card w-96 bg-base-200 shadow-xl m-5">
+        <figure><img src="flanderizer.png" alt="Flanderizer" /></figure>
+        <div class="card-body">
+          <h2 class="card-title">Flanderizer</h2>
+          <p>If a dog chews shoes whose shoes does he choose?</p>
+          <div class="card-actions justify-end">
+            <a class="btn btn-primary rounded-[20px]"
+               href="https://upbeat-beaver-f4f7ac.netlify.app/"
+               target="_blank"
+            >
+              Go to Site
+            </a>
+          </div>
+        </div>
       </div>
 
       <br />
 
-      <div>
-        <p>Frontend Mentor</p>
-        <a href="https://www.frontendmentor.io/home/my-challenges?tab=completed"
-           target="_blank">Link</a>
+      <div class="card w-96 bg-base-200 shadow-xl m-5">
+        <figure><img src="/frontend-mentor.png" alt="Off Road Fun Finder" /></figure>
+        <div class="card-body">
+          <h2 class="card-title">Frontend Mentor</h2>
+          <p>If a dog chews shoes whose shoes does he choose?</p>
+          <div class="card-actions justify-end">
+            <a class="btn btn-primary rounded-[20px]"
+               href="https://www.frontendmentor.io/home/my-challenges?tab=completed"
+               target="_blank"
+            >
+              Completed Challenges
+            </a>
+          </div>
+        </div>
       </div>
 
       <br />
 
-      <div>
-        <p>Off Road Fun Finder</p>
-        <a href="https://offroadfunfinder.com/login" target="_blank">Link</a>
+      <div class="card w-96 bg-base-200 shadow-xl m-5">
+        <figure><img src="/orff.png" alt="Shoes" /></figure>
+        <div class="card-body">
+          <h2 class="card-title">Off Road Fun Finder</h2>
+          <p>If a dog chews shoes whose shoes does he choose?</p>
+          <div class="card-actions justify-end">
+            <a class="btn btn-primary rounded-[20px]"
+               href="https://offroadfunfinder.com/login"
+               target="_blank"
+            >
+              Go to Site
+            </a>
+          </div>
+        </div>
       </div>
+
     </div>
+  </div>
+</div>
