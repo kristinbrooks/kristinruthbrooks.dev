@@ -37,18 +37,4 @@
     .prose :where(a):not(:where([class~="not-prose"] *)):hover {
         color: theme('colors.primary-focus');
     }
-
-    @media screen {
-        @page resume{
-            width: 816px;
-            height: 1056px;
-        }
-    }
-
-    @media print {
-        @page resume {
-            size: letter portrait;
-            margin: 0;
-        }
-    }
 }

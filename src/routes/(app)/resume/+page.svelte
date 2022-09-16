@@ -1,39 +1,26 @@
 <script>
   // import Resume from '$lib/Resume.svelte'
-  // import html2pdf from 'html2pdf.js'
-
-  // function generatePDF() {
-  //   const doc = document.getElementById('resume')
-  //   const opt = {
-  //     margin: 0,
-  //     filename: 'kristinBrooksResume.pdf',
-  //     image: {type: 'jpeg', quality: 0.98},
-  //     html2canvas: {scale: 2, x: .25, y: .25},
-  //     jsPDF: {unit: 'in', format: 'letter', orientation: 'portrait'},
-  //     pagebreak: {mode: 'avoid-all', before: '#resume-page-2'},
-  //   }
-  //   html2pdf().set(opt).from(doc).save()
-  // }
 </script>
 
 
-<!--<button class="btn btn-primary mt-10 ml-10 hover:text-primary-focus"-->
-<!--        on:click={window.print()}-->
-<!--&gt;-->
-<!--  Save Resume-->
-<!--</button>-->
+<a class="btn btn-primary mt-10 ml-10 hover:text-primary-focus hover:text-primary-content"
+   href="/printable-resume"
+   target="_blank"
+>
+  Click for Printable Version
+</a>
 
 <!--<Resume />-->
-<div id="resume" class="mt-5 mb-10 ml-5 mr-5 leading-tight tracking-tight">
-  <div id="resume-page-1">
+<div id="resume" class="mt-5 mb-10 ml-5 mr-5 leading-tight tracking-tight text-sm">
+  <div id="resume-page-1" class="max-w-[500px] laptop:max-w-[816px]">
     <header class="text-8xl h-[125px] grid">
     <span class="font-light place-self-center tracking-widest pt-10 text-white">
       Kristin Brooks
     </span>
     </header>
-    <div class="grid grid-cols-7 bg-white w-[816px] h-[1054px] pl-12 pr-12">
+    <div class="grid  grid-col-4 laptop:grid-cols-7 bg-white pl-12 pr-12 laptop:h-[929px]">
       <!-- left column -->
-      <section class="col-start-1 col-end-4 pt-5">
+      <section class="col-start-2 col-end-5 laptop:col-start-1 laptop:col-end-4 pt-5">
         <!-- profile/contact -->
         <section class="pb-2">
           <div class="text-2xl text-right font-bold">Contact Info</div>
@@ -56,7 +43,7 @@
           </p>
         </section>
         <!-- skills -->
-        <section class="pb-4">
+        <section class="pb-2">
           <div class="text-2xl text-right font-bold">Skills</div>
           <div class="divider -mt-2 -mb-0"></div>
           <div class="grid grid-cols-3">
@@ -86,7 +73,6 @@
                 <li>SQL</li>
                 <li>MongoDB</li>
                 <li>jQuery</li>
-                <!-- <li>Functional Programming</li> -->
               </ul>
             </div>
             <div>
@@ -102,13 +88,13 @@
           </div>
         </section>
         <!-- memberships/awards -->
-        <section>
+        <section class="pb-2">
           <div class="text-2xl text-right font-bold">Memberships & Awards</div>
           <div class="divider -mt-2 -mb-0"></div>
           <ul>
-            <li class="pb-1 font-bold">Phi Theta Kappa Honor Society</li>
-            <li class="pb-1 font-bold">Society of Women Engineers</li>
-            <li class="pb-1">
+            <li class="font-bold">Phi Theta Kappa Honor Society</li>
+            <li class="font-bold">Society of Women Engineers</li>
+            <li>
               <div class="font-bold">Historical Society Internship,</div>
               <div class="pl-1.5 font-bold">Summer 2009:</div>
               <ul class="list-disc pl-6">
@@ -132,18 +118,18 @@
       <!--  middle section-->
       <section class="col-start-4 col-end-5 col"></section>
       <!-- right column -->
-      <section class="col-start-5 col-end-8 pt-5">
+      <section class="col-start-5 col-end-8 laptop:pt-5">
         <!-- coding -->
         <section>
           <!-- joy of coding -->
           <section class="pb-2">
             <div class="text-2xl font-bold">Joy of Coding Academy</div>
             <div class="divider -mt-2 -mb-0"></div>
-            <div class="pl-6 text-justify pb-1">
+            <div class="pl-6 text-justify pb-2">
               An online bootcamp style program headed by Dr. Emily Hill. It begins with classwork
               covering the programming fundamentals, followed by a team internship project.
             </div>
-            <div class="pl-3 pb-1">
+            <div class="pl-3 pb-2">
               <div class="text-xl font-bold">'Off Road Fun Finder' Internship</div>
               <div class="pl-3 font-bold">Joined team in June 2022</div>
               <div class="pl-3 pb-2 font-bold">Backend Lead since August 2022</div>
@@ -159,8 +145,9 @@
                 If either of those steps fail, I send them back to their developer for revisions.
               </div>
             </div>
-            <div class="pl-3">
-              <div class="text-xl font-bold">Employee, <span class="text-base">June 2022</span></div>
+            <div class="pl-3 pb-2">
+              <div class="text-xl font-bold">Employee, <span class="text-base">June 2022</span>
+              </div>
               <div class="pl-3 text-justify">
                 I host two Zoom Q&A sessions a week and give feedback on the students' Python
                 assignments.
@@ -190,19 +177,19 @@
     </div>
   </div>
   <br />
-  <div id="resume-page-2">
+  <div id="resume-page-2" class="laptop:w-[816px]">
     <header class="h-[20px]">
     </header>
-    <div class="grid grid-cols-7 bg-white w-[816px] h-[1054px] p-12">
+    <div class="grid grid-cols-4 laptop:grid-cols-7 bg-white p-12 laptop:h-[1034px]">
       <!-- left column -->
-      <section class="col-start-1 col-end-4 pt-10">
+      <section class="col-start-2 col-end-5 laptop:col-start-1 laptop:col-end-4">
         <!-- prior experience: education -->
-        <section>
+        <section class="pb-2">
           <div class="text-2xl text-right font-bold">Prior Education Experience</div>
           <div class="divider -mt-2 -mb-0"></div>
           <ul>
             <li class="pb-2">
-              <div class="font-bold text-lg">Associate of Applied Arts</div>
+              <div class="font-bold text-lg -mb-2">Associate of Applied Arts</div>
               <div class="grid grid-flow-col">
                 <span class="font-bold text-lg">Pima Community College</span>
                 <span class="place-self-end font-bold">Tucson, AZ</span>
@@ -223,7 +210,7 @@
               </div>
               <div class="pl-6">Fine Arts and Mathematics</div>
             </li>
-            <li class="pb-2">
+            <li>
               <div class="grid grid-flow-col">
                 <span class="font-bold text-lg">University of Wisconsin</span>
                 <span class="place-self-end font-bold">Madison, WI</span>
@@ -255,7 +242,7 @@
             <div class="font-bold">thewoolleyman@gmail.com</div>
             <div class="pl-6">Mentor, senior engineer at GitLab</div>
           </div>
-          <div class="pb-2">
+          <div>
             <div class="grid grid-flow-col font-bold">
               <span class="text-lg">Sherri Starkey</span>
               <span class="place-self-end">480.528.8350</span>
@@ -268,7 +255,7 @@
       <!--  middle section-->
       <section class="col-start-4 col-end-5 col"></section>
       <!-- right column -->
-      <section class="col-start-5 col-end-8 pt-10">
+      <section class="col-start-5 col-end-8">
         <!-- prior experience: work -->
         <section>
           <div class="text-2xl font-bold">Prior Work Experience</div>
@@ -280,7 +267,8 @@
             </div>
           </div>
           <div class="pb-2">
-            <div class="font-bold text-lg">Library Assistant, Secrist Middle School</div>
+            <div class="font-bold text-lg -mb-2">Library Assistant,</div>
+            <div class="font-bold text-lg">Secrist Middle School</div>
             <div class="pl-6 text-justify">
               Ran the library, including: managing book class sets for staff, creating displays for
               events and holidays, planning and running student focused activities; re-coded the
@@ -289,20 +277,22 @@
             </div>
           </div>
           <div class="pb-2">
-            <div class="font-bold text-lg">Math Tutor, Pima Community College</div>
+            <div class="font-bold text-lg -mb-2">Math Tutor,</div>
+            <div class="font-bold text-lg">Pima Community College</div>
             <div class="pl-6 text-justify">
               Tutored basic math through multivariable calculus and differential
               equations.
             </div>
           </div>
           <div class="pb-2">
-            <div class="font-bold text-lg">Embroiderer, Aztec Embroidery and Screenprinting</div>
+            <div class="font-bold text-lg -mb-2">Embroiderer, Aztec Embroidery</div>
+            <div class="font-bold text-lg">and Screenprinting</div>
             <div class="pl-6 text-justify">
               Ran one head through eight head embroidery machines for shirts, hats,
               and custom items.
             </div>
           </div>
-          <div class="pb-2">
+          <div>
             <div class="font-bold text-lg">Intern, Arizona Historical Society</div>
             <div class="pl-6 text-justify">
               Collaborated with a partner to restore and pattern an 1883 Antique
@@ -310,7 +300,6 @@
             </div>
           </div>
         </section>
-
       </section>
     </div>
   </div>
