@@ -59,10 +59,10 @@
         <section class="pb-4">
           <div class="text-2xl text-right font-bold">Skills</div>
           <div class="divider -mt-2 -mb-0"></div>
-          <div class="grid grid-cols-2">
-            <div class="text-center">
-              <div class="text-xl font-bold">Experience with:</div>
-              <ul>
+          <div class="grid grid-cols-3 tracking-tight">
+            <div>
+              <div class="font-bold"><span class="underline">Experience</span>:</div>
+              <ul class="list-inside list-disc">
                 <li>JavaScript</li>
                 <li>Python</li>
                 <li>Java</li>
@@ -77,16 +77,26 @@
                 <li>Netlify</li>
               </ul>
             </div>
-            <div class="text-center">
-              <div class="text-xl font-bold">Exposure to:</div>
-              <ul>
+            <div>
+              <div class="font-bold"><span class="underline">Exposure</span>:</div>
+              <ul class="list-disc list-inside">
                 <li>Ruby</li>
                 <li>Rails</li>
                 <li>Rust</li>
                 <li>SQL</li>
                 <li>MongoDB</li>
                 <li>jQuery</li>
-<!--                <li>Functional Programming</li>-->
+                <!--                <li>Functional Programming</li>-->
+              </ul>
+            </div>
+            <div>
+              <div class="font-bold"><span class="underline">Soft Skills</span>:</div>
+              <ul class="list-disc list-inside">
+                <li>Teamwork</li>
+                <li>Organiz-<span class="pl-6">ation</span></li>
+                <li>Analytical
+                  <div class="pl-6">thinking</div>
+                </li>
               </ul>
             </div>
           </div>
@@ -99,7 +109,8 @@
             <li class="pb-1">Phi Theta Kappa Honor Society</li>
             <li class="pb-1">Society of Women Engineers</li>
             <li class="pb-1">
-              <div>Historical Society Internship:</div>
+              <div>Historical Society Internship,</div>
+              <div class="pl-1.5">Summer 2009:</div>
               <ul class="list-disc pl-6">
                 <li class="pb-2">
                   Interview and Profile of Dress Restoration on PBS show, Arizona Illustrated,
@@ -112,10 +123,7 @@
               </ul>
             </li>
             <li>
-              <div class="grid grid-flow-col">
-                <span>Best in Show</span>
-                <span class="place-self-end">May 2009</span>
-              </div>
+              <div>Best in Show, May 2009</div>
               <div class="pl-6">Pima Community College Spring Fashion Show</div>
             </li>
           </ul>
@@ -190,7 +198,7 @@
           <div class="text-2xl text-right font-bold">Prior Education Experience</div>
           <div class="divider -mt-2 -mb-0"></div>
           <ul>
-            <li class="pb-4">
+            <li class="pb-2">
               <div class="font-bold text-lg">Associate of Applied Arts</div>
               <div class="grid grid-flow-col">
                 <span class="font-bold text-lg">Pima Community College</span>
@@ -198,21 +206,21 @@
               </div>
               <div class="pl-6">Apparel Design (AAA), Engineering, and Computer Aided Design</div>
             </li>
-            <li class="pb-4">
+            <li class="pb-2">
               <div class="grid grid-flow-col">
                 <span class="font-bold text-lg">University of Arizona</span>
                 <span class="place-self-end font-bold">Tucson, AZ</span>
               </div>
               <div class="pl-6">Mathematics and Engineering</div>
             </li>
-            <li class="pb-4">
+            <li class="pb-2">
               <div class="grid grid-flow-col">
                 <span class="font-bold text-lg">Portland State University</span>
                 <span class="place-self-end font-bold">Portland, OR</span>
               </div>
               <div class="pl-6">Fine Arts and Mathematics</div>
             </li>
-            <li class="pb-4">
+            <li class="pb-2">
               <div class="grid grid-flow-col">
                 <span class="font-bold text-lg">University of Wisconsin</span>
                 <span class="place-self-end font-bold">Madison, WI</span>
@@ -224,12 +232,11 @@
             </li>
           </ul>
         </section>
-        <br />
         <!-- references -->
         <section>
           <div class="text-2xl text-right font-bold">References</div>
           <div class="divider -mt-2 -mb-0"></div>
-          <div class="pb-4">
+          <div class="pb-2">
             <div class="grid grid-flow-col font-bold">
               <span class="text-lg">Emily Hill</span>
               <span class="place-self-end">201.317.3554</span>
@@ -237,7 +244,7 @@
             <div class="font-bold">emily@joyofcoding.academy</div>
             <div class="pl-6">Mentor and Employer, Joy of Coding Academy</div>
           </div>
-          <div class="pb-4">
+          <div class="pb-2">
             <div class="grid grid-flow-col font-bold">
               <span class="text-lg">Chad Woolley</span>
               <span class="place-self-end">520.861.1183</span>
@@ -245,7 +252,7 @@
             <div class="font-bold">thewoolleyman@gmail.com</div>
             <div class="pl-6">Mentor, senior engineer at GitLab</div>
           </div>
-          <div class="pb-4">
+          <div class="pb-2">
             <div class="grid grid-flow-col font-bold">
               <span class="text-lg">Sherri Starkey</span>
               <span class="place-self-end">480.528.8350</span>
@@ -263,13 +270,13 @@
         <section>
           <div class="text-2xl font-bold">Prior Work Experience</div>
           <div class="divider -mt-2 -mb-0"></div>
-          <div class="pb-4">
+          <div class="pb-2">
             <div class="font-bold text-lg">Embroiderer, Mr.Tee's</div>
             <div class="pl-6 text-justify">
               Ran one and six head embroidery machines for shirts, hats, and custom items.
             </div>
           </div>
-          <div class="pb-4">
+          <div class="pb-2">
             <div class="font-bold text-lg">Library Assistant, Secrist Middle School</div>
             <div class="pl-6 text-justify">
               Ran the library, including: managing book class sets for staff, creating displays for
@@ -278,21 +285,21 @@
               teachers.
             </div>
           </div>
-          <div class="pb-4">
+          <div class="pb-2">
             <div class="font-bold text-lg">Math Tutor, Pima Community College</div>
             <div class="pl-6 text-justify">
               Tutored basic math through multivariable calculus and differential
               equations.
             </div>
           </div>
-          <div class="pb-4">
+          <div class="pb-2">
             <div class="font-bold text-lg">Embroiderer, Aztec Embroidery and Screenprinting</div>
             <div class="pl-6 text-justify">
               Ran one head through eight head embroidery machines for shirts, hats,
               and custom items.
             </div>
           </div>
-          <div class="pb-4">
+          <div class="pb-2">
             <div class="font-bold text-lg">Intern, Arizona Historical Society</div>
             <div class="pl-6 text-justify">
               Collaborated with a partner to restore and pattern an 1883 Antique
