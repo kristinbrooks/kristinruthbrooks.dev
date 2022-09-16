@@ -24,7 +24,7 @@
 <!--</button>-->
 
 <!--<Resume />-->
-<div id="resume" class="mt-5 mb-10 ml-5 mr-5 leading-tight">
+<div id="resume" class="mt-5 mb-10 ml-5 mr-5 leading-tight tracking-tight">
   <div id="resume-page-1">
     <header class="text-8xl h-[125px] grid">
     <span class="font-light place-self-center tracking-widest pt-10 text-white">
@@ -35,7 +35,7 @@
       <!-- left column -->
       <section class="col-start-1 col-end-4 pt-5">
         <!-- profile/contact -->
-        <section class="pb-4">
+        <section class="pb-2">
           <div class="text-2xl text-right font-bold">Contact Info</div>
           <div class="divider -mt-2 -mb-0"></div>
           <div class="text-center pr-3">
@@ -46,7 +46,7 @@
           </div>
         </section>
         <!-- objective -->
-        <section class="pb-4">
+        <section class="pb-2">
           <div class="text-2xl text-right font-bold">Objective</div>
           <div class="divider -mt-2 -mb-0"></div>
           <p class="pr-3 text-justify">
@@ -59,7 +59,7 @@
         <section class="pb-4">
           <div class="text-2xl text-right font-bold">Skills</div>
           <div class="divider -mt-2 -mb-0"></div>
-          <div class="grid grid-cols-3 tracking-tight">
+          <div class="grid grid-cols-3">
             <div>
               <div class="font-bold"><span class="underline">Experience</span>:</div>
               <ul class="list-inside list-disc">
@@ -86,7 +86,7 @@
                 <li>SQL</li>
                 <li>MongoDB</li>
                 <li>jQuery</li>
-                <!--                <li>Functional Programming</li>-->
+                <!-- <li>Functional Programming</li> -->
               </ul>
             </div>
             <div>
@@ -102,15 +102,15 @@
           </div>
         </section>
         <!-- memberships/awards -->
-        <section class="pb-4">
+        <section>
           <div class="text-2xl text-right font-bold">Memberships & Awards</div>
           <div class="divider -mt-2 -mb-0"></div>
           <ul>
-            <li class="pb-1">Phi Theta Kappa Honor Society</li>
-            <li class="pb-1">Society of Women Engineers</li>
+            <li class="pb-1 font-bold">Phi Theta Kappa Honor Society</li>
+            <li class="pb-1 font-bold">Society of Women Engineers</li>
             <li class="pb-1">
-              <div>Historical Society Internship,</div>
-              <div class="pl-1.5">Summer 2009:</div>
+              <div class="font-bold">Historical Society Internship,</div>
+              <div class="pl-1.5 font-bold">Summer 2009:</div>
               <ul class="list-disc pl-6">
                 <li class="pb-2">
                   Interview and Profile of Dress Restoration on PBS show, Arizona Illustrated,
@@ -123,7 +123,7 @@
               </ul>
             </li>
             <li>
-              <div>Best in Show, May 2009</div>
+              <div class="font-bold">Best in Show, May 2009</div>
               <div class="pl-6">Pima Community College Spring Fashion Show</div>
             </li>
           </ul>
@@ -136,36 +136,39 @@
         <!-- coding -->
         <section>
           <!-- joy of coding -->
-          <section class="pb-4">
+          <section class="pb-2">
             <div class="text-2xl font-bold">Joy of Coding Academy</div>
             <div class="divider -mt-2 -mb-0"></div>
-            <div class="pl-6 pb-2 text-justify">
+            <div class="pl-6 text-justify pb-1">
               An online bootcamp style program headed by Dr. Emily Hill. It begins with classwork
               covering the programming fundamentals, followed by a team internship project.
             </div>
-            <div class="pl-3 pb-2">
+            <div class="pl-3 pb-1">
               <div class="text-xl font-bold">'Off Road Fun Finder' Internship</div>
-              <div class="text-lg">Joined team in June 2022</div>
-              <div class="text-lg">Backend Lead since August 2022</div>
+              <div class="pl-3 font-bold">Joined team in June 2022</div>
+              <div class="pl-3 pb-2 font-bold">Backend Lead since August 2022</div>
               <div class="pl-3 text-justify">
                 The team is building an app for a client that is designed to find
                 motocross tracks in the user's area and allow them to participate in challenges. I
                 built the majority of the base functionality (Django and React) for the admin
                 interface to be used by the client. Now, as the backend lead, in addition to my own
                 tickets, I help other team members learn how to add their features' functionality to
-                the backend so that the endpoints are ready for the frontend to connect to.
+                the backend. When backend tickets
+                are completed I test the branches in our staging environment and merge them in if
+                they are working. If they work in staging I send them to be merged into production.
+                If either of those steps fail, I send them back to their developer for revisions.
               </div>
             </div>
             <div class="pl-3">
-              <div class="text-xl font-bold">Employee, June 2022</div>
+              <div class="text-xl font-bold">Employee, <span class="text-base">June 2022</span></div>
               <div class="pl-3 text-justify">
-                Host two Q&A sessions a week and give feedback on the students' Python
+                I host two Zoom Q&A sessions a week and give feedback on the students' Python
                 assignments.
               </div>
             </div>
           </section>
           <!-- code in place -->
-          <section class="pb-4">
+          <section class="pb-2">
             <div class="text-2xl font-bold">Code in Place</div>
             <div class="divider -mt-2 -mb-0"></div>
             <div class="pl-3 text-justify">
