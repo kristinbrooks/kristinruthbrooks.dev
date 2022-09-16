@@ -249,7 +249,7 @@ git_help:
     - desc: multiline commit messages
       url: https://stackoverflow.com/questions/29933349/how-can-i-make-git-commit-messages-divide-into-multiple-lines/42078093
 setting_up_website:
-  title: Website How-To Resources
+  title: Website How-To Resources (Abandoned for other technologies)
   desc: Some research on technologies I'm considering using for my website.
   started_at: '2020-04-28'
   finished_at: ''
@@ -285,14 +285,13 @@ open_source_contributions:
   finished_at: ''
   tags: [ merge_request, open_source, contribution, gitlab ]
   links:
-    - desc: made first GitLab MR (done following 'Everyone Can Contribute' Virtual Meeting hosted by GitLab)
-        ...unfortunately someone beat me to it so mine didn't get merged and was closed instead
+    - desc: first GitLab hackathon MR (...someone beat me to it)
       url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/30758
-    - desc: second GitLab MR...but first actually merged!!!
+    - desc: second GitLab hackathon MR...first merged!!!
       url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/30768
-    - desc: first GitLab Q2 2020 hackathon merge request
+    - desc: GitLab Q2 2020 hackathon MR
       url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/31852
-    - desc: second GitLab Q2 2020 hackathon merge request
+    - desc: GitLab Q2 2020 hackathon MR
       url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/32246
     - desc: helped to replace a bootstrap tooltip with a gitlab tooltip
       url: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/45638
@@ -303,7 +302,7 @@ command_line_help:
   finished_at: ''
   tags: [ command_line, terminal, help, resources ]
   links:
-    - desc: Move and copy self-taught
+    - desc: Move & copy
       url: https://support.apple.com/guide/terminal/move-and-copy-files-apddfb31307-3e90-432f-8aa7-7cbc05db27f7/mac
     - desc: using `less` command
       url: https://linuxize.com/post/less-command-in-linux/
