@@ -7,7 +7,7 @@
   <div class="collapse-title">
     Rails
   </div>
-  <div class="collapse-content peer-checked:bg-primary peer-checked:text-primary-content">
+  <div class="collapse-content peer-checked:bg-accent peer-checked:text-accent-content">
     <ul>
       <li><a on:click={clicked} href="/notes/rust/basics.md">Basics</a></li>
     </ul>

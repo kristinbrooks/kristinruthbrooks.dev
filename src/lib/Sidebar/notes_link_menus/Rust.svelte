@@ -9,7 +9,6 @@
   </div>
   <div class="collapse-content peer-checked:bg-accent peer-checked:text-accent-content">
     <ul>
-      <li>
       <li><a on:click={clicked} href="/notes/rust/basics.md">Basics</a></li>
     </ul>
   </div>
