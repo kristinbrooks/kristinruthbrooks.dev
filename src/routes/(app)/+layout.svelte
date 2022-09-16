@@ -1,7 +1,9 @@
 <script lang="ts">
+  // import {navigating} from '$app/stores'
   import '../../app.css'
   import Sidebar from '../../lib/Sidebar/SidebarMenu.svelte'
   import Footer from '../../lib/Footer.svelte'
+  // import FireworkSpinner from '../../lib/FireworkSpinner.svelte'
 </script>
 
 
@@ -11,7 +13,7 @@
     <label for="my-drawer" class="drawer-overlay"></label>
     <div class="menu p-4 overflow-y-auto w-80 bg-base-100 text-xl">
       <div>
-<!--        TODO: button on the left or right of sidebar? -->
+        <!--        TODO: button on the left or right of sidebar? -->
         <label for="my-drawer" class="btn btn-square btn-ghost float-left">
           <svg xmlns="http://www.w3.org/2000/svg"
                class="h-8 w-8 swap-on"
@@ -64,7 +66,11 @@
     <div class="flex flex-col items-center justify-center w-full">
       <!-- Page content here -->
       <main class="w-9/10 pt-20 min-h-screen">
-        <slot />
+        <!--{#if $navigating}-->
+        <!--  <FireworkSpinner />-->
+        <!--{:else}-->
+          <slot />
+        <!--{/if}-->
       </main>
       <Footer />
     </div>

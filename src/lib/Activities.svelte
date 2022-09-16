@@ -6,10 +6,6 @@
 
   const activities = yaml.load(activitiesYaml)
   const activitiesArray = _.toPairs(activities)
-  // console.log(activitiesArray)
-  // activitiesArray.forEach(element => {
-    // console.log(element.links)
-  // })
 </script>
 
 {#each activitiesArray as [key, entry]}
@@ -17,19 +13,27 @@
     <div class="px-8 items-center space-y-2 whitespace-normal">
       <div class="text-lg font-bold">{entry.title}</div>
       <div class="flex flex-col px-6 whitespace-normal">
-        <div><span class="font-bold">Description:</span> {entry.desc}</div>
+        <div><span class="font-bold">Description:</span>
+          {#if entry.desc}
+            {entry.desc}
+          {:else}
+            <span>-</span>
+          {/if}
+        </div>
         <div><span class="font-bold">Started:</span> {parseDate(entry.started_at)}</div>
         <div><span class="font-bold">Finished:</span> {parseDate(entry.finished_at)}</div>
-        <div><span class="font-bold">Links:</span>
-          <div class="px-10">
-            {#each entry.links as {desc, url}}
-              <div>desc: {desc}</div>
-              <div>url: {url}</div>
-            {/each}
-          </div>
+        <div><span class="font-bold">Links: </span>
+          {#each entry.links as {desc, url}}
+            {#if desc}
+              <a class="text-primary hover:text-primary-focus" href="{url}" target="_blank">{desc}
+                , </a>
+            {:else}
+              <span>-</span>
+            {/if}
+          {/each}
         </div>
       </div>
-      <div class="divider"></div>
     </div>
+    <div class="divider"></div>
   </div>
 {/each}
