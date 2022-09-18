@@ -5,13 +5,13 @@
 
 @layer utilities {
     code {
-        background-color: theme('colors.primary-content');
-        color: theme('colors.base-content');
+        background-color: theme('colors.neutral');
     }
 
     header {
         background-color: hsl(259, 94%, 84%);
     }
+
 
     pre {
         @apply overflow-x-scroll;
@@ -21,9 +21,8 @@
         font-family: 'Open Sans', sans-serif;
     }
 
-    .prose :where(pre):not(:where([class~="not-prose"] *)) {
-        background-color: theme('colors.primary-content');
-        color: theme('colors.base-content');
+    .prose :where(code):not(:where([class~="not-prose"] *)) {
+        color: theme('colors.neutral-content');
     }
 
     .prose :where(ul > li):not(:where([class~="not-prose"] *))::marker {
@@ -53,8 +52,5 @@
         width: 100%;
         height: 100%;
     }
-    
-    @media tablet {
-        
-    }
+
 }

@@ -1,4 +1,5 @@
-<div class="card laptop:card-side bg-base-300 shadow-xl m-5 max-w-[475px] laptop:max-w-screen-laptop">
+<div
+  class="card laptop:card-side bg-neutral-content shadow-xl m-5 max-w-[475px] laptop:max-w-screen-laptop">
   <section class="p-10 divide-x laptop:w-1/2">
     <div class="grid grid-cols-3">
       <div class="font-bold">Name:</div>
@@ -56,31 +57,36 @@
     </div>
   </section>
   <!--  TODO: this line is throwing an error? -->
-  <div class="divider laptop:divider-horizontal before:bg-primary-content after:bg-primary-content"></div>
+  <div
+    class="divider laptop:divider-horizontal before:bg-primary-content after:bg-primary-content"></div>
   <section class="card-body laptop:w-1/2">
     <h2 class="card-title pb-3">Send me a Note...</h2>
     <form name="contact" method="POST" data-netlify="true">
-      <label>Your Name:</label>
-      <input type="text"
-             class="input input-bordered input-primary bg-base-300 w-full mt-1 mb-2"
-      />
-      <label>Your Email:</label>
-      <input type="email"
-             class="input input-bordered input-primary bg-base-300 w-full mt-1 mb-2"
-      />
-      <label>Message: </label>
-      <textarea name="message"
-                class="textarea textarea-bordered textarea-primary bg-base-300 w-full mt-1 mb-2"
-      >
-      </textarea>
-      <div class="grid justify-end">
-        <!--  TODO: this line is throwing an error? -->
-        <button type="submit"
-                class="btn btn-secondary text-secondary-content hover:btn-secondary-focus hover:btn-secondary-content"
+      <p>
+        <label>Your Name:</label>
+        <input type="text"
+               class="input input-bordered input-primary bg-neutral-content w-full mt-1 mb-2"
+        />
+      </p>
+      <p>
+        <label>Your Email:</label>
+        <input type="email"
+               class="input input-bordered input-primary bg-neutral-content w-full mt-1 mb-2"
+        />
+      </p>
+      <p>
+        <label>Message: </label>
+        <textarea name="message"
+                  class="textarea textarea-bordered textarea-primary bg-neutral-content w-full mt-1 mb-2"
         >
-          Send
-        </button>
-      </div>
+      </textarea>
+      </p>
+      <p class="grid justify-end">
+        <!--  TODO: this line is throwing an error? -->
+        <input type="submit"
+               class="btn btn-secondary text-secondary-content hover:btn-secondary-focus hover:btn-secondary-content"
+        >
+      </p>
     </form>
   </section>
 </div>

@@ -12,7 +12,15 @@ module.exports = {
       'desktop': '1280px',
       // => @media (min-width: 1280px) { ... }
     },
-    extend: {},
+    extend: {
+      backgroundImage: {
+        'hero-mobile': "url('/hero-mobile.jpg')",
+        'hero-tablet-profile': "url('/hero-tablet-profile.jpg')",
+        'hero-tablet-landscape': "url('/hero-tablet-landscape.jpg')",
+        'hero-laptop': "url('/hero-laptop.jpg')",
+        'hero-desktop': "url('/hero-desktop.jpg')",
+      }
+    },
   },
   plugins: [require('@tailwindcss/typography'), require('daisyui')],
   // https://daisyui.com/docs/config/
