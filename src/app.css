@@ -5,8 +5,8 @@
 
 @layer utilities {
     code {
-        background-color: theme('colors.neutral-content');
-        color: theme('colors.accent-content');
+        background-color: theme('colors.primary-content');
+        color: theme('colors.base-content');
     }
 
     header {
@@ -23,11 +23,11 @@
 
     .prose :where(pre):not(:where([class~="not-prose"] *)) {
         background-color: theme('colors.primary-content');
-        color: theme('colors.accent-content');
+        color: theme('colors.base-content');
     }
 
     .prose :where(ul > li):not(:where([class~="not-prose"] *))::marker {
-        color: theme('colors.neutral-content');
+        color: theme('colors.accent-focus');
     }
 
     .prose :where(a):not(:where([class~="not-prose"] *)) {

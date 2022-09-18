@@ -26,7 +26,6 @@
             </a>
           </div>
         </div>
-        <!-- Put this part before </body> tag -->
         <input type="checkbox" id="my-modal-1" class="modal-toggle" />
         <div class="modal">
           <div class="modal-box w-11/12 max-w-5xl">
@@ -60,7 +59,6 @@
             </a>
           </div>
         </div>
-        <!-- Put this part before </body> tag -->
         <input type="checkbox" id="my-modal-2" class="modal-toggle" />
         <div class="modal">
           <div class="modal-box w-11/12 max-w-5xl">
@@ -102,7 +100,6 @@
             </a>
           </div>
         </div>
-        <!-- Put this part before </body> tag -->
         <input type="checkbox" id="my-modal-3" class="modal-toggle" />
         <div class="modal">
           <div class="modal-box w-11/12 max-w-5xl">
@@ -135,7 +132,6 @@
             </a>
           </div>
         </div>
-        <!-- Put this part before </body> tag -->
         <input type="checkbox" id="my-modal-4" class="modal-toggle" />
         <div class="modal">
           <div class="modal-box w-11/12 max-w-5xl">
@@ -168,7 +164,6 @@
             </a>
           </div>
         </div>
-        <!-- Put this part before </body> tag -->
         <input type="checkbox" id="my-modal-5" class="modal-toggle" />
         <div class="modal">
           <div class="modal-box w-11/12 max-w-5xl">
@@ -201,7 +196,6 @@
             </a>
           </div>
         </div>
-        <!-- Put this part before </body> tag -->
         <input type="checkbox" id="my-modal-6" class="modal-toggle" />
         <div class="modal">
           <div class="modal-box w-11/12 max-w-5xl">

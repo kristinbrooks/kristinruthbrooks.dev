@@ -3,9 +3,10 @@
 </script>
 
 <div class="pt-12">
-  <a class="btn btn-secondary mt-10 ml-10 hover:text-secondary-focus text-secondary-content"
-     href="/printable-resume"
-     target="_blank"
+  <a
+    class="btn btn-secondary btn-secondary-content hover:btn-secondary hover:btn-secondary-content mt-10 ml-10 hover:text-secondary-focus text-secondary-content"
+    href="/printable-resume"
+    target="_blank"
   >
     Click for Printable Version
   </a>

@@ -75,7 +75,11 @@
       </textarea>
       <div class="grid justify-end">
         <!--  TODO: this line is throwing an error? -->
-        <button type="submit" class="btn btn-secondary hover:btn-secondary-focus">Send</button>
+        <button type="submit"
+                class="btn btn-secondary text-secondary-content hover:btn-secondary-focus hover:btn-secondary-content"
+        >
+          Send
+        </button>
       </div>
     </form>
   </section>
