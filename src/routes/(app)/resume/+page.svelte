@@ -3,7 +3,7 @@
 </script>
 
 <div class="pt-12">
-  <a class="btn btn-primary mt-10 ml-10 hover:text-primary-focus hover:text-primary-content"
+  <a class="btn btn-secondary mt-10 ml-10 hover:text-secondary-focus text-secondary-content"
      href="/printable-resume"
      target="_blank"
   >

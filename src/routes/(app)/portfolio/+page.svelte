@@ -7,14 +7,18 @@
   <div class="max-w-screen-laptop">
     <div class="text-5xl p-4 pl-10">Portfolio</div>
     <div class="flex flex-wrap">
-      <div class="card w-96 bg-base-200 shadow-xl m-5">
+      <div class="card w-96 bg-base-300 shadow-xl m-5">
         <figure><img src="/hhkh-game.png" alt="Hush Hush Kleine Hex" /></figure>
         <div class="card-body">
           <h2 class="card-title">Hush Hush Kleine Hex Game</h2>
           <p>If a dog chews shoes whose shoes does he choose?</p>
           <div class="card-actions justify-between">
-            <label for="my-modal-1" class="btn btn-primary rounded-[20px]">open modal</label>
-            <a class="btn btn-primary rounded-[20px]"
+            <label for="my-modal-1"
+                   class="btn btn-secondary btn-secondary-focus text-secondary-content rounded-[20px]"
+            >
+              open modal
+            </label>
+            <a class="btn btn-secondary btn-secondary-focus text-secondary-content rounded-[20px]"
                href="https://gitpod.io/#https://gitlab.com/kristinbrooks/Hush-Hush-Keine-Hexe"
                target="_blank"
             >
@@ -37,14 +41,18 @@
 
       <br />
 
-      <div class="card w-96 bg-base-200 shadow-xl m-5">
+      <div class="card w-96 bg-base-300 shadow-xl m-5">
         <figure><img src="/yelpcamp.png" alt="Shoes" /></figure>
         <div class="card-body">
           <h2 class="card-title">Yelpcamp</h2>
           <p>If a dog chews shoes whose shoes does he choose?</p>
           <div class="card-actions justify-between">
-            <label for="my-modal-2" class="btn btn-primary rounded-[20px]">open modal</label>
-            <a class="btn btn-primary rounded-[20px]"
+            <label for="my-modal-2"
+                   class="btn btn-secondary btn-secondary-focus text-secondary-content rounded-[20px]"
+            >
+              open modal
+            </label>
+            <a class="btn btn-secondary btn-secondary-focus text-secondary-content rounded-[20px]"
                href="https://cryptic-meadow-28195.herokuapp.com/"
                target="_blank"
             >
@@ -67,7 +75,7 @@
 
       <br />
 
-      <div class="card w-96 bg-base-200 shadow-xl m-5">
+      <div class="card w-96 bg-base-300 shadow-xl m-5">
         <div class="video-container">
           <iframe width="560" height="315" src="https://www.youtube.com/embed/jMF4NbWA0xc"
                   title="YouTube video player"
@@ -81,8 +89,12 @@
           <p>If a dog chews shoes whose shoes does he choose?</p>
 
           <div class="card-actions justify-between">
-            <label for="my-modal-3" class="btn btn-primary rounded-[20px]">open modal</label>
-            <a class="btn btn-primary rounded-[20px]"
+            <label for="my-modal-3"
+                   class="btn btn-secondary btn-secondary-focus text-secondary-content rounded-[20px]"
+            >
+              open modal
+            </label>
+            <a class="btn btn-secondary btn-secondary-focus text-secondary-content rounded-[20px]"
                href="https://gitpod.io/#https://gitlab.com/kristinbrooks/Hush-Hush-Keine-Hexe"
                target="_blank"
             >
@@ -104,14 +116,18 @@
 
       <br />
 
-      <div class="card w-96 bg-base-200 shadow-xl m-5">
+      <div class="card w-96 bg-base-300 shadow-xl m-5">
         <figure><img src="flanderizer.png" alt="Flanderizer" /></figure>
         <div class="card-body">
           <h2 class="card-title">Flanderizer</h2>
           <p>If a dog chews shoes whose shoes does he choose?</p>
           <div class="card-actions justify-between">
-            <label for="my-modal-4" class="btn btn-primary rounded-[20px]">open modal</label>
-            <a class="btn btn-primary rounded-[20px]"
+            <label for="my-modal-4"
+                   class="btn btn-secondary btn-secondary-focus text-secondary-content rounded-[20px]"
+            >
+              open modal
+            </label>
+            <a class="btn btn-secondary btn-secondary-focus text-secondary-content rounded-[20px]"
                href="https://upbeat-beaver-f4f7ac.netlify.app/"
                target="_blank"
             >
@@ -133,14 +149,18 @@
 
       <br />
 
-      <div class="card w-96 bg-base-200 shadow-xl m-5">
+      <div class="card w-96 bg-base-300 shadow-xl m-5">
         <figure><img src="/frontend-mentor.png" alt="Off Road Fun Finder" /></figure>
         <div class="card-body">
           <h2 class="card-title">Frontend Mentor</h2>
           <p>If a dog chews shoes whose shoes does he choose?</p>
           <div class="card-actions justify-between">
-            <label for="my-modal-5" class="btn btn-primary rounded-[20px]">open modal</label>
-            <a class="btn btn-primary rounded-[20px]"
+            <label for="my-modal-5"
+                   class="btn btn-secondary btn-secondary-focus text-secondary-content rounded-[20px]"
+            >
+              open modal
+            </label>
+            <a class="btn btn-secondary btn-secondary-focus text-secondary-content rounded-[20px]"
                href="https://www.frontendmentor.io/home/my-challenges?tab=completed"
                target="_blank"
             >
@@ -162,14 +182,18 @@
 
       <br />
 
-      <div class="card w-96 bg-base-200 shadow-xl m-5">
+      <div class="card w-96 bg-base-300 shadow-xl m-5">
         <figure><img src="/orff.png" alt="Shoes" /></figure>
         <div class="card-body">
           <h2 class="card-title">Off Road Fun Finder</h2>
           <p>If a dog chews shoes whose shoes does he choose?</p>
           <div class="card-actions justify-between">
-            <label for="my-modal-6" class="btn btn-primary rounded-[20px]">open modal</label>
-            <a class="btn btn-primary rounded-[20px]"
+            <label for="my-modal-6"
+                   class="btn btn-secondary btn-secondary-focus text-secondary-content rounded-[20px]"
+            >
+              open modal
+            </label>
+            <a class="btn btn-secondary btn-secondary-focus text-secondary-content rounded-[20px]"
                href="https://offroadfunfinder.com/login"
                target="_blank"
             >

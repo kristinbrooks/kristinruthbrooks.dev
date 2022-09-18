@@ -17,7 +17,7 @@
         <div>
           <span class="font-bold">Media Type:</span>
           <a href="{entry.url}"
-             class="text-primary hover:text-primary-focus"
+             class="text-secondary hover:text-secondary-focus"
           >
             {entry.media_type}
           </a>
@@ -28,7 +28,7 @@
           <div><span class="font-bold">Comments:</span> {entry.summary}</div>
         {:else if entry.notes}
           <a href="{entry.notes}"
-             class="font-bold text-primary hover:text-primary-focus"
+             class="font-bold text-secondary hover:text-secondary-focus"
           >
             Notes
           </a>

@@ -5,7 +5,7 @@
 
 @layer utilities {
     code {
-        background-color: theme('colors.accent');
+        background-color: theme('colors.neutral-content');
         color: theme('colors.accent-content');
     }
 
@@ -22,20 +22,20 @@
     }
 
     .prose :where(pre):not(:where([class~="not-prose"] *)) {
-        background-color: theme('colors.accent');
+        background-color: theme('colors.primary-content');
         color: theme('colors.accent-content');
     }
 
     .prose :where(ul > li):not(:where([class~="not-prose"] *))::marker {
-        color: theme('colors.primary-focus');
+        color: theme('colors.neutral-content');
     }
 
     .prose :where(a):not(:where([class~="not-prose"] *)) {
-        color: theme('colors.primary');
+        color: theme('colors.secondary');
     }
 
     .prose :where(a):not(:where([class~="not-prose"] *)):hover {
-        color: theme('colors.primary-focus');
+        color: theme('colors.secondary-focus');
     }
 
     .video-container {
@@ -52,5 +52,9 @@
         left: 0;
         width: 100%;
         height: 100%;
+    }
+    
+    @media tablet {
+        
     }
 }

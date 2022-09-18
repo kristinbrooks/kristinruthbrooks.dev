@@ -1,4 +1,4 @@
-<footer class="footer items-start bg-neutral text-neutral-content mt-auto p-4 tablet:place-content-between">
+<footer class="footer items-start bg-accent-focus text-accent-content mt-auto p-4 tablet:place-content-between">
     <div class="items-center grid gap-4 grid-flow-col tablet:pl-4">
       <a href="https://www.facebook.com/himemiyaanthy">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"

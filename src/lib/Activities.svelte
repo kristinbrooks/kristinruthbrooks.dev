@@ -25,7 +25,7 @@
         <div><span class="font-bold">Links: </span>
           {#each entry.links as {desc, url}}
             {#if desc}
-              <a class="text-primary hover:text-primary-focus" href="{url}" target="_blank">{desc}
+              <a class="text-secondary hover:text-secondary-focus" href="{url}" target="_blank">{desc}
                 , </a>
             {:else}
               <span>-</span>
