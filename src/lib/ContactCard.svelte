@@ -75,17 +75,25 @@
         />
       </p>
       <p>
-        <label>Message: </label>
-        <textarea name="message"
-                  class="textarea textarea-bordered textarea-primary bg-neutral-content w-full mt-1 mb-2"
-        >
-      </textarea>
+        <label>Message:
+          <textarea name="message"
+                    class="textarea textarea-bordered textarea-primary bg-neutral-content w-full mt-1 mb-2"
+          >
+          </textarea>
+        </label>
+        <!--        <label>Message: </label>-->
+        <!--        <textarea name="message"-->
+        <!--                  class="textarea textarea-bordered textarea-primary bg-neutral-content w-full mt-1 mb-2"-->
+        <!--        >-->
+        <!--      </textarea>-->
       </p>
       <p class="grid justify-end">
         <!--  TODO: this line is throwing an error? -->
-        <input type="submit"
-               class="btn btn-secondary text-secondary-content hover:btn-secondary-focus hover:btn-secondary-content"
+        <button type="submit"
+                class="btn btn-secondary text-secondary-content hover:btn-secondary-focus hover:btn-secondary-content"
         >
+          Send
+        </button>
       </p>
     </form>
   </section>
