@@ -63,16 +63,20 @@
     <h2 class="card-title pb-3">Send me a Note...</h2>
     <form name="contact" method="POST" netlify>
       <p>
-        <label>Your Name:</label>
-        <input type="text"
-               class="input input-bordered input-primary bg-neutral-content w-full mt-1 mb-2"
-        />
+        <label>Your Name:
+          <input type="text"
+                 name="name"
+                 class="input input-bordered input-primary bg-neutral-content w-full mt-1 mb-2"
+          />
+        </label>
       </p>
       <p>
-        <label>Your Email:</label>
-        <input type="email"
-               class="input input-bordered input-primary bg-neutral-content w-full mt-1 mb-2"
-        />
+        <label>Your Email:
+          <input type="email"
+                 name="email"
+                 class="input input-bordered input-primary bg-neutral-content w-full mt-1 mb-2"
+          />
+        </label>
       </p>
       <p>
         <label>Message:
@@ -81,11 +85,6 @@
           >
           </textarea>
         </label>
-        <!--        <label>Message: </label>-->
-        <!--        <textarea name="message"-->
-        <!--                  class="textarea textarea-bordered textarea-primary bg-neutral-content w-full mt-1 mb-2"-->
-        <!--        >-->
-        <!--      </textarea>-->
       </p>
       <p class="grid justify-end">
         <!--  TODO: this line is throwing an error? -->
