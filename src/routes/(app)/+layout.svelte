@@ -65,7 +65,7 @@
     </div>
     <div class="flex flex-col items-center justify-center w-full">
       <!-- Page content here -->
-      <main class="w-9/10 pt-20 min-h-screen">
+      <main class="w-9/10 pt-12 min-h-screen">
         <!--{#if $navigating}-->
         <!--  <FireworkSpinner />-->
         <!--{:else}-->

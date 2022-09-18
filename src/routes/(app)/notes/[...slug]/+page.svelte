@@ -7,6 +7,6 @@
   $:source = data.markdown
 </script>
 
-<article class="prose w-screen p-6 laptop:min-w-fit">
+<article class="prose w-screen p-6 pt-12 laptop:min-w-fit">
   <SvelteMarkdown {source} />
 </article>

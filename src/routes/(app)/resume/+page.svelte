@@ -2,13 +2,14 @@
   // import Resume from '$lib/Resume.svelte'
 </script>
 
-
-<a class="btn btn-primary mt-10 ml-10 hover:text-primary-focus hover:text-primary-content"
-   href="/printable-resume"
-   target="_blank"
->
-  Click for Printable Version
-</a>
+<div class="pt-12">
+  <a class="btn btn-primary mt-10 ml-10 hover:text-primary-focus hover:text-primary-content"
+     href="/printable-resume"
+     target="_blank"
+  >
+    Click for Printable Version
+  </a>
+</div>
 
 <!--<Resume />-->
 <div id="resume" class="mt-5 mb-10 ml-5 mr-5 leading-tight tracking-tight text-sm">

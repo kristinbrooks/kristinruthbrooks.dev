@@ -1,15 +1,14 @@
 <script>
   // import Portfolio from '$lib/Portfolio.svelte'
-  import GitPodButton from '$lib/GitPodButton.svelte'
 </script>
 
 <!--<Portfolio />-->
-<div class="w-screen">
+<div class="w-screen pt-12">
   <div class="max-w-screen-laptop">
     <div class="text-5xl p-4 pl-10">Portfolio</div>
     <div class="flex flex-wrap">
       <div class="card w-96 bg-base-200 shadow-xl m-5">
-        <figure><img src="https://placeimg.com/400/225/arch" alt="Hush Hush Kleine Hex" /></figure>
+        <figure><img src="/hhkh-game.png" alt="Hush Hush Kleine Hex" /></figure>
         <div class="card-body">
           <h2 class="card-title">Hush Hush Kleine Hex Game</h2>
           <p>If a dog chews shoes whose shoes does he choose?</p>
@@ -39,7 +38,7 @@
       <br />
 
       <div class="card w-96 bg-base-200 shadow-xl m-5">
-        <figure><img src="https://placeimg.com/400/225/arch" alt="Shoes" /></figure>
+        <figure><img src="/yelpcamp.png" alt="Shoes" /></figure>
         <div class="card-body">
           <h2 class="card-title">Yelpcamp</h2>
           <p>If a dog chews shoes whose shoes does he choose?</p>
