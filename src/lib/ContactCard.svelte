@@ -61,7 +61,7 @@
     class="divider laptop:divider-horizontal before:bg-primary-content after:bg-primary-content"></div>
   <section class="card-body laptop:w-1/2">
     <h2 class="card-title pb-3">Send me a Note...</h2>
-    <form name="contact" method="POST" data-netlify="true">
+    <form name="contact" method="POST" netlify>
       <p>
         <label>Your Name:</label>
         <input type="text"
