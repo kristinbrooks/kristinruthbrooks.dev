@@ -44,9 +44,9 @@
         </label>
       </div>
       <div class="flex-none pl-4">
-        <a href="/" class="btn btn-square bg-primary-content">
+        <a href="/" class="btn btn-square btn-ghost btn-home">
           <svg xmlns="http://www.w3.org/2000/svg"
-               class="h-9 w-9"
+               class="h-8 w-8"
                viewBox="0 0 512 512"
                stroke="current-color"
                xml:space="preserve">

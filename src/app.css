@@ -21,6 +21,10 @@
         font-family: 'Open Sans', sans-serif;
     }
 
+    .btn-home {
+        fill: theme('colors.primary-content');
+    }
+
     .prose :where(code):not(:where([class~="not-prose"] *)) {
         color: theme('colors.neutral-content');
     }
